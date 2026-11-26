@@ -2,20 +2,9 @@
 
 <a href="https://www.zhipuai.cn/zh/news/164?utm_source=github&utm_medium=banner&utm_campaign=awesome-glm-5-4-use-cases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/banner/glm-5-4-use-cases-banner.png" alt="GLM-5.4 の活用事例集" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
-[![ZCode で GLM-5.4 を試す](https://img.shields.io/badge/ZCode_%E3%81%A7_GLM--5.4_%E3%82%92%E8%A9%A6%E3%81%99-2563EB)](https://zcode.z.ai/en?utm_source=github&utm_medium=badge&utm_campaign=awesome-glm-5-4-use-cases&utm_content=model_try)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![ZCode で GLM-5.4 を試す](https://img.shields.io/badge/ZCode_%E3%81%A7_GLM--5.4_%E3%82%92%E8%A9%A6%E3%81%99-2563EB)](https://zcode.z.ai/en?utm_source=github&utm_medium=badge&utm_campaign=awesome-glm-5-4-use-cases&utm_content=model_try)
 
-[![English](https://img.shields.io/badge/English-111111)](README.md)
-[![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md)
-[![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md)
-[![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md)
-[![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md)
-[![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md)
-[![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md)
-[![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md)
-[![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md)
-[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md)
-[![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
+[![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
 
@@ -43,80 +32,80 @@
 | 事例 | カテゴリ | 内容 | 種類 |
 | --- | --- | --- | --- |
 | [昼夜制御付きパインキャビン](#case-1) | 3D・アニメーション・動画 | インタラクティブな照明と天気を使用して小さなシーンを生成します。 | Demo |
-| [オーストラリアのアウトバックのジオラマ](#case-2) | 3D・アニメーション・動画 | 動く動物や夕日の照明で風景を遮ります。 | Demo |
+| [オーストラリアのアウトバックのジオラマ](#case-2) | 3D・アニメーション・動画 | 動物のアニメーションと夕日の照明を使用して、風景の基本的なレイアウトを作成します。 | Demo |
 | [Blender の月面ミッションのアニメーション](#case-3) | 3D・アニメーション・動画 | コード駆動のアニメーションが月面ミッションをどのように演出するかをご覧ください。 | Demo |
 | [龍の視点から見た飛行塔](#case-4) | 3D・アニメーション・動画 | 指示されたカメラ視点の周囲にシーンを生成します。 | Demo |
-| [機械式時計モデル](#case-5) | 3D・アニメーション・動画 | 2 番目のモデルをテストする前に、生成された機械オブジェクトを検査します。 | Demo |
-| [一日中ジャカランダハウス](#case-6) | 3D・アニメーション・動画 | 光が変化してもシーンの一貫性が保たれているかどうかを確認します。 | Demo |
+| [機械式時計の3Dモデル](#case-5) | 3D・アニメーション・動画 | 2 番目のモデルをテストする前に、生成された機械オブジェクトを検査します。 | Demo |
+| [昼も夜もジャカランダの木のある家の周り](#case-6) | 3D・アニメーション・動画 | 光が変化してもシーンの一貫性が保たれているかどうかを確認します。 | Demo |
 | [未完成の 3D ロケット打ち上げ](#case-7) | 3D・アニメーション・動画 | 複雑な 3D 生成タスクに制限時間を設定します。 | Limit |
 | [浮遊ボクセルタワー](#case-8) | 3D・アニメーション・動画 | マルチオブジェクトボクセルシーンの多様性を検査します。 | Demo |
 | [ビート同期したパーティクルアニメーション](#case-9) | 3D・アニメーション・動画 | 生成されたアニメーションがパフォーマンス目標を満たしているかどうかを確認します。 | Limit |
-| [ワイヤーフレーム切り替えのある灯台](#case-10) | 3D・アニメーション・動画 | 生成された Three.js シーンでライティングとワイヤフレーム コントロールを公開します。 | Demo |
-| [WebGL2 フォトントレーサー](#case-11) | 3D・アニメーション・動画 | 外部ライブラリを使用しないグラフィック実装を依頼してください。 | Demo |
-| [宇宙から地球への飛行](#case-12) | 3D・アニメーション・動画 | 惑星に向かって連続的に移動するカメラのプロトタイプを作成します。 | Demo |
+| [ワイヤーフレーム切り替えのある灯台](#case-10) | 3D・アニメーション・動画 | 生成された Three.js シーンで視聴者に照明コントロールとワイヤーフレームの切り替えを提供します。 | Demo |
+| [生の WebGL2 のフォトン トレーシング レンダラー](#case-11) | 3D・アニメーション・動画 | 外部ライブラリを使用しないグラフィック実装を依頼してください。 | Demo |
+| [宇宙から地球への飛行](#case-12) | 3D・アニメーション・動画 | 惑星に向かって連続的に移動するカメラを備えたプロトタイプを作成します。 | Demo |
 | [雨のコンビニデモ](#case-13) | 3D・アニメーション・動画 | 都市の短いシーンで雨、照明、色を調べます。 | Demo |
 | [日本旅行ポップアップブック](#case-14) | 3D・アニメーション・動画 | ページをめくる動作を紙のジオラマに組み込みます。 | Demo |
-| [インタラクティブな 3D バードウォッチング](#case-15) | 3D・アニメーション・動画 | 野生生物をクローズアップするには、数学的ジオメトリとシェーダを使用します。 | Demo |
-| [海岸道路上の ASCII アニメーション](#case-16) | 3D・アニメーション・動画 | 長期的に投資する前に、タイプミスが文字通りに処理されていないか確認してください。 | Limit |
+| [インタラクティブな 3D バードウォッチング](#case-15) | 3D・アニメーション・動画 | 数学的ジオメトリとシェーダーを使用して、野生動物のクローズアップ 3D シーンを作成します。 | Demo |
+| [海岸道路上の ASCII アニメーション](#case-16) | 3D・アニメーション・動画 | 長い世代を開始する前に、モデルがタイプミスをどのように解釈するかを確認してください。 | Limit |
 | [Terra Cubus ボクセル惑星](#case-17) | 3D・アニメーション・動画 | 6 つの異なる環境を 1 つのインタラクティブなシーンに収めます。 | Demo |
 | [城参考画像リトライ](#case-18) | 3D・アニメーション・動画 | 結果を判断する前に、参照画像が読み取られたことを確認してください。 | Limit |
-| [リーパーのボクセルナイトライド](#case-19) | 3D・アニメーション・動画 | サウンドとモーションを備えた様式化されたボクセル シーンを生成します。 | Demo |
+| [ボクセルシーンで夜に乗る死神](#case-19) | 3D・アニメーション・動画 | サウンドとモーションを備えた様式化されたボクセル シーンを生成します。 | Demo |
 | [単一ファイルの Li River と FPS プロトタイプ](#case-20) | 3D・アニメーション・動画 | インタラクティブなプロトタイプを共有可能な HTML ファイルとしてパッケージ化します。 | Demo |
-| [東京の街並み再建](#case-21) | 3D・アニメーション・動画 | 都市のシーンのレイアウト、照明、奥行きを確認します。 | Demo |
-| [パリの街路再建](#case-22) | 3D・アニメーション・動画 | 生成された都市シーンが意図した場所と同じであるかどうかを確認します。 | Demo |
-| [ハローハローミュージカルアニメーション](#case-23) | 3D・アニメーション・動画 | ビジュアルと音楽をビデオ ワークフローの別個の部分として調整します。 | Demo |
-| [雪景色の生成に失敗しました](#case-24) | 3D・アニメーション・動画 | 追加のターンが最初のエラーから回復するかどうかを確認します。 | Limit |
+| [東京の街並みをデジタルで再現](#case-21) | 3D・アニメーション・動画 | 都市のシーンのレイアウト、照明、奥行きを確認します。 | Demo |
+| [パリの街路再建](#case-22) | 3D・アニメーション・動画 | 生成された都市シーンが目的の都市として認識できるかどうかを確認します。 | Demo |
+| [Hello! Hello! ミュージックビデオアニメーション](#case-23) | 3D・アニメーション・動画 | ビジュアルと音楽をビデオ ワークフローの別個の部分として調整します。 | Demo |
+| [雪景色の生成に失敗しました](#case-24) | 3D・アニメーション・動画 | フォローアップ メッセージを送信すると、モデルの最初の試行でエラーが解決されるかどうかを確認します。 | Limit |
 | [ペリカンの簡単なサイクリングテスト](#case-25) | 自転車の描画テスト | 小さな視覚的なタスクを使用して、最初の結果を検査します。 | Demo |
 | [ペリカンのアニメーションで後ろ向きにペダリングする](#case-26) | 自転車の描画テスト | アニメーション内の周期的な動きの方向を検査します。 | Limit |
-| [4 回の反復後のサイクリング ペリカン](#case-27) | 自転車の描画テスト | 繰り返し生成が配信までの時間にどのような影響を与えるかを追跡します。 | Demo |
-| [中国東北部から南極までサイクリングするペリカン](#case-28) | 自転車の描画テスト | ルートの進行状況を複数のインターフェイス インジケーターにリンクします。 | Demo |
-| [Brickworld ゲームプロトタイプ](#case-29) | ゲームの試作 | 定義されたエンドポイントを使用して小さなゲームを構築します。 | Demo |
+| [4 回の反復を経て自転車に乗るペリカン](#case-27) | 自転車の描画テスト | 繰り返し生成が配信までの時間にどのような影響を与えるかを追跡します。 | Demo |
+| [中国東北部から南極までサイクリングするペリカン](#case-28) | 自転車の描画テスト | キャラクターがルートに沿って進むにつれて、いくつかのユーザー インターフェイス インジケーターをまとめて更新します。 | Demo |
+| [Brickworld ゲームプロトタイプ](#case-29) | ゲームの試作 | 明確なフィニッシュラインを持つショートゲームを作成します。 | Demo |
 | [ボウリングホラーゲーム](#case-30) | ゲームの試作 | Blender と Godot を使用してゲームのプロトタイプを作成します。 | Demo |
-| [派遣ライダーゲーム](#case-31) | ゲームの試作 | ゲームプレイ中のカメラの変化を調べてください。 | Demo |
+| [宅配便ライダー ゲーム プロトタイプ](#case-31) | ゲームの試作 | ゲームプレイ中にカメラの視点を変更してみてください。 | Demo |
 | [コード生成された獅子舞ゲーム](#case-32) | ゲームの試作 | コードで生成されたアートとサウンドを使用して 3D ゲームを構築します。 | Demo |
-| [夜明けのトレイルランニング ゲーム](#case-33) | ゲームの試作 | トレイルランニング ゲームの外観と動きをプロトタイプ化します。 | Demo |
+| [夜明けのトレイル ランニング ビデオ ゲーム](#case-33) | ゲームの試作 | トレイルランニング ゲームの外観と動きをプロトタイプ化します。 | Demo |
 | [未完成のボクセル サンドボックス プロトタイプ](#case-34) | ゲームの試作 | ビルドが早期に停止した場合は、中間映像を確認します。 | Limit |
-| [2分間の論文解説者](#case-35) | 業務と研究 | 研究論文を読者が視聴できる短い説明に変えます。 | Integration |
-| [クリスマスパークのアイスリンク](#case-36) | モデル比較 | 混雑したアイソメトリック シーンのワンショット生成を比較します。 | Evaluation |
+| [研究論文を説明する 2 分間のビデオ](#case-35) | 業務と研究 | 研究論文を短い説明ビデオに要約します。 | Integration |
+| [クリスマスパークのアイスリンク](#case-36) | モデル比較 | モデルが単一のリクエストからビジーなアイソメトリック シーンを生成する方法を比較します。 | Evaluation |
 | [3D モデリングの品質と実行時間](#case-37) | モデル比較 | ビジュアル品質と経過時間を一緒に比較します。 | Evaluation |
-| [貨物船転覆シミュレーション](#case-38) | モデル比較 | シード間での波、洪水、衝突の挙動を評価します。 | Benchmark |
-| [竹林とパンダのジオラマ](#case-39) | モデル比較 | 共有プロンプトで霧、斜面、オブジェクトの可視性を比較します。 | Evaluation |
+| [貨物船転覆シミュレーション](#case-38) | モデル比較 | さまざまなランダム シードの下で、波、船への浸水、衝突を評価します。 | Benchmark |
+| [竹林とパンダのジオラマ](#case-39) | モデル比較 | 同じプロンプトを使用して、霧、地形の傾斜、オブジェクトの可視性を比較します。 | Evaluation |
 | [日本の村の桜](#case-40) | モデル比較 | 同じアイソメトリック構図の 2 つの解釈を比較します。 | Evaluation |
-| [Opus 5.5に対するペリカンテスト](#case-41) | モデル比較 | 一致したプロンプトのビジュアル実行のコストを追跡します。 | Evaluation |
+| [自転車に乗るペリカンとOpus 5.5の比較](#case-41) | モデル比較 | 2 つのモデルが同じプロンプトを受け取った場合の 2 つのモデルの生成コストを追跡します。 | Evaluation |
 | [コンセプトカーモデリングチャレンジ](#case-42) | モデル比較 | 同じ概要で雰囲気と世界構築を比較します。 | Evaluation |
-| [HungerG と GLM が 1 つのプロンプトで表示される](#case-43) | モデル比較 | 各モデルの利用可能な最高の労力での経過時間とトークンを比較します。 | Evaluation |
+| [同じプロンプト上の HungerG と GLM](#case-43) | モデル比較 | 各モデルが提供する最高の推論設定での経過時間と消費されたトークンの数を比較します。 | Evaluation |
 | [Winterlicht クリスマスジオラマ](#case-44) | モデル比較 | ビジュアルを比較するときは、フォローアップの修正と遅延を考慮してください。 | Evaluation |
-| [ロケット動力のテスラ SVG](#case-45) | モデル比較 | 被写界深度、排気ガス、視覚的な構成を比較します。 | Evaluation |
-| [1 つのプロンプトでの水のレンダリング](#case-46) | モデル比較 | 水面を一発生成で評価します。 | Evaluation |
-| [Pelican の 4 つの GLM リリース間でのサイクリング](#case-47) | モデル比較 | 同じ描画チャレンジを使用して、リリース間の変更を見つけます。 | Evaluation |
-| [ZCode 描画サンプラー](#case-48) | モデル比較 | 実行時間とトークンを追跡しながら、描画された複数のオブジェクトを比較します。 | Evaluation |
+| [ロケット動力のテスラ SVG](#case-45) | モデル比較 | 被写界深度、ロケット排気、構図を比較します。 | Evaluation |
+| [同じプロンプトによる水のレンダリングの比較](#case-46) | モデル比較 | 1つのリクエストから生成されたマテリアルと水面の反射を比較します。 | Evaluation |
+| [4 つの GLM バージョンで自転車に乗るペリカン](#case-47) | モデル比較 | 同じ描画チャレンジを使用して、リリース間の変更を見つけます。 | Evaluation |
+| [ZCodeで作成した図面集](#case-48) | モデル比較 | 経過時間とトークンの使用状況を追跡しながら、さまざまなオブジェクトの描画を比較します。 | Evaluation |
 | [ガラスをひっくり返すボクセル猫](#case-49) | モデル比較 | モデルの世代間で同じシーンを使用してモーションを評価します。 | Evaluation |
-| [2 つのモデルにわたるゲームのプレイアビリティ](#case-50) | モデル比較 | 各ビルドをプレイし、配信時間とともにオブジェクト ロジックをチェックします。 | Evaluation |
+| [2 つのモデルにわたるゲームのプレイアビリティ](#case-50) | モデル比較 | ゲームの各バージョンをプレイし、オブジェクトがどのように動作するかをテストし、各ビルドの生成にかかる時間を比較します。 | Evaluation |
 | [ダンジョンゲームのプロトタイプ](#case-51) | モデル比較 | 同じダンジョンコンセプトの 2 つのモデルを比較します。 | Evaluation |
-| [ヒマワリに蜂](#case-52) | モデル比較 | 小さな自然のシーンで 2 つのモデルの出力を比較します。 | Evaluation |
+| [ヒマワリにとまるミツバチ](#case-52) | モデル比較 | 小さな自然のシーンで 2 つのモデルの出力を比較します。 | Evaluation |
 | [Tiger Reef ボクセル シーン](#case-53) | モデル比較 | ボクセルの詳細と幾何学的精度のバランスをとります。 | Evaluation |
-| [水族館の侵入シミュレーション](#case-54) | モデル比較 | ダイナミクスを比較する前に、シミュレーションで負荷が構築されていることを確認してください。 | Limit |
-| [ミニチュア ポッド レーサー プロトタイプ](#case-55) | モデル比較 | 2 つのモデルが小規模なレーシング ゲームをどのように演出するかを比較します。 | Evaluation |
+| [壊れた水槽のシミュレーション](#case-54) | モデル比較 | シミュレートされたモーションを比較する前に、生成された各シミュレーション ページが開くことを確認します。 | Limit |
+| [ミニチュアの未来的なレーシング ゲームのプロトタイプ](#case-55) | モデル比較 | 2 つのモデルが小規模なレーシング ゲームをどのように演出するかを比較します。 | Evaluation |
 | [桜のバスケットボールコート](#case-56) | モデル比較 | イラストの夜景を比較し、その構築時間を記録します。 | Evaluation |
-| [サイクリング ペリカンをアニメーション化する 3 つのモデル](#case-57) | モデル比較 | 1 つのブリーフで 3 つのモデルからのアニメーション出力を比較します。 | Evaluation |
+| [3 つのモデルによるアニメーションで自転車に乗るペリカン](#case-57) | モデル比較 | 1 つのブリーフで 3 つのモデルからのアニメーション出力を比較します。 | Evaluation |
 | [GLM と DeepSeek フロントエンドの比較](#case-58) | モデル比較 | 新しいモデルを確立されたフロントエンドのベースラインと比較します。 | Evaluation |
-| [単一の HTML ファイルでクジャクを循環させる](#case-59) | モデル比較 | 羽根のディテール、自転車の形状、構成を比較します。 | Evaluation |
-| [GLM 世代にわたるフロッガー](#case-60) | モデル比較 | 変更されていないゲーム プロンプトでスプライトとアニメーションの選択を比較します。 | Evaluation |
-| [ガウシアン スプラ 雪の村](#case-61) | モデル比較 | 同じ雪に覆われた村の視覚的な扱いを比較してください。 | Evaluation |
+| [単一の HTML ファイルで自転車に乗るクジャク](#case-59) | モデル比較 | 羽根のディテール、自転車の形状、視覚的な構成を比較します。 | Evaluation |
+| [2 つの GLM バージョンにわたるゲーム Frogger](#case-60) | モデル比較 | 同じゲームプレイ プロンプトから生成されたキャラクター スプライトとアニメーションを比較します。 | Evaluation |
+| [Gaussian Splat でレンダリングされた雪の村](#case-61) | モデル比較 | 同じ雪に覆われた村の視覚的な扱いを比較してください。 | Evaluation |
 | [ZCodeの雨のコンビニ](#case-62) | モデル比較 | さまざまな設定で濡れた表面の反射と照明を比較します。 | Evaluation |
-| [浮島と水をワンパスで](#case-63) | モデル比較 | 構造の完全性と水の統合をワンショットで比較します。 | Evaluation |
-| [4 つのモデルにわたる 3D シーンの品質](#case-64) | モデル比較 | モデルの努力設定とともにビジュアル出力を評価します。 | Evaluation |
+| [ひとつのリクエストから生まれる浮島と水](#case-63) | モデル比較 | モデルが 1 つの要求に対して構造を完成し、自然に水を接続するかどうかを比較します。 | Evaluation |
+| [4 つのモデルにわたる 3D シーンの品質](#case-64) | モデル比較 | レンダリングされたシーンを、各モデルで使用される推論設定とともに評価します。 | Evaluation |
 | [ガラスの機械的な孔雀のアニメーション](#case-65) | モデル比較 | 同じ SVG タスクでマテリアルのレンダリングとランタイムを比較します。 | Evaluation |
-| [2 つの GLM バージョンにわたるムーンウォーク アニメーション](#case-66) | モデル比較 | 経過時間と実行コストを固定タスク設定と比較します。 | Evaluation |
-| [ZCode サイクリング ペリカン対ジェミニ](#case-67) | モデル比較 | 環境構成をキャラクターや自転車の詳細と比較します。 | Evaluation |
-| [GLM-5.3 および 5.4 でのペリカン アニメーション](#case-68) | モデル比較 | 2 つのリリースが同じビジュアル テストにどのように取り組んでいるかをご覧ください。 | Evaluation |
+| [2 つの GLM バージョンによるムーンウォーク ダンスのアニメーション](#case-66) | モデル比較 | タスク設定を同じにして、経過時間と生成コストを比較します。 | Evaluation |
+| [ZCodeで自転車に乗るペリカンとGeminiの比較](#case-67) | モデル比較 | 環境構成をキャラクターや自転車の詳細と比較します。 | Evaluation |
+| [GLM-5.3と5.4で自転車に乗るペリカン](#case-68) | モデル比較 | 2 つのリリースが同じビジュアル テストにどのように取り組んでいるかをご覧ください。 | Evaluation |
 | [大聖堂、二重らせん図書館、タービン](#case-69) | モデル比較 | 建築および機械の主題全体でジオメトリを比較します。 | Evaluation |
 | [レモンの木の下でのSVGピアノアニメーション](#case-70) | モデル比較 | 1 つの概要で平面的なイラストと立体的なステージングを比較します。 | Evaluation |
-| [ダウンアンダー カンガルー サイクリング SVG](#case-71) | モデル比較 | 関連するサイクリング チャレンジについて 2 つのモデル世代を比較します。 | Evaluation |
+| [自転車に乗るオーストラリアのカンガルーの SVG](#case-71) | モデル比較 | 自転車に乗っているキャラクターのアニメーションで 2 つの GLM モデル バージョンを比較します。 | Evaluation |
 | [月風力タービンのアニメーション](#case-72) | モデル比較 | 生成された設計がその物理的な前提に対処しているかどうかを確認します。 | Evaluation |
 | [屋内競馬場の比較](#case-73) | モデル比較 | トラックのレイアウト、環境照明、シーンの構成を比較します。 | Evaluation |
-| [夜に光るキノコ](#case-74) | モデル比較 | 低照度のシーンに対する 2 つのマッチド プロンプト アプローチを比較します。 | Evaluation |
-| [ベースラインが失敗した 3 つのモデルのシーン](#case-75) | モデル比較 | 比較証拠を選択するときに、失敗した実行を表示したままにします。 | Evaluation |
+| [夜に光るキノコ](#case-74) | モデル比較 | 同じプロンプトを使用して、夜間のシーンで 2 つのモデルを比較します。 | Evaluation |
+| [ベースラインが失敗した 3 つのモデルのシーン](#case-75) | モデル比較 | 目に見える比較とともに使用可能な結果を生成しなかったドキュメント モデルの実行。 | Evaluation |
 | [水上飛行機のレンダリング比較](#case-76) | モデル比較 | 生成されたシーンで水、航空機の形状、フレーミングを比較します。 | Evaluation |
 
 | 項目 | 内容 |
@@ -143,9 +132,9 @@ Type: Demo | Date: 2026-11-25
 <a id="case-2"></a>
 ### 事例 2: [オーストラリアのアウトバックのジオラマ](https://x.com/ItsmeAjayKV/status/2125488015292383643) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**動く動物や夕日の照明で風景を遮ります。**
+**動物のアニメーションと夕日の照明を使用して、風景の基本的なレイアウトを作成します。**
 
-公開されたシーンには、飛び跳ねるカンガルー、エミュー、乾いた川底が含まれている。作成者は、この実行のトークンの使用状況を共有します。
+このシーンには、飛び跳ねるカンガルー、エミュー、乾いた川底が映っています。作成者は、モデルによって消費されたトークンの数を報告します。
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-02-01-539edddef7ec.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-02-01-539edddef7ec.webp" width="520" alt="ビデオ 1 · オーストラリアのアウトバックのジオラマ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-02-01-539edddef7ec.mp4">ビデオを再生する</a>
 
@@ -171,7 +160,7 @@ Type: Demo | Date: 2026-11-24
 
 **指示されたカメラ視点の周囲にシーンを生成します。**
 
-著者は ZCode シーンを共有しており、この世代では外部ツールを使用していないと述べています。
+作者は ZCode シーンを共有しており、その生成に外部ツールは使用していないと述べています。
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-04-01-7de41dab7eb3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-04-01-7de41dab7eb3.webp" width="520" alt="ビデオ 1 · 龍の視点から見た飛行塔"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-04-01-7de41dab7eb3.mp4">ビデオを再生する</a>
 
@@ -180,14 +169,14 @@ Type: Demo | Date: 2026-11-24
 ---
 
 <a id="case-5"></a>
-### 事例 5: [機械式時計モデル](https://x.com/ivanfioravanti/status/2125159992542335190) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
+### 事例 5: [機械式時計の3Dモデル](https://x.com/ivanfioravanti/status/2125159992542335190) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 **2 番目のモデルをテストする前に、生成された機械オブジェクトを検査します。**
 
 作成者は 2 つのメディア添付ファイルから GLM-5.4 ウォッチを示し、当時比較実験が進行中だったと述べています。
 
 <table>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.webp" width="520" alt="ビデオ 1 · 機械式時計モデル"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4">ビデオを再生する</a></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-02-fcfdadcbcfd3.webp" width="520" alt="ソース画像 2 · 機械式時計モデル"></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.webp" width="520" alt="ビデオ 1 · 機械式時計の3Dモデル"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4">ビデオを再生する</a></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-02-fcfdadcbcfd3.webp" width="520" alt="ソース画像 2 · 機械式時計の3Dモデル"></td></tr>
 </table>
 
 Type: Demo | Date: 2026-11-24
@@ -195,13 +184,13 @@ Type: Demo | Date: 2026-11-24
 ---
 
 <a id="case-6"></a>
-### 事例 6: [一日中ジャカランダハウス](https://x.com/NFT_Chen/status/2125138973614088267) (作者 [@NFT_Chen](https://x.com/NFT_Chen))
+### 事例 6: [昼も夜もジャカランダの木のある家の周り](https://x.com/NFT_Chen/status/2125138973614088267) (作者 [@NFT_Chen](https://x.com/NFT_Chen))
 
 **光が変化してもシーンの一貫性が保たれているかどうかを確認します。**
 
 映像には、照明が昼から夕方、そして夜に移るにつれて、白いファサードとジャカランダの木が映っています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.webp" width="520" alt="ビデオ 1 · 一日中ジャカランダハウス"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.webp" width="520" alt="ビデオ 1 · 昼も夜もジャカランダの木のある家の周り"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-24
 
@@ -252,7 +241,7 @@ Type: Limit | Date: 2026-11-23
 <a id="case-10"></a>
 ### 事例 10: [ワイヤーフレーム切り替えのある灯台](https://x.com/ItsmeAjayKV/status/2124978706586477050) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**生成された Three.js シーンでライティングとワイヤフレーム コントロールを公開します。**
+**生成された Three.js シーンで視聴者に照明コントロールとワイヤーフレームの切り替えを提供します。**
 
 作成者は、複数の照明設定を備えた灯台と小さな家を含むワンショット シーンを共有しています。
 
@@ -263,13 +252,13 @@ Type: Demo | Date: 2026-11-23
 ---
 
 <a id="case-11"></a>
-### 事例 11: [WebGL2 フォトントレーサー](https://x.com/superalesha/status/2124930242972156027) (作者 [@superalesha](https://x.com/superalesha))
+### 事例 11: [生の WebGL2 のフォトン トレーシング レンダラー](https://x.com/superalesha/status/2124930242972156027) (作者 [@superalesha](https://x.com/superalesha))
 
 **外部ライブラリを使用しないグラフィック実装を依頼してください。**
 
 著者は、GLM-5.4 が OpenCode で 2 つの生の WebGL2 シーンをゼロから構築し、そのビジュアル出力を共有したと報告しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.webp" width="520" alt="ビデオ 1 · WebGL2 フォトントレーサー"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.webp" width="520" alt="ビデオ 1 · 生の WebGL2 のフォトン トレーシング レンダラー"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -278,7 +267,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-12"></a>
 ### 事例 12: [宇宙から地球への飛行](https://x.com/kepochnik/status/2124911437772669313) (作者 [@kepochnik](https://x.com/kepochnik))
 
-**惑星に向かって連続的に移動するカメラのプロトタイプを作成します。**
+**惑星に向かって連続的に移動するカメラを備えたプロトタイプを作成します。**
 
 作成者は結果のフライインを公開し、44 分間の実行をレポートします。
 
@@ -293,7 +282,7 @@ Type: Demo | Date: 2026-11-23
 
 **都市の短いシーンで雨、照明、色を調べます。**
 
-いくつかの投稿が同じデモを配布しており、それは GLM-5.4 によるものだとされています。あるアカウントは、最大限の推論努力で長時間実行されたと報告しています。
+いくつかの投稿が同じデモを共有しており、それは GLM-5.4 によるものだとされています。 1 つのアカウントは、最高の推論設定で長い生成時間を報告します。
 
 関連ソースの投稿 · [@BilalGreyrat](https://x.com/BilalGreyrat/status/2124884777501172045), [@itsfazley](https://x.com/itsfazley/status/2124885765528453299)
 
@@ -308,7 +297,7 @@ Type: Demo | Date: 2026-11-23
 
 **ページをめくる動作を紙のジオラマに組み込みます。**
 
-作者は、日本の旅行シーンを中心に構築されたアニメーション本のために最大限の推論の努力を費やしました。
+作成者は、利用可能な最高の推論設定を使用して、日本旅行に関するポップアップ アニメーション ブックを作成しました。
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-14-01-65add0d8e274.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-14-01-65add0d8e274.webp" width="520" alt="ビデオ 1 · 日本旅行ポップアップブック"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-14-01-65add0d8e274.mp4">ビデオを再生する</a>
 
@@ -319,7 +308,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-15"></a>
 ### 事例 15: [インタラクティブな 3D バードウォッチング](https://x.com/Mr_Salio/status/2124838731345453467) (作者 [@Mr_Salio](https://x.com/Mr_Salio))
 
-**野生生物をクローズアップするには、数学的ジオメトリとシェーダを使用します。**
+**数学的ジオメトリとシェーダーを使用して、野生動物のクローズアップ 3D シーンを作成します。**
 
 Z.ai は、この作品の功績を 夜神不说话 と認めています。起動デモでは数学的ジオメトリとカスタム GLSL シェーダが使用されており、リンクされた X ポストがデモを共有しています。
 
@@ -337,9 +326,9 @@ Type: Demo | Date: 2026-11-23
 <a id="case-16"></a>
 ### 事例 16: [海岸道路上の ASCII アニメーション](https://x.com/qwjcool/status/2124823187016020441) (作者 [@qwjcool](https://x.com/qwjcool))
 
-**長期的に投資する前に、タイプミスが文字通りに処理されていないか確認してください。**
+**長い世代を開始する前に、モデルがタイプミスをどのように解釈するかを確認してください。**
 
-作成者は、GLM-5.4 が 6 時間以上後に自動車のみの結果を生成し、その実行時間を以前の Gemini の実行と比較したと述べています。
+作成者は、6 時間以上後に GLM-5.4 が車のみを含むシーンを生成し、経過時間を以前の Gemini の実行と比較したと報告しています。
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-16-01-e4b290ea0836.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-16-01-e4b290ea0836.webp" width="520" alt="ビデオ 1 · 海岸道路上の ASCII アニメーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-16-01-e4b290ea0836.mp4">ビデオを再生する</a>
 
@@ -381,13 +370,13 @@ Type: Limit | Date: 2026-11-23
 ---
 
 <a id="case-19"></a>
-### 事例 19: [リーパーのボクセルナイトライド](https://x.com/ivanfioravanti/status/2124793951546691814) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
+### 事例 19: [ボクセルシーンで夜に乗る死神](https://x.com/ivanfioravanti/status/2124793951546691814) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 **サウンドとモーションを備えた様式化されたボクセル シーンを生成します。**
 
-制作者によると、反響には月光、長い影、フルアニメーションリグ、サウンドトラックが含まれていたという。
+制作者によると、このシーンには月明かり、長い影、キャラクターをアニメーション化するための完全なセットアップ、サウンドトラックが含まれていたという。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.webp" width="520" alt="ビデオ 1 · リーパーのボクセルナイトライド"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.webp" width="520" alt="ビデオ 1 · ボクセルシーンで夜に乗る死神"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -410,13 +399,13 @@ Type: Demo | Date: 2026-11-23
 ---
 
 <a id="case-21"></a>
-### 事例 21: [東京の街並み再建](https://x.com/RezAIT00/status/2124755397034578258) (作者 [@RezAIT00](https://x.com/RezAIT00))
+### 事例 21: [東京の街並みをデジタルで再現](https://x.com/RezAIT00/status/2124755397034578258) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
 **都市のシーンのレイアウト、照明、奥行きを確認します。**
 
 クリエイターは東京のストリートの GLM-5.4 映像を共有し、ソース投稿でビルドについて説明しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.webp" width="520" alt="ビデオ 1 · 東京の街並み再建"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.webp" width="520" alt="ビデオ 1 · 東京の街並みをデジタルで再現"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -425,7 +414,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-22"></a>
 ### 事例 22: [パリの街路再建](https://x.com/RezAIT00/status/2124754993353719994) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
-**生成された都市シーンが意図した場所と同じであるかどうかを確認します。**
+**生成された都市シーンが目的の都市として認識できるかどうかを確認します。**
 
 クリエイターはGLM-5.4で生成したパリのシーンの映像を投稿しています。
 
@@ -436,13 +425,13 @@ Type: Demo | Date: 2026-11-23
 ---
 
 <a id="case-23"></a>
-### 事例 23: [ハローハローミュージカルアニメーション](https://x.com/mikeluan123/status/2124727805409980521) (作者 [@mikeluan123](https://x.com/mikeluan123))
+### 事例 23: [Hello! Hello! ミュージックビデオアニメーション](https://x.com/mikeluan123/status/2124727805409980521) (作者 [@mikeluan123](https://x.com/mikeluan123))
 
 **ビジュアルと音楽をビデオ ワークフローの別個の部分として調整します。**
 
 Mike Luan は制作に GLM-5.4 を使用し、HTML と Canvas でビジュアルをレンダリングし、サウンドトラックには別の音楽生成モデルを使用しました。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.webp" width="520" alt="ビデオ 1 · ハローハローミュージカルアニメーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.webp" width="520" alt="ビデオ 1 · Hello! Hello! ミュージックビデオアニメーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -451,7 +440,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-24"></a>
 ### 事例 24: [雪景色の生成に失敗しました](https://x.com/loktar00/status/2124765267066491329) (作者 [@loktar00](https://x.com/loktar00))
 
-**追加のターンが最初のエラーから回復するかどうかを確認します。**
+**フォローアップ メッセージを送信すると、モデルの最初の試行でエラーが解決されるかどうかを確認します。**
 
 著者は最初の試みのエラーを共有し、その後の試みについて説明しています。
 
@@ -490,13 +479,13 @@ Type: Limit | Date: 2026-11-23
 ---
 
 <a id="case-27"></a>
-### 事例 27: [4 回の反復後のサイクリング ペリカン](https://x.com/xiangning0/status/2124763740713435563) (作者 [@xiangning0](https://x.com/xiangning0))
+### 事例 27: [4 回の反復を経て自転車に乗るペリカン](https://x.com/xiangning0/status/2124763740713435563) (作者 [@xiangning0](https://x.com/xiangning0))
 
 **繰り返し生成が配信までの時間にどのような影響を与えるかを追跡します。**
 
 著者は、モデルが 4 つのバージョンを反復し、最終的なアニメーションを返すまでに 1 時間以上かかったと報告しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.webp" width="520" alt="ビデオ 1 · 4 回の反復後のサイクリング ペリカン"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.webp" width="520" alt="ビデオ 1 · 4 回の反復を経て自転車に乗るペリカン"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -505,7 +494,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-28"></a>
 ### 事例 28: [中国東北部から南極までサイクリングするペリカン](https://x.com/NFT_Chen/status/2124740212744192088) (作者 [@NFT_Chen](https://x.com/NFT_Chen))
 
-**ルートの進行状況を複数のインターフェイス インジケーターにリンクします。**
+**キャラクターがルートに沿って進むにつれて、いくつかのユーザー インターフェイス インジケーターをまとめて更新します。**
 
 作成者は、シーンの変化に応じて距離、温度、ルート マップ、進行状況バーを更新するインタラクティブ ページを表示します。
 
@@ -520,9 +509,9 @@ Type: Demo | Date: 2026-11-23
 <a id="case-29"></a>
 ### 事例 29: [Brickworld ゲームプロトタイプ](https://x.com/louszbd/status/2124763783805694457) (作者 [@louszbd](https://x.com/louszbd))
 
-**定義されたエンドポイントを使用して小さなゲームを構築します。**
+**明確なフィニッシュラインを持つショートゲームを作成します。**
 
-作成者は、ランチパッドで終了するゲームについて説明しています。公開された映像にはマップ、得点、目標が示されている。
+作成者は、プレイヤーがロケット発射台に到達すると終了するゲームについて説明しています。ビデオでは、マップ、ポイント、目標が示されています。
 
 関連ソースの投稿 · [@testingcatalog](https://x.com/testingcatalog/status/2124825630852194638), [@karanC_12](https://x.com/karanC_12/status/2124772516401168823)
 
@@ -548,13 +537,13 @@ Type: Demo | Date: 2026-11-25
 ---
 
 <a id="case-31"></a>
-### 事例 31: [派遣ライダーゲーム](https://x.com/loktar00/status/2125102425824710670) (作者 [@loktar00](https://x.com/loktar00))
+### 事例 31: [宅配便ライダー ゲーム プロトタイプ](https://x.com/loktar00/status/2125102425824710670) (作者 [@loktar00](https://x.com/loktar00))
 
-**ゲームプレイ中のカメラの変化を調べてください。**
+**ゲームプレイ中にカメラの視点を変更してみてください。**
 
 ゲームの作成者は、予期しない視点の変更を呼び出し、実行中のプロトタイプでそれを示しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.webp" width="520" alt="ビデオ 1 · 派遣ライダーゲーム"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.webp" width="520" alt="ビデオ 1 · 宅配便ライダー ゲーム プロトタイプ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-24
 
@@ -574,13 +563,13 @@ Type: Demo | Date: 2026-11-24
 ---
 
 <a id="case-33"></a>
-### 事例 33: [夜明けのトレイルランニング ゲーム](https://x.com/izag82161/status/2124926484565647535) (作者 [@izag82161](https://x.com/izag82161))
+### 事例 33: [夜明けのトレイル ランニング ビデオ ゲーム](https://x.com/izag82161/status/2124926484565647535) (作者 [@izag82161](https://x.com/izag82161))
 
 **トレイルランニング ゲームの外観と動きをプロトタイプ化します。**
 
-作成者は、最初の明るい山の尾根に設定されたプレイアブルなプロトタイプのビデオを共有しています。
+作成者は、日の出時に山の尾根でトレイルランニングのプロトタイプを撮影したビデオを投稿します。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.webp" width="520" alt="ビデオ 1 · 夜明けのトレイルランニング ゲーム"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.webp" width="520" alt="ビデオ 1 · 夜明けのトレイル ランニング ビデオ ゲーム"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -602,13 +591,13 @@ Type: Limit | Date: 2026-11-23
 ## 📚 業務と研究
 
 <a id="case-35"></a>
-### 事例 35: [2分間の論文解説者](https://x.com/askalphaxiv/status/2124901790193967187) (作者 [@askalphaxiv](https://x.com/askalphaxiv))
+### 事例 35: [研究論文を説明する 2 分間のビデオ](https://x.com/askalphaxiv/status/2124901790193967187) (作者 [@askalphaxiv](https://x.com/askalphaxiv))
 
-**研究論文を読者が視聴できる短い説明に変えます。**
+**研究論文を短い説明ビデオに要約します。**
 
 alphaXiv は論文からビデオへのワークフローを示しており、トレンド論文のビデオがホームページで視聴できると述べています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.webp" width="520" alt="ビデオ 1 · 2分間の論文解説者"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.webp" width="520" alt="ビデオ 1 · 研究論文を説明する 2 分間のビデオ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4">ビデオを再生する</a>
 
 Type: Integration | Date: 2026-11-23
 
@@ -619,7 +608,7 @@ Type: Integration | Date: 2026-11-23
 <a id="case-36"></a>
 ### 事例 36: [クリスマスパークのアイスリンク](https://x.com/ItsmeAjayKV/status/2125745097430216940) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**混雑したアイソメトリック シーンのワンショット生成を比較します。**
+**モデルが単一のリクエストからビジーなアイソメトリック シーンを生成する方法を比較します。**
 
 著者は、GLM-5.4 と DeepSeek で同じプロンプトを実行し、スケーターの動き、シーンのスケール、トークンの使用状況を比較しました。
 
@@ -645,9 +634,9 @@ Type: Evaluation | Date: 2026-11-26
 <a id="case-38"></a>
 ### 事例 38: [貨物船転覆シミュレーション](https://x.com/AlicanKiraz0/status/2125643741616861346) (作者 [@AlicanKiraz0](https://x.com/AlicanKiraz0))
 
-**シード間での波、洪水、衝突の挙動を評価します。**
+**さまざまなランダム シードの下で、波、船への浸水、衝突を評価します。**
 
-著者は、静的および動的トライアルを含め、船舶物理学タスクの GLM-5.4 実装と DeepSeek 実装を 4 つのシード間で比較しました。
+著者は、静的および動的トライアルで 4 つのランダム シードを使用した船舶物理タスクの GLM-5.4 と DeepSeek の実装を比較しました。
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-38-01-635c4f48996b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-38-01-635c4f48996b.webp" width="520" alt="ビデオ 1 · 貨物船転覆シミュレーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-38-01-635c4f48996b.mp4">ビデオを再生する</a>
 
@@ -658,7 +647,7 @@ Type: Benchmark | Date: 2026-11-25
 <a id="case-39"></a>
 ### 事例 39: [竹林とパンダのジオラマ](https://x.com/ItsmeAjayKV/status/2125544058680651964) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**共有プロンプトで霧、斜面、オブジェクトの可視性を比較します。**
+**同じプロンプトを使用して、霧、地形の傾斜、オブジェクトの可視性を比較します。**
 
 同じタスクを GLM-5.4 と DeepSeek で実行しました。作成者は、地形、霧、パンダの可視性、シーンの密度について説明します。
 
@@ -682,13 +671,13 @@ Type: Evaluation | Date: 2026-11-25
 ---
 
 <a id="case-41"></a>
-### 事例 41: [Opus 5.5に対するペリカンテスト](https://x.com/filicroval/status/2125300216257749281) (作者 [@filicroval](https://x.com/filicroval))
+### 事例 41: [自転車に乗るペリカンとOpus 5.5の比較](https://x.com/filicroval/status/2125300216257749281) (作者 [@filicroval](https://x.com/filicroval))
 
-**一致したプロンプトのビジュアル実行のコストを追跡します。**
+**2 つのモデルが同じプロンプトを受け取った場合の 2 つのモデルの生成コストを追跡します。**
 
 著者は、同じプロンプトが両方のモデルに使用されたと述べ、GLM の実行コストが低くなったと報告しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.webp" width="520" alt="ビデオ 1 · Opus 5.5に対するペリカンテスト"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.webp" width="520" alt="ビデオ 1 · 自転車に乗るペリカンとOpus 5.5の比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-24
 
@@ -708,13 +697,13 @@ Type: Evaluation | Date: 2026-11-24
 ---
 
 <a id="case-43"></a>
-### 事例 43: [HungerG と GLM が 1 つのプロンプトで表示される](https://x.com/notjazii/status/2125209375782601108) (作者 [@notjazii](https://x.com/notjazii))
+### 事例 43: [同じプロンプト上の HungerG と GLM](https://x.com/notjazii/status/2125209375782601108) (作者 [@notjazii](https://x.com/notjazii))
 
-**各モデルの利用可能な最高の労力での経過時間とトークンを比較します。**
+**各モデルが提供する最高の推論設定での経過時間と消費されたトークンの数を比較します。**
 
 作成者は共有プロンプトを使用してレポートを作成し、独自の設定でさまざまなランタイムとトークン消費を記録します。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.webp" width="520" alt="ビデオ 1 · HungerG と GLM が 1 つのプロンプトで表示される"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.webp" width="520" alt="ビデオ 1 · 同じプロンプト上の HungerG と GLM"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-24
 
@@ -740,7 +729,7 @@ Type: Evaluation | Date: 2026-11-23
 <a id="case-45"></a>
 ### 事例 45: [ロケット動力のテスラ SVG](https://x.com/leo114119/status/2125039198117749127) (作者 [@leo114119](https://x.com/leo114119))
 
-**被写界深度、排気ガス、視覚的な構成を比較します。**
+**被写界深度、ロケット排気、構図を比較します。**
 
 SVG テストを並べて、GLM-5.4 と Gemini 4 Neon の深度処理とライティングを比較します。
 
@@ -751,40 +740,40 @@ Type: Evaluation | Date: 2026-11-24
 ---
 
 <a id="case-46"></a>
-### 事例 46: [1 つのプロンプトでの水のレンダリング](https://x.com/ItsmeAjayKV/status/2125019064225468475) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+### 事例 46: [同じプロンプトによる水のレンダリングの比較](https://x.com/ItsmeAjayKV/status/2125019064225468475) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**水面を一発生成で評価します。**
+**1つのリクエストから生成されたマテリアルと水面の反射を比較します。**
 
 作成者は、GLM-5.4 と DeepSeek がツール呼び出しなしで同じプロンプトを使用し、水の処理を比較したと述べています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.webp" width="520" alt="ビデオ 1 · 1 つのプロンプトでの水のレンダリング"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.webp" width="520" alt="ビデオ 1 · 同じプロンプトによる水のレンダリングの比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-24
 
 ---
 
 <a id="case-47"></a>
-### 事例 47: [Pelican の 4 つの GLM リリース間でのサイクリング](https://x.com/simonw/status/2125017693917155424) (作者 [@simonw](https://x.com/simonw))
+### 事例 47: [4 つの GLM バージョンで自転車に乗るペリカン](https://x.com/simonw/status/2125017693917155424) (作者 [@simonw](https://x.com/simonw))
 
 **同じ描画チャレンジを使用して、リリース間の変更を見つけます。**
 
 Simon Willison はバージョン 5.1 から 5.4 を比較し、5.2 と 5.3 の間のビジュアル スタイルの変化を強調しています。
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-47-01-96266cfde9b0.webp" width="520" alt="ソース画像 1 · Pelican の 4 つの GLM リリース間でのサイクリング">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-47-01-96266cfde9b0.webp" width="520" alt="ソース画像 1 · 4 つの GLM バージョンで自転車に乗るペリカン">
 
 Type: Evaluation | Date: 2026-11-24
 
 ---
 
 <a id="case-48"></a>
-### 事例 48: [ZCode 描画サンプラー](https://x.com/leo114119/status/2125007234971164783) (作者 [@leo114119](https://x.com/leo114119))
+### 事例 48: [ZCodeで作成した図面集](https://x.com/leo114119/status/2125007234971164783) (作者 [@leo114119](https://x.com/leo114119))
 
-**実行時間とトークンを追跡しながら、描画された複数のオブジェクトを比較します。**
+**経過時間とトークンの使用状況を追跡しながら、さまざまなオブジェクトの描画を比較します。**
 
 この投稿には GLM-5.4 と Gemini 4 Neon のスクリーンショットが含まれており、ZCode の実行時間とトークンの使用状況が記録されています。
 
 <table>
-<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-01-8714a6340e24.webp" width="520" alt="ソース画像 1 · ZCode 描画サンプラー"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-02-31db5ae02082.webp" width="520" alt="ソース画像 2 · ZCode 描画サンプラー"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-01-8714a6340e24.webp" width="520" alt="ソース画像 1 · ZCodeで作成した図面集"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-02-31db5ae02082.webp" width="520" alt="ソース画像 2 · ZCodeで作成した図面集"></td></tr>
 </table>
 
 Type: Evaluation | Date: 2026-11-23
@@ -807,7 +796,7 @@ Type: Evaluation | Date: 2026-11-23
 <a id="case-50"></a>
 ### 事例 50: [2 つのモデルにわたるゲームのプレイアビリティ](https://x.com/JustinGorya/status/2124968064529662244) (作者 [@JustinGorya](https://x.com/JustinGorya))
 
-**各ビルドをプレイし、配信時間とともにオブジェクト ロジックをチェックします。**
+**ゲームの各バージョンをプレイし、オブジェクトがどのように動作するかをテストし、各ビルドの生成にかかる時間を比較します。**
 
 テスターは両方のビルドのバグとインタラクティブな動作について説明します。 Gemini 4 NeonはDevinで動作したため、ツールが異なります。
 
@@ -833,13 +822,13 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-52"></a>
-### 事例 52: [ヒマワリに蜂](https://x.com/loktar00/status/2124931575372509439) (作者 [@loktar00](https://x.com/loktar00))
+### 事例 52: [ヒマワリにとまるミツバチ](https://x.com/loktar00/status/2124931575372509439) (作者 [@loktar00](https://x.com/loktar00))
 
 **小さな自然のシーンで 2 つのモデルの出力を比較します。**
 
 作成者は、ミツバチとヒマワリのタスクに関する GLM-5.4 と DeepSeek の結果を並べて公開しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-52-01-b84a3d8b7c9b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-52-01-b84a3d8b7c9b.webp" width="520" alt="ビデオ 1 · ヒマワリに蜂"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-52-01-b84a3d8b7c9b.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-52-01-b84a3d8b7c9b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-52-01-b84a3d8b7c9b.webp" width="520" alt="ビデオ 1 · ヒマワリにとまるミツバチ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-52-01-b84a3d8b7c9b.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -859,26 +848,26 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-54"></a>
-### 事例 54: [水族館の侵入シミュレーション](https://x.com/plotarmordev/status/2124896438295638375) (作者 [@plotarmordev](https://x.com/plotarmordev))
+### 事例 54: [壊れた水槽のシミュレーション](https://x.com/plotarmordev/status/2124896438295638375) (作者 [@plotarmordev](https://x.com/plotarmordev))
 
-**ダイナミクスを比較する前に、シミュレーションで負荷が構築されていることを確認してください。**
+**シミュレートされたモーションを比較する前に、生成された各シミュレーション ページが開くことを確認します。**
 
 著者は、最初の GLM-5.4 ページの読み込みに失敗し、Opus 5.5 バージョンでは水位の低下が示されたと報告しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.webp" width="520" alt="ビデオ 1 · 水族館の侵入シミュレーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.webp" width="520" alt="ビデオ 1 · 壊れた水槽のシミュレーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4">ビデオを再生する</a>
 
 Type: Limit | Date: 2026-11-23
 
 ---
 
 <a id="case-55"></a>
-### 事例 55: [ミニチュア ポッド レーサー プロトタイプ](https://x.com/loktar00/status/2124887319161590107) (作者 [@loktar00](https://x.com/loktar00))
+### 事例 55: [ミニチュアの未来的なレーシング ゲームのプロトタイプ](https://x.com/loktar00/status/2124887319161590107) (作者 [@loktar00](https://x.com/loktar00))
 
 **2 つのモデルが小規模なレーシング ゲームをどのように演出するかを比較します。**
 
 作成者は、GLM-5.4 と DeepSeek Flash のバージョンを 1 つのビデオで並べて紹介しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.webp" width="520" alt="ビデオ 1 · ミニチュア ポッド レーサー プロトタイプ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.webp" width="520" alt="ビデオ 1 · ミニチュアの未来的なレーシング ゲームのプロトタイプ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -889,7 +878,7 @@ Type: Evaluation | Date: 2026-11-23
 
 **イラストの夜景を比較し、その構築時間を記録します。**
 
-作成者は、このストリートコートブリーフで、Gemini 4 Neon で 11 分、GLM-5.4 で約 108 分を報告しています。
+制作者によると、このストリートバスケットボールのシーンはGemini 4 Neonでは11分、GLM-5.4では約108分かかったそうです。
 
 <table>
 <tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-01-40737ae37033.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-01-40737ae37033.webp" width="520" alt="ビデオ 1 · 桜のバスケットボールコート"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-01-40737ae37033.mp4">ビデオを再生する</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-02-3a0c8ca382e9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-02-3a0c8ca382e9.webp" width="520" alt="ビデオ 2 · 桜のバスケットボールコート"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-02-3a0c8ca382e9.mp4">ビデオを再生する</a></td></tr>
@@ -900,13 +889,13 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-57"></a>
-### 事例 57: [サイクリング ペリカンをアニメーション化する 3 つのモデル](https://x.com/bebuu_ai/status/2124827231025537347) (作者 [@bebuu_ai](https://x.com/bebuu_ai))
+### 事例 57: [3 つのモデルによるアニメーションで自転車に乗るペリカン](https://x.com/bebuu_ai/status/2124827231025537347) (作者 [@bebuu_ai](https://x.com/bebuu_ai))
 
 **1 つのブリーフで 3 つのモデルからのアニメーション出力を比較します。**
 
 著者は、サイクリング ペリカン チャレンジにおける GPT-6.2 Astra、GLM-5.4、Gemini 4 Neon の結果を示しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.webp" width="520" alt="ビデオ 1 · サイクリング ペリカンをアニメーション化する 3 つのモデル"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.webp" width="520" alt="ビデオ 1 · 3 つのモデルによるアニメーションで自転車に乗るペリカン"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -926,17 +915,17 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-59"></a>
-### 事例 59: [単一の HTML ファイルでクジャクを循環させる](https://x.com/SahilPanhotra/status/2124798575809077306) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
+### 事例 59: [単一の HTML ファイルで自転車に乗るクジャク](https://x.com/SahilPanhotra/status/2124798575809077306) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-**羽根のディテール、自転車の形状、構成を比較します。**
+**羽根のディテール、自転車の形状、視覚的な構成を比較します。**
 
 作成者は単一ファイルの SVG チャレンジを使用し、Opus 5.5 との比較を含む、GLM-5.4 の結果と並列バリアントを共有します。
 
 関連ソースの投稿 · [@SahilPanhotra](https://x.com/SahilPanhotra/status/2124781320182374732), [@SahilPanhotra](https://x.com/SahilPanhotra/status/2124773787006840914), [@xingzengji](https://x.com/xingzengji/status/2124793567260639395)
 
 <table>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.webp" width="520" alt="ビデオ 1 · 単一の HTML ファイルでクジャクを循環させる"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4">ビデオを再生する</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.webp" width="520" alt="ビデオ 2 · 単一の HTML ファイルでクジャクを循環させる"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4">ビデオを再生する</a></td></tr>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.webp" width="520" alt="ビデオ 3 · 単一の HTML ファイルでクジャクを循環させる"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4">ビデオを再生する</a></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.webp" width="520" alt="ビデオ 1 · 単一の HTML ファイルで自転車に乗るクジャク"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4">ビデオを再生する</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.webp" width="520" alt="ビデオ 2 · 単一の HTML ファイルで自転車に乗るクジャク"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4">ビデオを再生する</a></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.webp" width="520" alt="ビデオ 3 · 単一の HTML ファイルで自転車に乗るクジャク"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4">ビデオを再生する</a></td></tr>
 </table>
 
 Type: Evaluation | Date: 2026-11-23
@@ -944,27 +933,27 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-60"></a>
-### 事例 60: [GLM 世代にわたるフロッガー](https://x.com/ivanfioravanti/status/2124785920683520487) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
+### 事例 60: [2 つの GLM バージョンにわたるゲーム Frogger](https://x.com/ivanfioravanti/status/2124785920683520487) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-**変更されていないゲーム プロンプトでスプライトとアニメーションの選択を比較します。**
+**同じゲームプレイ プロンプトから生成されたキャラクター スプライトとアニメーションを比較します。**
 
-作成者は GLM-5.4 と GLM-5.2 で同じプロンプトを実行し、新しいビルドのスプライトとアニメーションのアイデアを呼び出しました。
+作成者は GLM-5.4 と GLM-5.2 で同じプロンプトを実行し、新しいバージョンのスプライトとキャラクター アニメーションを指摘しました。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.webp" width="520" alt="ビデオ 1 · GLM 世代にわたるフロッガー"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.webp" width="520" alt="ビデオ 1 · 2 つの GLM バージョンにわたるゲーム Frogger"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-23
 
 ---
 
 <a id="case-61"></a>
-### 事例 61: [ガウシアン スプラ 雪の村](https://x.com/loktar00/status/2124775277482086796) (作者 [@loktar00](https://x.com/loktar00))
+### 事例 61: [Gaussian Splat でレンダリングされた雪の村](https://x.com/loktar00/status/2124775277482086796) (作者 [@loktar00](https://x.com/loktar00))
 
 **同じ雪に覆われた村の視覚的な扱いを比較してください。**
 
 著者はまず GLM-5.4 と DeepSeek Flash を比較し、GPT-6.2 Astra との 2 番目の比較を追加します。
 
 <table>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.webp" width="520" alt="ビデオ 1 · ガウシアン スプラ 雪の村"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4">ビデオを再生する</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.webp" width="520" alt="ビデオ 2 · ガウシアン スプラ 雪の村"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4">ビデオを再生する</a></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.webp" width="520" alt="ビデオ 1 · Gaussian Splat でレンダリングされた雪の村"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4">ビデオを再生する</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.webp" width="520" alt="ビデオ 2 · Gaussian Splat でレンダリングされた雪の村"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4">ビデオを再生する</a></td></tr>
 </table>
 
 Type: Evaluation | Date: 2026-11-23
@@ -976,7 +965,7 @@ Type: Evaluation | Date: 2026-11-23
 
 **さまざまな設定で濡れた表面の反射と照明を比較します。**
 
-作成者は、GLM-5.3 および Gemini 4 Hydrogen との比較とともに、GLM-5.4 を最大限の推論努力で投稿しました。
+作成者は、GLM-5.3 および Gemini 4 Hydrogen との比較とともに、高および最大推論設定での GLM-5.4 の結果を投稿しました。
 
 関連ソースの投稿 · [@leo114119](https://x.com/leo114119/status/2124758230543093796), [@leo114119](https://x.com/leo114119/status/2124755743056535781)
 
@@ -990,13 +979,13 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-63"></a>
-### 事例 63: [浮島と水をワンパスで](https://x.com/ItsmeAjayKV/status/2124763173526094324) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+### 事例 63: [ひとつのリクエストから生まれる浮島と水](https://x.com/ItsmeAjayKV/status/2124763173526094324) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**構造の完全性と水の統合をワンショットで比較します。**
+**モデルが 1 つの要求に対して構造を完成し、自然に水を接続するかどうかを比較します。**
 
 著者は GLM-5.4 と Qwen4-max の結果を共有し、シーンの構造と水との関係について説明します。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.webp" width="520" alt="ビデオ 1 · 浮島と水をワンパスで"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.webp" width="520" alt="ビデオ 1 · ひとつのリクエストから生まれる浮島と水"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -1005,9 +994,9 @@ Type: Evaluation | Date: 2026-11-23
 <a id="case-64"></a>
 ### 事例 64: [4 つのモデルにわたる 3D シーンの品質](https://x.com/SPAC89/status/2124760560445030409) (作者 [@SPAC89](https://x.com/SPAC89))
 
-**モデルの努力設定とともにビジュアル出力を評価します。**
+**レンダリングされたシーンを、各モデルで使用される推論設定とともに評価します。**
 
-著者は、GLM-5.4、Gemini、Opus、Fable を含む 3D 比較を共有し、最大の努力で費やされた時間について説明します。
+著者は、GLM-5.4、Gemini、Opus、Fable を含む 3D 比較を共有し、最大推論設定で費やした時間について説明します。
 
 関連ソースの投稿 · [@SPAC89](https://x.com/SPAC89/status/2124828293505409471)
 
@@ -1037,20 +1026,20 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-66"></a>
-### 事例 66: [2 つの GLM バージョンにわたるムーンウォーク アニメーション](https://x.com/LatentOperatorX/status/2124757545701269827) (作者 [@LatentOperatorX](https://x.com/LatentOperatorX))
+### 事例 66: [2 つの GLM バージョンによるムーンウォーク ダンスのアニメーション](https://x.com/LatentOperatorX/status/2124757545701269827) (作者 [@LatentOperatorX](https://x.com/LatentOperatorX))
 
-**経過時間と実行コストを固定タスク設定と比較します。**
+**タスク設定を同じにして、経過時間と生成コストを比較します。**
 
 著者は、同じプロンプトと設定で GLM-5.3 と GLM-5.4 を実行したことを報告し、2 つの出力を公開しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.webp" width="520" alt="ビデオ 1 · 2 つの GLM バージョンにわたるムーンウォーク アニメーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.webp" width="520" alt="ビデオ 1 · 2 つの GLM バージョンによるムーンウォーク ダンスのアニメーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-23
 
 ---
 
 <a id="case-67"></a>
-### 事例 67: [ZCode サイクリング ペリカン対ジェミニ](https://x.com/leo114119/status/2124730925233885656) (作者 [@leo114119](https://x.com/leo114119))
+### 事例 67: [ZCodeで自転車に乗るペリカンとGeminiの比較](https://x.com/leo114119/status/2124730925233885656) (作者 [@leo114119](https://x.com/leo114119))
 
 **環境構成をキャラクターや自転車の詳細と比較します。**
 
@@ -1059,8 +1048,8 @@ Type: Evaluation | Date: 2026-11-23
 関連ソースの投稿 · [@leo114119](https://x.com/leo114119/status/2124730278992367846), [@leo114119](https://x.com/leo114119/status/2124723789133213993), [@wanxubo](https://x.com/wanxubo/status/2124731136744260033)
 
 <table>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.webp" width="520" alt="ビデオ 1 · ZCode サイクリング ペリカン対ジェミニ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4">ビデオを再生する</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.webp" width="520" alt="ビデオ 2 · ZCode サイクリング ペリカン対ジェミニ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4">ビデオを再生する</a></td></tr>
-<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-03-b549bca4479e.webp" width="520" alt="ソース画像 3 · ZCode サイクリング ペリカン対ジェミニ"></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.webp" width="520" alt="ビデオ 1 · ZCodeで自転車に乗るペリカンとGeminiの比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4">ビデオを再生する</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.webp" width="520" alt="ビデオ 2 · ZCodeで自転車に乗るペリカンとGeminiの比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4">ビデオを再生する</a></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-03-b549bca4479e.webp" width="520" alt="ソース画像 3 · ZCodeで自転車に乗るペリカンとGeminiの比較"></td></tr>
 </table>
 
 Type: Evaluation | Date: 2026-11-23
@@ -1068,13 +1057,13 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-68"></a>
-### 事例 68: [GLM-5.3 および 5.4 でのペリカン アニメーション](https://x.com/aiislove666/status/2124729233750815033) (作者 [@aiislove666](https://x.com/aiislove666))
+### 事例 68: [GLM-5.3と5.4で自転車に乗るペリカン](https://x.com/aiislove666/status/2124729233750815033) (作者 [@aiislove666](https://x.com/aiislove666))
 
 **2 つのリリースが同じビジュアル テストにどのように取り組んでいるかをご覧ください。**
 
 作成者は両方のサイクリング ペリカンの結果を並べて公開しています。
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.webp" width="520" alt="ビデオ 1 · GLM-5.3 および 5.4 でのペリカン アニメーション"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.webp" width="520" alt="ビデオ 1 · GLM-5.3と5.4で自転車に乗るペリカン"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -1114,15 +1103,15 @@ Type: Evaluation | Date: 2026-11-22
 ---
 
 <a id="case-71"></a>
-### 事例 71: [ダウンアンダー カンガルー サイクリング SVG](https://x.com/leo114119/status/2124409905046261784) (作者 [@leo114119](https://x.com/leo114119))
+### 事例 71: [自転車に乗るオーストラリアのカンガルーの SVG](https://x.com/leo114119/status/2124409905046261784) (作者 [@leo114119](https://x.com/leo114119))
 
-**関連するサイクリング チャレンジについて 2 つのモデル世代を比較します。**
+**自転車に乗っているキャラクターのアニメーションで 2 つの GLM モデル バージョンを比較します。**
 
 作成者は GLM-5.4 のプレビュー版と GLM-5.3 の出力を比較しています。2 件目の投稿には、元の作者の名前が記載されています。
 
 関連ソースの投稿 · [@ItsmeAjayKV](https://x.com/ItsmeAjayKV/status/2124447380158509143)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.webp" width="520" alt="ビデオ 1 · ダウンアンダー カンガルー サイクリング SVG"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4">ビデオを再生する</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.webp" width="520" alt="ビデオ 1 · 自転車に乗るオーストラリアのカンガルーの SVG"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-22
 
@@ -1133,7 +1122,7 @@ Type: Evaluation | Date: 2026-11-22
 
 **生成された設計がその物理的な前提に対処しているかどうかを確認します。**
 
-Gemini 4 Neon とのプレビュー比較では、月には風の欠如があることがわかります。
+Gemini 4 Neon とのプレビュー比較により、月の風の欠如が制約として特定されます。
 
 関連ソースの投稿 · [@leo114119](https://x.com/leo114119/status/2124391946756231313)
 
@@ -1161,7 +1150,7 @@ Type: Evaluation | Date: 2026-11-25
 <a id="case-74"></a>
 ### 事例 74: [夜に光るキノコ](https://x.com/filicroval/status/2125346218565914723) (作者 [@filicroval](https://x.com/filicroval))
 
-**低照度のシーンに対する 2 つのマッチド プロンプト アプローチを比較します。**
+**同じプロンプトを使用して、夜間のシーンで 2 つのモデルを比較します。**
 
 著者は、このテストでは GLM-5.4 と Opus 5.5 の出力が似ているように見えたと述べています。
 
@@ -1174,7 +1163,7 @@ Type: Evaluation | Date: 2026-11-24
 <a id="case-75"></a>
 ### 事例 75: [ベースラインが失敗した 3 つのモデルのシーン](https://x.com/loktar00/status/2124968349020930400) (作者 [@loktar00](https://x.com/loktar00))
 
-**比較証拠を選択するときに、失敗した実行を表示したままにします。**
+**目に見える比較とともに使用可能な結果を生成しなかったドキュメント モデルの実行。**
 
 著者は、最初の Inkling Mini の実行が使用可能な結果を生成できなかった後の GLM-5.4、DeepSeek Flash、および GPT-6.2 Astra を示しています。
 

@@ -2,20 +2,9 @@
 
 <a href="https://www.zhipuai.cn/zh/news/164?utm_source=github&utm_medium=banner&utm_campaign=awesome-glm-5-4-use-cases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/banner/glm-5-4-use-cases-banner.png" alt="GLM-5.4 kullanım örnekleri" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
-[![GLM-5.4 modelini ZCode’da deneyin](https://img.shields.io/badge/GLM--5.4_modelini_ZCode%E2%80%99da_deneyin-2563EB)](https://zcode.z.ai/en?utm_source=github&utm_medium=badge&utm_campaign=awesome-glm-5-4-use-cases&utm_content=model_try)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![GLM-5.4 modelini ZCode’da deneyin](https://img.shields.io/badge/GLM--5.4_modelini_ZCode%E2%80%99da_deneyin-2563EB)](https://zcode.z.ai/en?utm_source=github&utm_medium=badge&utm_campaign=awesome-glm-5-4-use-cases&utm_content=model_try)
 
-[![English](https://img.shields.io/badge/English-111111)](README.md)
-[![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md)
-[![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md)
-[![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md)
-[![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md)
-[![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md)
-[![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md)
-[![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md)
-[![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md)
-[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md)
-[![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
+[![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
 
@@ -43,80 +32,80 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 | Örnek | Kategori | Gösterilenler | Tür |
 | --- | --- | --- | --- |
 | [Gündüz-gece kontrollerine sahip çam kabini](#case-1) | 3B, Animasyon ve Video | Etkileşimli aydınlatma ve hava durumuyla küçük bir sahne oluşturun. | Demo |
-| [Avustralya taşra dioraması](#case-2) | 3B, Animasyon ve Video | Hareket eden hayvanlar ve gün batımı ışıklarıyla manzarayı engelleyin. | Demo |
+| [Avustralya taşra dioraması](#case-2) | 3B, Animasyon ve Video | Animasyonlu hayvanlar ve gün batımı aydınlatmasıyla bir manzaranın temel düzenini oluşturun. | Demo |
 | [Blender ay görevi animasyonu](#case-3) | 3B, Animasyon ve Video | Kod odaklı bir animasyonun bir ay görevini nasıl gerçekleştirdiğini görün. | Demo |
 | [Bir ejderhanın bakış açısından uçan pagoda](#case-4) | 3B, Animasyon ve Video | Yönlendirilmiş bir kamera bakış açısı etrafında bir sahne oluşturun. | Demo |
-| [Mekanik saat modeli](#case-5) | 3B, Animasyon ve Video | İkinci bir modeli test etmeden önce oluşturulan mekanik nesneyi inceleyin. | Demo |
-| [Gün boyunca Jacaranda evi](#case-6) | 3B, Animasyon ve Video | Bir sahnenin değişen ışık altında tutarlı kalıp kalmadığını kontrol edin. | Demo |
+| [Mekanik bir saatin 3 boyutlu modeli](#case-5) | 3B, Animasyon ve Video | İkinci bir modeli test etmeden önce oluşturulan mekanik nesneyi inceleyin. | Demo |
+| [Jakaranda ağacı olan bir evin etrafında gece gündüz](#case-6) | 3B, Animasyon ve Video | Bir sahnenin değişen ışık altında tutarlı kalıp kalmadığını kontrol edin. | Demo |
 | [Bitmemiş 3D roket fırlatma](#case-7) | 3B, Animasyon ve Video | Karmaşık bir 3B oluşturma görevi için bir zaman sınırı belirleyin. | Limit |
 | [Yüzen voksel kuleleri](#case-8) | 3B, Animasyon ve Video | Çok nesneli bir voksel sahnesindeki çeşitliliği inceleyin. | Demo |
 | [Vuruşla senkronize parçacık animasyonu](#case-9) | 3B, Animasyon ve Video | Oluşturulan bir animasyonun performans hedefini karşılayıp karşılamadığını kontrol edin. | Limit |
-| [Tel kafes geçişli deniz feneri](#case-10) | 3B, Animasyon ve Video | Oluşturulan bir Three.js sahnesinde aydınlatma ve tel çerçeve kontrollerini gösterin. | Demo |
-| [WebGL2 foton izleyici](#case-11) | 3B, Animasyon ve Video | Harici kütüphaneler olmadan bir grafik uygulaması isteyin. | Demo |
-| [Uzaydan Dünya'ya uçuş](#case-12) | 3B, Animasyon ve Video | Bir gezegene doğru sürekli bir kamera hareketinin prototipini yapın. | Demo |
+| [Tel kafes geçişli deniz feneri](#case-10) | 3B, Animasyon ve Video | Oluşturulan bir Three.js sahnesinde izleyicilere aydınlatma kontrolleri ve tel çerçeve için bir geçiş olanağı sunun. | Demo |
+| [Ham WebGL2'te foton izleme oluşturucusu](#case-11) | 3B, Animasyon ve Video | Harici kütüphaneler olmadan bir grafik uygulaması isteyin. | Demo |
+| [Uzaydan Dünya'ya uçuş](#case-12) | 3B, Animasyon ve Video | Sürekli olarak bir gezegene doğru hareket eden kameralı bir prototip oluşturun. | Demo |
 | [Rainy market demosu](#case-13) | 3B, Animasyon ve Video | Kısa bir şehir sahnesinde yağmuru, ışığı ve rengi inceleyin. | Demo |
 | [Japonca seyahat açılır kitabı](#case-14) | 3B, Animasyon ve Video | Sayfa çevirme hareketini kağıttan bir dioramaya dönüştürün. | Demo |
-| [İnteraktif 3D kuş gözlemciliği](#case-15) | 3B, Animasyon ve Video | Vahşi yaşamın yakın çekimi için matematiksel geometri ve gölgelendiricileri kullanın. | Demo |
-| [Sahil yolunda ASCII animasyonu](#case-16) | 3B, Animasyon ve Video | Uzun vadede yatırım yapmadan önce bir yazım hatasının gerçek anlamda ele alınıp alınmadığını kontrol edin. | Limit |
+| [İnteraktif 3D kuş gözlemciliği](#case-15) | 3B, Animasyon ve Video | Matematiksel geometri ve gölgelendiricileri kullanarak yakın çekim 3 boyutlu bir yaban hayatı sahnesi oluşturun. | Demo |
+| [Sahil yolunda ASCII animasyonu](#case-16) | 3B, Animasyon ve Video | Uzun bir nesile başlamadan önce modelin bir yazım hatasını nasıl yorumladığını kontrol edin. | Limit |
 | [Terra Cubus voksel gezegeni](#case-17) | 3B, Animasyon ve Video | Altı farklı ortamı tek bir etkileşimli sahneye sığdırın. | Demo |
 | [Kale referans görüntüsünü yeniden deneme](#case-18) | 3B, Animasyon ve Video | Sonucu değerlendirmeden önce referans görüntünün okunduğunu doğrulayın. | Limit |
-| [Reaper'ın voksel gece yolculuğu](#case-19) | 3B, Animasyon ve Video | Ses ve hareketle stilize edilmiş bir voksel sahnesi oluşturun. | Demo |
+| [Grim Reaper gece vakti bir voksel sahnesinde sürüyor](#case-19) | 3B, Animasyon ve Video | Ses ve hareketle stilize edilmiş bir voksel sahnesi oluşturun. | Demo |
 | [Tek dosyalı Li Nehri ve FPS prototipleri](#case-20) | 3B, Animasyon ve Video | Etkileşimli prototipleri paylaşılabilir HTML dosyaları olarak paketleyin. | Demo |
-| [Tokyo caddesinin yeniden inşası](#case-21) | 3B, Animasyon ve Video | Bir şehir manzarasını düzen, ışıklandırma ve derinlik açısından inceleyin. | Demo |
-| [Paris caddesinin yeniden inşası](#case-22) | 3B, Animasyon ve Video | Oluşturulan bir şehir manzarasının amaçlanan konum olarak okunup okunmadığını kontrol edin. | Demo |
-| [Merhaba Merhaba müzikal animasyon](#case-23) | 3B, Animasyon ve Video | Görselleri ve müziği bir video iş akışının ayrı parçaları olarak düzenleyin. | Demo |
-| [Kar sahnesi oluşturma hatası](#case-24) | 3B, Animasyon ve Video | İlave dönüşlerin başlangıç hatasından kurtulup kurtulmadığını kontrol edin. | Limit |
+| [Tokyo caddesini dijital olarak yeniden yaratmak](#case-21) | 3B, Animasyon ve Video | Bir şehir manzarasını düzen, ışıklandırma ve derinlik açısından inceleyin. | Demo |
+| [Paris caddesinin yeniden inşası](#case-22) | 3B, Animasyon ve Video | Oluşturulan şehir manzarasının amaçlanan şehir olarak tanınabilir olup olmadığını kontrol edin. | Demo |
+| [Hello! Hello! için müzik videosu animasyonu](#case-23) | 3B, Animasyon ve Video | Görselleri ve müziği bir video iş akışının ayrı parçaları olarak düzenleyin. | Demo |
+| [Kar sahnesi oluşturma hatası](#case-24) | 3B, Animasyon ve Video | Takip mesajları göndermenin modelin ilk denemesinde hatayı çözüp çözmediğini kontrol edin. | Limit |
 | [Hızlı bir pelikan bisiklet testi](#case-25) | Bisiklet Testleri | İlk sonucu incelemek için küçük bir görsel görev kullanın. | Demo |
 | [Pelikan animasyonunda geriye doğru pedal çevirmek](#case-26) | Bisiklet Testleri | Bir animasyonda döngüsel hareketin yönünü inceleyin. | Limit |
-| [Dört tekrardan sonra bisiklete binen pelikan](#case-27) | Bisiklet Testleri | Tekrarlanan üretimin teslimat süresini nasıl etkilediğini izleyin. | Demo |
-| [Pelikan bisikletle kuzeydoğu Çin'den Antarktika'ya gidiyor](#case-28) | Bisiklet Testleri | Rota ilerlemesini birden fazla arayüz göstergesine bağlayın. | Demo |
-| [Brickworld oyun prototipi](#case-29) | Oyun Prototipleri | Tanımlanmış bir uç noktaya sahip küçük bir oyun oluşturun. | Demo |
+| [Pelikan dört tekrardan sonra bisiklete biniyor](#case-27) | Bisiklet Testleri | Tekrarlanan üretimin teslimat süresini nasıl etkilediğini izleyin. | Demo |
+| [Pelikan bisikletle kuzeydoğu Çin'den Antarktika'ya gidiyor](#case-28) | Bisiklet Testleri | Karakter bir rota boyunca ilerledikçe çeşitli kullanıcı arayüzü göstergelerini birlikte güncelleyin. | Demo |
+| [Brickworld oyun prototipi](#case-29) | Oyun Prototipleri | Net bir bitiş çizgisine sahip kısa bir oyun oluşturun. | Demo |
 | [Bowling korku oyunu](#case-30) | Oyun Prototipleri | Blender ve Godot ile bir oyunun prototipini yapın. | Demo |
-| [Sevkiyat binicisi oyunu](#case-31) | Oyun Prototipleri | Oyun sırasında kamera değişikliklerini keşfedin. | Demo |
+| [Kurye binicisi oyun prototipi](#case-31) | Oyun Prototipleri | Oyun sırasında kamera bakış açısındaki değişiklikleri deneyin. | Demo |
 | [Kodla oluşturulan aslan dansı oyunu](#case-32) | Oyun Prototipleri | Kodla oluşturulan görseller ve seslerle bir 3D oyun oluşturun. | Demo |
-| [Şafakta patika koşusu oyunu](#case-33) | Oyun Prototipleri | Bir arazi koşusu oyununun görünüşünü ve hareketini prototipleyin. | Demo |
+| [Şafakta patika koşusu video oyunu](#case-33) | Oyun Prototipleri | Bir arazi koşusu oyununun görünüşünü ve hareketini prototipleyin. | Demo |
 | [Bitmemiş voksel korumalı alan prototipi](#case-34) | Oyun Prototipleri | Bir derleme erken durdurulduğunda ara görüntüleri inceleyin. | Limit |
-| [İki dakikalık kağıt açıklayıcıları](#case-35) | İş ve Araştırma | Bir araştırma makalesini okuyucuların izleyebileceği kısa bir açıklayıcıya dönüştürün. | Integration |
-| [Noel parkı buz pateni pisti](#case-36) | Model Karşılaştırması | Tek çekimlik kalabalık izometrik sahneleri karşılaştırın. | Evaluation |
+| [Araştırma makalelerini açıklayan iki dakikalık videolar](#case-35) | İş ve Araştırma | Bir araştırma makalesini kısa, açıklayıcı bir videoyla özetleyin. | Integration |
+| [Noel parkı buz pateni pisti](#case-36) | Model Karşılaştırması | Modellerin tek bir istekten yoğun izometrik sahneleri nasıl oluşturduğunu karşılaştırın. | Evaluation |
 | [3D modelleme kalitesi ve çalışma süresi](#case-37) | Model Karşılaştırması | Görsel kaliteyi ve geçen süreyi birlikte karşılaştırın. | Evaluation |
-| [Kargo gemisi alabora olma simülasyonu](#case-38) | Model Karşılaştırması | Tohumlar arasındaki dalga, su baskını ve çarpışma davranışını değerlendirin. | Benchmark |
-| [Bambu ormanı ve panda dioraması](#case-39) | Model Karşılaştırması | Paylaşılan bir istemde sis, eğim ve nesne görünürlüğünü karşılaştırın. | Evaluation |
+| [Kargo gemisi alabora olma simülasyonu](#case-38) | Model Karşılaştırması | Dalgaları, gemiye su basmasını ve farklı rastgele tohumlar altındaki çarpışmaları değerlendirin. | Benchmark |
+| [Bambu ormanı ve panda dioraması](#case-39) | Model Karşılaştırması | Sisi, arazi eğimini ve nesnelerin görünürlüğünü karşılaştırmak için aynı istemi kullanın. | Evaluation |
 | [Bir Japon köyünde kiraz çiçekleri](#case-40) | Model Karşılaştırması | Aynı izometrik kompozisyonun iki yorumunu karşılaştırın. | Evaluation |
-| [Opus 5.5'e karşı Pelikan testi](#case-41) | Model Karşılaştırması | Eşleşen istemli görsel çalıştırmaların maliyetini takip edin. | Evaluation |
+| [Pelikan, Opus 5.5 ile karşılaştırıldığında bisiklete biniyor](#case-41) | Model Karşılaştırması | Her ikisi de aynı istemi aldığında iki modelin üretim maliyetini takip edin. | Evaluation |
 | [Konsept otomobil modelleme mücadelesi](#case-42) | Model Karşılaştırması | Atmosferi ve dünya inşasını aynı özet altında karşılaştırın. | Evaluation |
-| [HungerG ve GLM tek seferde](#case-43) | Model Karşılaştırması | Her modelin mümkün olan en yüksek eforunda geçen süreyi ve jetonları karşılaştırın. | Evaluation |
+| [HungerG ve GLM aynı komutta](#case-43) | Model Karşılaştırması | Geçen süreyi ve her modelin sunduğu en yüksek akıl yürütme ayarında tüketilen jeton sayısını karşılaştırın. | Evaluation |
 | [Winterlicht Noel dioraması](#case-44) | Model Karşılaştırması | Görselleri karşılaştırırken takip düzeltmelerini ve gecikmeyi göz önünde bulundurun. | Evaluation |
-| [Roketle çalışan Tesla SVG](#case-45) | Model Karşılaştırması | Alan derinliğini, egzozu ve görsel kompozisyonu karşılaştırın. | Evaluation |
-| [Tek seferde su işleme](#case-46) | Model Karşılaştırması | Su yüzeylerini tek seferlik bir nesilde değerlendirin. | Evaluation |
-| [Pelican dört GLM sürümünde bisiklet sürüyor](#case-47) | Model Karşılaştırması | Sürümler arasındaki değişiklikleri tespit etmek için aynı çizim zorluğunu kullanın. | Evaluation |
-| [ZCode çizim örnekleyici](#case-48) | Model Karşılaştırması | Çalışma zamanını ve belirteçleri takip ederken çizilen birkaç nesneyi karşılaştırın. | Evaluation |
+| [Roketle çalışan Tesla SVG](#case-45) | Model Karşılaştırması | Alan derinliğini, roket egzozunu ve kompozisyonu karşılaştırın. | Evaluation |
+| [Aynı istemle su işleme karşılaştırması](#case-46) | Model Karşılaştırması | Tek bir istekten kaynaklanan malzemeleri ve su yüzeylerindeki yansımaları karşılaştırın. | Evaluation |
+| [Pelikan dört GLM versiyonunda bisiklet sürüyor](#case-47) | Model Karşılaştırması | Sürümler arasındaki değişiklikleri tespit etmek için aynı çizim zorluğunu kullanın. | Evaluation |
+| [ZCode'te oluşturulan çizimlerden oluşan bir koleksiyon](#case-48) | Model Karşılaştırması | Geçen süreyi ve jeton kullanımını takip ederken farklı nesnelerin çizimlerini karşılaştırın. | Evaluation |
 | [Voxel kedisi bardağı deviriyor](#case-49) | Model Karşılaştırması | Model nesilleri boyunca aynı sahneyi kullanarak hareketi değerlendirin. | Evaluation |
-| [İki modelde oyun oynanabilirliği](#case-50) | Model Karşılaştırması | Her derlemeyi oynatın ve teslim süresiyle birlikte nesne mantığını kontrol edin. | Evaluation |
+| [İki modelde oyun oynanabilirliği](#case-50) | Model Karşılaştırması | Oyunun her sürümünü oynayın, nesnelerin nasıl davrandığını test edin ve her bir yapının oluşturulmasının ne kadar sürdüğünü karşılaştırın. | Evaluation |
 | [Zindan oyunu prototipleri](#case-51) | Model Karşılaştırması | Aynı zindan konseptindeki iki modeli karşılaştırın. | Evaluation |
 | [Ayçiçeğindeki arı](#case-52) | Model Karşılaştırması | Küçük bir doğa sahnesindeki iki model çıktısını karşılaştırın. | Evaluation |
 | [Tiger Reef voksel sahnesi](#case-53) | Model Karşılaştırması | Voksel ayrıntısını geometrik doğrulukla dengeleyin. | Evaluation |
-| [Akvaryum ihlali simülasyonu](#case-54) | Model Karşılaştırması | Dinamikleri karşılaştırmadan önce simülasyonun yük oluşturduğunu doğrulayın. | Limit |
-| [Minyatür pod yarışçısı prototipleri](#case-55) | Model Karşılaştırması | İki modelin küçük bir yarış oyununu nasıl sahnelediğini karşılaştırın. | Evaluation |
+| [Kırık bir akvaryumun simülasyonu](#case-54) | Model Karşılaştırması | Simüle edilen hareketleri karşılaştırmadan önce oluşturulan her simülasyon sayfasının açıldığını doğrulayın. | Limit |
+| [Minyatür fütüristik yarış oyunu prototipleri](#case-55) | Model Karşılaştırması | İki modelin küçük bir yarış oyununu nasıl sahnelediğini karşılaştırın. | Evaluation |
 | [Kiraz çiçeği basketbol sahası](#case-56) | Model Karşılaştırması | Resimli bir gece manzarasını karşılaştırın ve yapım süresini kaydedin. | Evaluation |
-| [Bisiklete binen bir pelikanı canlandıran üç model](#case-57) | Model Karşılaştırması | Üç modelin animasyonlu çıktılarını tek bir brifingde karşılaştırın. | Evaluation |
+| [Üç modelle canlandırılan bisiklete binen pelikan](#case-57) | Model Karşılaştırması | Üç modelin animasyonlu çıktılarını tek bir brifingde karşılaştırın. | Evaluation |
 | [GLM ve DeepSeek ön uç karşılaştırması](#case-58) | Model Karşılaştırması | Yeni bir modeli yerleşik bir ön uç temel çizgisiyle karşılaştırın. | Evaluation |
-| [Tek bir HTML dosyasında bisiklete binen tavus kuşu](#case-59) | Model Karşılaştırması | Tüy ayrıntılarını, bisiklet geometrisini ve kompozisyonunu karşılaştırın. | Evaluation |
-| [GLM nesilleri arasında kurbağalama](#case-60) | Model Karşılaştırması | Değişmeyen bir oyun isteminde karakter ve animasyon seçeneklerini karşılaştırın. | Evaluation |
-| [Gauss Splat kar köyü](#case-61) | Model Karşılaştırması | Aynı karla kaplı köyün görsel işleyişini karşılaştırın. | Evaluation |
+| [Tek bir HTML dosyasında bisiklete binen bir tavus kuşu](#case-59) | Model Karşılaştırması | Tüy ayrıntılarını, bisiklet geometrisini ve görsel kompozisyonu karşılaştırın. | Evaluation |
+| [Frogger oyunu iki GLM versiyonunda](#case-60) | Model Karşılaştırması | Aynı oyun isteminden üretilen karakter spritelarını ve animasyonlarını karşılaştırın. | Evaluation |
+| [Karlı köy Gaussian Splat ile oluşturuldu](#case-61) | Model Karşılaştırması | Aynı karla kaplı köyün görsel işleyişini karşılaştırın. | Evaluation |
 | [ZCode'teki yağmurlu market](#case-62) | Model Karşılaştırması | Farklı ayarlar altında ıslak yüzey yansımalarını ve ışıklandırmayı karşılaştırın. | Evaluation |
-| [Tek geçişte yüzen ada ve su](#case-63) | Model Karşılaştırması | Yapısal bütünlüğü ve su entegrasyonunu tek seferde karşılaştırın. | Evaluation |
-| [Dört modelde 3D sahne kalitesi](#case-64) | Model Karşılaştırması | Model efor ayarlarının yanı sıra görsel çıktıyı da değerlendirin. | Evaluation |
+| [Yüzen ada ve tek bir istekten elde edilen su](#case-63) | Model Karşılaştırması | Modellerin yapıyı tamamlayıp tamamlamadığını ve bir talep verildiğinde suyu doğal olarak bağlayıp bağlamadığını karşılaştırın. | Evaluation |
+| [Dört modelde 3D sahne kalitesi](#case-64) | Model Karşılaştırması | Oluşturulan sahneleri, her modelin kullandığı muhakeme ayarlarıyla birlikte değerlendirin. | Evaluation |
 | [Cam mekanik tavus kuşu animasyonu](#case-65) | Model Karşılaştırması | Aynı SVG görevinde malzeme oluşturma ve çalışma süresini karşılaştırın. | Evaluation |
-| [İki GLM versiyonunda Moonwalk animasyonu](#case-66) | Model Karşılaştırması | Geçen süreyi ve çalıştırma maliyetini sabit görev ayarlarıyla karşılaştırın. | Evaluation |
-| [ZCode bisikletli pelikan İkizler'e karşı](#case-67) | Model Karşılaştırması | Çevresel kompozisyonu karakter ve bisiklet detaylarıyla karşılaştırın. | Evaluation |
-| [GLM-5.3 ve 5.4'te Pelikan animasyonu](#case-68) | Model Karşılaştırması | İki sürümün aynı görsel teste nasıl yaklaştığını görün. | Evaluation |
+| [İki GLM versiyonuyla canlandırılan ay yürüyüşü dansı](#case-66) | Model Karşılaştırması | Görev ayarlarını aynı tutarken geçen süreyi ve üretim maliyetini karşılaştırın. | Evaluation |
+| [Pelikan, Gemini ile karşılaştırıldığında ZCode'te bisiklete biniyor](#case-67) | Model Karşılaştırması | Çevresel kompozisyonu karakter ve bisiklet detaylarıyla karşılaştırın. | Evaluation |
+| [GLM-5.3 ve 5.4'te bisiklete binen bir pelikan](#case-68) | Model Karşılaştırması | İki sürümün aynı görsel teste nasıl yaklaştığını görün. | Evaluation |
 | [Katedral, çift sarmal kütüphane ve türbin](#case-69) | Model Karşılaştırması | Geometriyi mimari ve mekanik konular arasında karşılaştırın. | Evaluation |
 | [Limon ağacının altında SVG piyano animasyonu](#case-70) | Model Karşılaştırması | Düz çizimi ve boyutsal sahnelemeyi tek bir özette karşılaştırın. | Evaluation |
-| [Down Under kanguru bisikleti SVG](#case-71) | Model Karşılaştırması | İlgili bir bisiklet mücadelesinde iki model neslini karşılaştırın. | Evaluation |
+| [Bisiklete binen Avustralyalı bir kangurunun SVG'si](#case-71) | Model Karşılaştırması | Bisiklete binen bir karakterin animasyonunda iki GLM modeli versiyonunu karşılaştırın. | Evaluation |
 | [Ay rüzgar türbini animasyonu](#case-72) | Model Karşılaştırması | Oluşturulan bir tasarımın fiziksel öncüllerine hitap edip etmediğini kontrol edin. | Evaluation |
 | [Kapalı yarış pisti karşılaştırması](#case-73) | Model Karşılaştırması | Parkur düzenini, çevre aydınlatmasını ve sahne kompozisyonunu karşılaştırın. | Evaluation |
-| [Geceleri parlayan mantarlar](#case-74) | Model Karşılaştırması | Düşük ışıklı bir sahneye yönelik iki eşleştirilmiş istem yaklaşımını karşılaştırın. | Evaluation |
-| [Başarısız bir taban çizgisine sahip üç modelli sahne](#case-75) | Model Karşılaştırması | Karşılaştırma kanıtlarını seçerken başarısız çalışmaları görünür tutun. | Evaluation |
+| [Geceleri parlayan mantarlar](#case-74) | Model Karşılaştırması | Aynı istemi kullanarak bir gece sahnesindeki iki modeli karşılaştırın. | Evaluation |
+| [Başarısız bir taban çizgisine sahip üç modelli sahne](#case-75) | Model Karşılaştırması | Görünür karşılaştırmaların yanı sıra kullanılabilir bir sonuç üretmeyen belge modeli çalıştırmaları. | Evaluation |
 | [Deniz uçağı oluşturma karşılaştırması](#case-76) | Model Karşılaştırması | Oluşturulan sahnelerdeki suyu, uçak formunu ve çerçeveyi karşılaştırın. | Evaluation |
 
 | Bölüm | Amaç |
@@ -143,9 +132,9 @@ Type: Demo | Date: 2026-11-25
 <a id="case-2"></a>
 ### Örnek 2: [Avustralya taşra dioraması](https://x.com/ItsmeAjayKV/status/2125488015292383643) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**Hareket eden hayvanlar ve gün batımı ışıklarıyla manzarayı engelleyin.**
+**Animasyonlu hayvanlar ve gün batımı aydınlatmasıyla bir manzaranın temel düzenini oluşturun.**
 
-Yayınlanan sahnede zıplayan kangurular, devekuşu ve kuru bir dere yatağı yer alıyor. Yaratıcı bu çalıştırma için jeton kullanımını paylaşıyor.
+Sahnede zıplayan kangurular, devekuşu ve kuru bir dere yatağı görülüyor. Oluşturucu, model tarafından tüketilen token sayısını bildirir.
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-02-01-539edddef7ec.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-02-01-539edddef7ec.webp" width="520" alt="video 1 · Avustralya taşra dioraması"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-02-01-539edddef7ec.mp4">Videoyu oynat</a>
 
@@ -171,7 +160,7 @@ Type: Demo | Date: 2026-11-24
 
 **Yönlendirilmiş bir kamera bakış açısı etrafında bir sahne oluşturun.**
 
-Yazar bir ZCode sahnesini paylaşıyor ve bu nesilde hiçbir harici araç kullanmadıklarını söylüyor.
+Yazar, ZCode sahnesini paylaşıyor ve bunu oluşturmak için hiçbir harici aracın kullanılmadığını söylüyor.
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-04-01-7de41dab7eb3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-04-01-7de41dab7eb3.webp" width="520" alt="video 1 · Bir ejderhanın bakış açısından uçan pagoda"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-04-01-7de41dab7eb3.mp4">Videoyu oynat</a>
 
@@ -180,14 +169,14 @@ Type: Demo | Date: 2026-11-24
 ---
 
 <a id="case-5"></a>
-### Örnek 5: [Mekanik saat modeli](https://x.com/ivanfioravanti/status/2125159992542335190) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
+### Örnek 5: [Mekanik bir saatin 3 boyutlu modeli](https://x.com/ivanfioravanti/status/2125159992542335190) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 **İkinci bir modeli test etmeden önce oluşturulan mekanik nesneyi inceleyin.**
 
 Yaratıcı, GLM-5.4 saatini iki medya ekinden gösteriyor ve o sırada bir karşılaştırma çalışmasının sürdüğünü söylüyor.
 
 <table>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.webp" width="520" alt="video 1 · Mekanik saat modeli"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4">Videoyu oynat</a></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-02-fcfdadcbcfd3.webp" width="520" alt="Kaynak resim 2 · Mekanik saat modeli"></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.webp" width="520" alt="video 1 · Mekanik bir saatin 3 boyutlu modeli"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4">Videoyu oynat</a></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-02-fcfdadcbcfd3.webp" width="520" alt="Kaynak resim 2 · Mekanik bir saatin 3 boyutlu modeli"></td></tr>
 </table>
 
 Type: Demo | Date: 2026-11-24
@@ -195,13 +184,13 @@ Type: Demo | Date: 2026-11-24
 ---
 
 <a id="case-6"></a>
-### Örnek 6: [Gün boyunca Jacaranda evi](https://x.com/NFT_Chen/status/2125138973614088267) (yazan [@NFT_Chen](https://x.com/NFT_Chen))
+### Örnek 6: [Jakaranda ağacı olan bir evin etrafında gece gündüz](https://x.com/NFT_Chen/status/2125138973614088267) (yazan [@NFT_Chen](https://x.com/NFT_Chen))
 
 **Bir sahnenin değişen ışık altında tutarlı kalıp kalmadığını kontrol edin.**
 
 Görüntüler, aydınlatmanın gün ışığından akşama ve geceye doğru ilerlediği beyaz bir cephe ve jakaranda ağacını gösteriyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.webp" width="520" alt="video 1 · Gün boyunca Jacaranda evi"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.webp" width="520" alt="video 1 · Jakaranda ağacı olan bir evin etrafında gece gündüz"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-24
 
@@ -252,7 +241,7 @@ Type: Limit | Date: 2026-11-23
 <a id="case-10"></a>
 ### Örnek 10: [Tel kafes geçişli deniz feneri](https://x.com/ItsmeAjayKV/status/2124978706586477050) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**Oluşturulan bir Three.js sahnesinde aydınlatma ve tel çerçeve kontrollerini gösterin.**
+**Oluşturulan bir Three.js sahnesinde izleyicilere aydınlatma kontrolleri ve tel çerçeve için bir geçiş olanağı sunun.**
 
 İçerik oluşturucu, bir deniz feneri ve birden fazla aydınlatma ayarına sahip küçük bir evin yer aldığı tek çekimlik bir sahneyi paylaşıyor.
 
@@ -263,13 +252,13 @@ Type: Demo | Date: 2026-11-23
 ---
 
 <a id="case-11"></a>
-### Örnek 11: [WebGL2 foton izleyici](https://x.com/superalesha/status/2124930242972156027) (yazan [@superalesha](https://x.com/superalesha))
+### Örnek 11: [Ham WebGL2'te foton izleme oluşturucusu](https://x.com/superalesha/status/2124930242972156027) (yazan [@superalesha](https://x.com/superalesha))
 
 **Harici kütüphaneler olmadan bir grafik uygulaması isteyin.**
 
 Yazar, GLM-5.4'in OpenCode'te sıfırdan iki ham WebGL2 sahnesi oluşturduğunu ve bunların görsel çıktılarını paylaştığını bildiriyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.webp" width="520" alt="video 1 · WebGL2 foton izleyici"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.webp" width="520" alt="video 1 · Ham WebGL2&#x27;te foton izleme oluşturucusu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -278,7 +267,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-12"></a>
 ### Örnek 12: [Uzaydan Dünya'ya uçuş](https://x.com/kepochnik/status/2124911437772669313) (yazan [@kepochnik](https://x.com/kepochnik))
 
-**Bir gezegene doğru sürekli bir kamera hareketinin prototipini yapın.**
+**Sürekli olarak bir gezegene doğru hareket eden kameralı bir prototip oluşturun.**
 
 İçerik oluşturucu, ortaya çıkan uçuşu yayınlar ve 44 dakikalık bir koşuyu bildirir.
 
@@ -293,7 +282,7 @@ Type: Demo | Date: 2026-11-23
 
 **Kısa bir şehir sahnesinde yağmuru, ışığı ve rengi inceleyin.**
 
-Birkaç gönderi aynı demoyu yayınlıyor ve onu GLM-5.4'e atfediyor. Bir hesap, maksimum muhakeme çabasıyla uzun bir dönem rapor ediyor.
+Birkaç gönderi aynı demoyu paylaşıyor ve onu GLM-5.4'e atfediyor. Bir hesap, en yüksek muhakeme ayarıyla uzun bir nesil süresi rapor ediyor.
 
 İlgili kaynak gönderileri · [@BilalGreyrat](https://x.com/BilalGreyrat/status/2124884777501172045), [@itsfazley](https://x.com/itsfazley/status/2124885765528453299)
 
@@ -308,7 +297,7 @@ Type: Demo | Date: 2026-11-23
 
 **Sayfa çevirme hareketini kağıttan bir dioramaya dönüştürün.**
 
-İçerik oluşturucu, Japonya'daki seyahat sahnelerini konu alan animasyonlu bir kitap için maksimum muhakeme çabasını gösterdi.
+İçerik oluşturucu, Japonya'da seyahat etmeyle ilgili animasyonlu bir açılır kitap oluşturmak için mevcut en yüksek akıl yürütme ayarını kullandı.
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-14-01-65add0d8e274.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-14-01-65add0d8e274.webp" width="520" alt="video 1 · Japonca seyahat açılır kitabı"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-14-01-65add0d8e274.mp4">Videoyu oynat</a>
 
@@ -319,7 +308,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-15"></a>
 ### Örnek 15: [İnteraktif 3D kuş gözlemciliği](https://x.com/Mr_Salio/status/2124838731345453467) (yazan [@Mr_Salio](https://x.com/Mr_Salio))
 
-**Vahşi yaşamın yakın çekimi için matematiksel geometri ve gölgelendiricileri kullanın.**
+**Matematiksel geometri ve gölgelendiricileri kullanarak yakın çekim 3 boyutlu bir yaban hayatı sahnesi oluşturun.**
 
 Z.ai, çalışmayı 夜神不说话'e borçludur. Lansman demosu matematiksel geometri ve özel GLSL gölgelendiricileri kullanıyor ve bağlantılı X gönderileri gösteriyi paylaşıyor.
 
@@ -337,9 +326,9 @@ Type: Demo | Date: 2026-11-23
 <a id="case-16"></a>
 ### Örnek 16: [Sahil yolunda ASCII animasyonu](https://x.com/qwjcool/status/2124823187016020441) (yazan [@qwjcool](https://x.com/qwjcool))
 
-**Uzun vadede yatırım yapmadan önce bir yazım hatasının gerçek anlamda ele alınıp alınmadığını kontrol edin.**
+**Uzun bir nesile başlamadan önce modelin bir yazım hatasını nasıl yorumladığını kontrol edin.**
 
-Yaratıcı, GLM-5.4'in altı saatten uzun bir süre sonra yalnızca arabaya özel bir sonuç ürettiğini söylüyor ve çalışma süresini önceki Gemini koşusuyla karşılaştırıyor.
+İçerik oluşturucu, GLM-5.4'in altı saatten fazla bir süre sonra yalnızca bir araba içeren bir sahne oluşturduğunu ve geçen süreyi önceki bir Gemini çalışmasıyla karşılaştırdığını bildirdi.
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-16-01-e4b290ea0836.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-16-01-e4b290ea0836.webp" width="520" alt="video 1 · Sahil yolunda ASCII animasyonu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-16-01-e4b290ea0836.mp4">Videoyu oynat</a>
 
@@ -381,13 +370,13 @@ Type: Limit | Date: 2026-11-23
 ---
 
 <a id="case-19"></a>
-### Örnek 19: [Reaper'ın voksel gece yolculuğu](https://x.com/ivanfioravanti/status/2124793951546691814) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
+### Örnek 19: [Grim Reaper gece vakti bir voksel sahnesinde sürüyor](https://x.com/ivanfioravanti/status/2124793951546691814) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 **Ses ve hareketle stilize edilmiş bir voksel sahnesi oluşturun.**
 
-Yaratıcı, yanıtın ay ışığı, uzun gölgeler, tam bir animasyon donanımı ve bir film müziği içerdiğini söylüyor.
+Yaratıcı, sahnenin ay ışığı, uzun gölgeler, karakteri canlandırmak için eksiksiz bir kurulum ve bir film müziği içerdiğini söylüyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.webp" width="520" alt="video 1 · Reaper&#x27;ın voksel gece yolculuğu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.webp" width="520" alt="video 1 · Grim Reaper gece vakti bir voksel sahnesinde sürüyor"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -410,13 +399,13 @@ Type: Demo | Date: 2026-11-23
 ---
 
 <a id="case-21"></a>
-### Örnek 21: [Tokyo caddesinin yeniden inşası](https://x.com/RezAIT00/status/2124755397034578258) (yazan [@RezAIT00](https://x.com/RezAIT00))
+### Örnek 21: [Tokyo caddesini dijital olarak yeniden yaratmak](https://x.com/RezAIT00/status/2124755397034578258) (yazan [@RezAIT00](https://x.com/RezAIT00))
 
 **Bir şehir manzarasını düzen, ışıklandırma ve derinlik açısından inceleyin.**
 
 İçerik oluşturucu, bir Tokyo caddesinin GLM-5.4 görüntülerini paylaşıyor ve kaynak gönderide yapıyı tartışıyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.webp" width="520" alt="video 1 · Tokyo caddesinin yeniden inşası"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.webp" width="520" alt="video 1 · Tokyo caddesini dijital olarak yeniden yaratmak"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -425,7 +414,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-22"></a>
 ### Örnek 22: [Paris caddesinin yeniden inşası](https://x.com/RezAIT00/status/2124754993353719994) (yazan [@RezAIT00](https://x.com/RezAIT00))
 
-**Oluşturulan bir şehir manzarasının amaçlanan konum olarak okunup okunmadığını kontrol edin.**
+**Oluşturulan şehir manzarasının amaçlanan şehir olarak tanınabilir olup olmadığını kontrol edin.**
 
 İçerik oluşturucu, GLM-5.4 ile oluşturulan Paris sahnesinin görüntülerini yayınlıyor.
 
@@ -436,13 +425,13 @@ Type: Demo | Date: 2026-11-23
 ---
 
 <a id="case-23"></a>
-### Örnek 23: [Merhaba Merhaba müzikal animasyon](https://x.com/mikeluan123/status/2124727805409980521) (yazan [@mikeluan123](https://x.com/mikeluan123))
+### Örnek 23: [Hello! Hello! için müzik videosu animasyonu](https://x.com/mikeluan123/status/2124727805409980521) (yazan [@mikeluan123](https://x.com/mikeluan123))
 
 **Görselleri ve müziği bir video iş akışının ayrı parçaları olarak düzenleyin.**
 
 Mike Luan, prodüksiyonda GLM-5.4'i kullandı, görselleri HTML ve Canvas ile oluşturdu ve film müziği için ayrı bir müzik oluşturma modeli kullandı.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.webp" width="520" alt="video 1 · Merhaba Merhaba müzikal animasyon"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.webp" width="520" alt="video 1 · Hello! Hello! için müzik videosu animasyonu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -451,7 +440,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-24"></a>
 ### Örnek 24: [Kar sahnesi oluşturma hatası](https://x.com/loktar00/status/2124765267066491329) (yazan [@loktar00](https://x.com/loktar00))
 
-**İlave dönüşlerin başlangıç hatasından kurtulup kurtulmadığını kontrol edin.**
+**Takip mesajları göndermenin modelin ilk denemesinde hatayı çözüp çözmediğini kontrol edin.**
 
 Yazar bir ilk deneme hatasını paylaşıyor ve sonraki girişimlerini anlatıyor.
 
@@ -490,13 +479,13 @@ Type: Limit | Date: 2026-11-23
 ---
 
 <a id="case-27"></a>
-### Örnek 27: [Dört tekrardan sonra bisiklete binen pelikan](https://x.com/xiangning0/status/2124763740713435563) (yazan [@xiangning0](https://x.com/xiangning0))
+### Örnek 27: [Pelikan dört tekrardan sonra bisiklete biniyor](https://x.com/xiangning0/status/2124763740713435563) (yazan [@xiangning0](https://x.com/xiangning0))
 
 **Tekrarlanan üretimin teslimat süresini nasıl etkilediğini izleyin.**
 
 Yazar, modelin dört versiyon boyunca yinelendiğini ve son animasyona geri dönmesinin bir saatten fazla sürdüğünü bildirdi.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.webp" width="520" alt="video 1 · Dört tekrardan sonra bisiklete binen pelikan"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.webp" width="520" alt="video 1 · Pelikan dört tekrardan sonra bisiklete biniyor"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -505,7 +494,7 @@ Type: Demo | Date: 2026-11-23
 <a id="case-28"></a>
 ### Örnek 28: [Pelikan bisikletle kuzeydoğu Çin'den Antarktika'ya gidiyor](https://x.com/NFT_Chen/status/2124740212744192088) (yazan [@NFT_Chen](https://x.com/NFT_Chen))
 
-**Rota ilerlemesini birden fazla arayüz göstergesine bağlayın.**
+**Karakter bir rota boyunca ilerledikçe çeşitli kullanıcı arayüzü göstergelerini birlikte güncelleyin.**
 
 Yaratıcı, sahneler değiştikçe mesafeyi, sıcaklığı, rota haritasını ve ilerleme çubuğunu güncelleyen etkileşimli bir sayfa gösterir.
 
@@ -520,9 +509,9 @@ Type: Demo | Date: 2026-11-23
 <a id="case-29"></a>
 ### Örnek 29: [Brickworld oyun prototipi](https://x.com/louszbd/status/2124763783805694457) (yazan [@louszbd](https://x.com/louszbd))
 
-**Tanımlanmış bir uç noktaya sahip küçük bir oyun oluşturun.**
+**Net bir bitiş çizgisine sahip kısa bir oyun oluşturun.**
 
-Yaratıcı, fırlatma rampasında biten bir oyunu anlatıyor. Yayınlanan görüntülerde harita, puanlama ve hedefler gösteriliyor.
+Yaratıcı, oyuncu roket fırlatma rampasına ulaştığında sona eren bir oyunu anlatıyor. Videoda harita, noktalar ve hedefler gösterilmektedir.
 
 İlgili kaynak gönderileri · [@testingcatalog](https://x.com/testingcatalog/status/2124825630852194638), [@karanC_12](https://x.com/karanC_12/status/2124772516401168823)
 
@@ -548,13 +537,13 @@ Type: Demo | Date: 2026-11-25
 ---
 
 <a id="case-31"></a>
-### Örnek 31: [Sevkiyat binicisi oyunu](https://x.com/loktar00/status/2125102425824710670) (yazan [@loktar00](https://x.com/loktar00))
+### Örnek 31: [Kurye binicisi oyun prototipi](https://x.com/loktar00/status/2125102425824710670) (yazan [@loktar00](https://x.com/loktar00))
 
-**Oyun sırasında kamera değişikliklerini keşfedin.**
+**Oyun sırasında kamera bakış açısındaki değişiklikleri deneyin.**
 
 Oyunun yaratıcısı beklenmedik bir perspektif değişikliğine dikkat çekiyor ve bunu çalışan prototipte gösteriyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.webp" width="520" alt="video 1 · Sevkiyat binicisi oyunu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.webp" width="520" alt="video 1 · Kurye binicisi oyun prototipi"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-24
 
@@ -574,13 +563,13 @@ Type: Demo | Date: 2026-11-24
 ---
 
 <a id="case-33"></a>
-### Örnek 33: [Şafakta patika koşusu oyunu](https://x.com/izag82161/status/2124926484565647535) (yazan [@izag82161](https://x.com/izag82161))
+### Örnek 33: [Şafakta patika koşusu video oyunu](https://x.com/izag82161/status/2124926484565647535) (yazan [@izag82161](https://x.com/izag82161))
 
 **Bir arazi koşusu oyununun görünüşünü ve hareketini prototipleyin.**
 
-İçerik oluşturucu, ilk ışıkta bir dağ sırtı üzerinde geçen oynanabilir görünümlü bir prototip video paylaşıyor.
+Yaratıcı, gün doğumunda bir dağ sırtı üzerinde patika koşusu yapan bir prototipin video görüntülerini yayınlıyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.webp" width="520" alt="video 1 · Şafakta patika koşusu oyunu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.webp" width="520" alt="video 1 · Şafakta patika koşusu video oyunu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-23
 
@@ -602,13 +591,13 @@ Type: Limit | Date: 2026-11-23
 ## 📚 İş ve Araştırma
 
 <a id="case-35"></a>
-### Örnek 35: [İki dakikalık kağıt açıklayıcıları](https://x.com/askalphaxiv/status/2124901790193967187) (yazan [@askalphaxiv](https://x.com/askalphaxiv))
+### Örnek 35: [Araştırma makalelerini açıklayan iki dakikalık videolar](https://x.com/askalphaxiv/status/2124901790193967187) (yazan [@askalphaxiv](https://x.com/askalphaxiv))
 
-**Bir araştırma makalesini okuyucuların izleyebileceği kısa bir açıklayıcıya dönüştürün.**
+**Bir araştırma makalesini kısa, açıklayıcı bir videoyla özetleyin.**
 
 alphaXiv, kağıttan videoya iş akışını gösteriyor ve trend olan makalelere yönelik videoların ana sayfasında görüntülenebileceğini söylüyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.webp" width="520" alt="video 1 · İki dakikalık kağıt açıklayıcıları"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.webp" width="520" alt="video 1 · Araştırma makalelerini açıklayan iki dakikalık videolar"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4">Videoyu oynat</a>
 
 Type: Integration | Date: 2026-11-23
 
@@ -619,7 +608,7 @@ Type: Integration | Date: 2026-11-23
 <a id="case-36"></a>
 ### Örnek 36: [Noel parkı buz pateni pisti](https://x.com/ItsmeAjayKV/status/2125745097430216940) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**Tek çekimlik kalabalık izometrik sahneleri karşılaştırın.**
+**Modellerin tek bir istekten yoğun izometrik sahneleri nasıl oluşturduğunu karşılaştırın.**
 
 Yazar aynı istemi GLM-5.4 ve DeepSeek'te çalıştırdı ve patencinin hareketini, sahne ölçeğini ve jeton kullanımını karşılaştırdı.
 
@@ -645,9 +634,9 @@ Type: Evaluation | Date: 2026-11-26
 <a id="case-38"></a>
 ### Örnek 38: [Kargo gemisi alabora olma simülasyonu](https://x.com/AlicanKiraz0/status/2125643741616861346) (yazan [@AlicanKiraz0](https://x.com/AlicanKiraz0))
 
-**Tohumlar arasındaki dalga, su baskını ve çarpışma davranışını değerlendirin.**
+**Dalgaları, gemiye su basmasını ve farklı rastgele tohumlar altındaki çarpışmaları değerlendirin.**
 
-Yazar, bir gemi fiziği görevinin GLM-5.4 ve DeepSeek uygulamalarını dört çekirdekte karşılaştırdı ve statik ve dinamik denemeleri dahil etti.
+Yazar, statik ve dinamik denemelerde dört rastgele tohum kullanarak gemi fiziği görevinin GLM-5.4 ve DeepSeek uygulamalarını karşılaştırdı.
 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-38-01-635c4f48996b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-38-01-635c4f48996b.webp" width="520" alt="video 1 · Kargo gemisi alabora olma simülasyonu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-38-01-635c4f48996b.mp4">Videoyu oynat</a>
 
@@ -658,7 +647,7 @@ Type: Benchmark | Date: 2026-11-25
 <a id="case-39"></a>
 ### Örnek 39: [Bambu ormanı ve panda dioraması](https://x.com/ItsmeAjayKV/status/2125544058680651964) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**Paylaşılan bir istemde sis, eğim ve nesne görünürlüğünü karşılaştırın.**
+**Sisi, arazi eğimini ve nesnelerin görünürlüğünü karşılaştırmak için aynı istemi kullanın.**
 
 Aynı görev GLM-5.4 ve DeepSeek'te de çalıştırıldı. İçerik oluşturucu araziyi, sisi, panda görünürlüğünü ve sahne yoğunluğunu tartışıyor.
 
@@ -682,13 +671,13 @@ Type: Evaluation | Date: 2026-11-25
 ---
 
 <a id="case-41"></a>
-### Örnek 41: [Opus 5.5'e karşı Pelikan testi](https://x.com/filicroval/status/2125300216257749281) (yazan [@filicroval](https://x.com/filicroval))
+### Örnek 41: [Pelikan, Opus 5.5 ile karşılaştırıldığında bisiklete biniyor](https://x.com/filicroval/status/2125300216257749281) (yazan [@filicroval](https://x.com/filicroval))
 
-**Eşleşen istemli görsel çalıştırmaların maliyetini takip edin.**
+**Her ikisi de aynı istemi aldığında iki modelin üretim maliyetini takip edin.**
 
 Yazar, her iki model için de aynı istemin kullanıldığını ve GLM çalıştırması için daha düşük maliyet bildirdiğini söylüyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.webp" width="520" alt="video 1 · Opus 5.5&#x27;e karşı Pelikan testi"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.webp" width="520" alt="video 1 · Pelikan, Opus 5.5 ile karşılaştırıldığında bisiklete biniyor"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-24
 
@@ -708,13 +697,13 @@ Type: Evaluation | Date: 2026-11-24
 ---
 
 <a id="case-43"></a>
-### Örnek 43: [HungerG ve GLM tek seferde](https://x.com/notjazii/status/2125209375782601108) (yazan [@notjazii](https://x.com/notjazii))
+### Örnek 43: [HungerG ve GLM aynı komutta](https://x.com/notjazii/status/2125209375782601108) (yazan [@notjazii](https://x.com/notjazii))
 
-**Her modelin mümkün olan en yüksek eforunda geçen süreyi ve jetonları karşılaştırın.**
+**Geçen süreyi ve her modelin sunduğu en yüksek akıl yürütme ayarında tüketilen jeton sayısını karşılaştırın.**
 
 Yazar, paylaşılan bir bilgi istemi kullanarak rapor verir ve kendi kurulumu altında farklı çalışma zamanlarını ve belirteç tüketimini kaydeder.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.webp" width="520" alt="video 1 · HungerG ve GLM tek seferde"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.webp" width="520" alt="video 1 · HungerG ve GLM aynı komutta"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-24
 
@@ -740,7 +729,7 @@ Type: Evaluation | Date: 2026-11-23
 <a id="case-45"></a>
 ### Örnek 45: [Roketle çalışan Tesla SVG](https://x.com/leo114119/status/2125039198117749127) (yazan [@leo114119](https://x.com/leo114119))
 
-**Alan derinliğini, egzozu ve görsel kompozisyonu karşılaştırın.**
+**Alan derinliğini, roket egzozunu ve kompozisyonu karşılaştırın.**
 
 Yan yana SVG testi, GLM-5.4 ve Gemini 4 Neon'teki derinlik işleme ve aydınlatmayı karşılaştırıyor.
 
@@ -751,40 +740,40 @@ Type: Evaluation | Date: 2026-11-24
 ---
 
 <a id="case-46"></a>
-### Örnek 46: [Tek seferde su işleme](https://x.com/ItsmeAjayKV/status/2125019064225468475) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+### Örnek 46: [Aynı istemle su işleme karşılaştırması](https://x.com/ItsmeAjayKV/status/2125019064225468475) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**Su yüzeylerini tek seferlik bir nesilde değerlendirin.**
+**Tek bir istekten kaynaklanan malzemeleri ve su yüzeylerindeki yansımaları karşılaştırın.**
 
 İçerik oluşturucu, GLM-5.4 ve DeepSeek'in alet çağırmadan aynı istemi kullandığını ve suyla nasıl başa çıktıklarını karşılaştırdığını söylüyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.webp" width="520" alt="video 1 · Tek seferde su işleme"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.webp" width="520" alt="video 1 · Aynı istemle su işleme karşılaştırması"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-24
 
 ---
 
 <a id="case-47"></a>
-### Örnek 47: [Pelican dört GLM sürümünde bisiklet sürüyor](https://x.com/simonw/status/2125017693917155424) (yazan [@simonw](https://x.com/simonw))
+### Örnek 47: [Pelikan dört GLM versiyonunda bisiklet sürüyor](https://x.com/simonw/status/2125017693917155424) (yazan [@simonw](https://x.com/simonw))
 
 **Sürümler arasındaki değişiklikleri tespit etmek için aynı çizim zorluğunu kullanın.**
 
 Simon Willison, 5.1 ile 5.4 arasındaki sürümleri karşılaştırıyor ve 5.2 ile 5.3 arasındaki görsel stil değişimini vurguluyor.
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-47-01-96266cfde9b0.webp" width="520" alt="Kaynak resim 1 · Pelican dört GLM sürümünde bisiklet sürüyor">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-47-01-96266cfde9b0.webp" width="520" alt="Kaynak resim 1 · Pelikan dört GLM versiyonunda bisiklet sürüyor">
 
 Type: Evaluation | Date: 2026-11-24
 
 ---
 
 <a id="case-48"></a>
-### Örnek 48: [ZCode çizim örnekleyici](https://x.com/leo114119/status/2125007234971164783) (yazan [@leo114119](https://x.com/leo114119))
+### Örnek 48: [ZCode'te oluşturulan çizimlerden oluşan bir koleksiyon](https://x.com/leo114119/status/2125007234971164783) (yazan [@leo114119](https://x.com/leo114119))
 
-**Çalışma zamanını ve belirteçleri takip ederken çizilen birkaç nesneyi karşılaştırın.**
+**Geçen süreyi ve jeton kullanımını takip ederken farklı nesnelerin çizimlerini karşılaştırın.**
 
 Gönderi, GLM-5.4 ve Gemini 4 Neon için ekran görüntüleri içeriyor ve ZCode çalışmasının zamanını ve token kullanımını kaydediyor.
 
 <table>
-<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-01-8714a6340e24.webp" width="520" alt="Kaynak resim 1 · ZCode çizim örnekleyici"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-02-31db5ae02082.webp" width="520" alt="Kaynak resim 2 · ZCode çizim örnekleyici"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-01-8714a6340e24.webp" width="520" alt="Kaynak resim 1 · ZCode&#x27;te oluşturulan çizimlerden oluşan bir koleksiyon"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-02-31db5ae02082.webp" width="520" alt="Kaynak resim 2 · ZCode&#x27;te oluşturulan çizimlerden oluşan bir koleksiyon"></td></tr>
 </table>
 
 Type: Evaluation | Date: 2026-11-23
@@ -807,7 +796,7 @@ Type: Evaluation | Date: 2026-11-23
 <a id="case-50"></a>
 ### Örnek 50: [İki modelde oyun oynanabilirliği](https://x.com/JustinGorya/status/2124968064529662244) (yazan [@JustinGorya](https://x.com/JustinGorya))
 
-**Her derlemeyi oynatın ve teslim süresiyle birlikte nesne mantığını kontrol edin.**
+**Oyunun her sürümünü oynayın, nesnelerin nasıl davrandığını test edin ve her bir yapının oluşturulmasının ne kadar sürdüğünü karşılaştırın.**
 
 Test cihazı her iki yapıdaki hataları ve etkileşimli davranışları açıklar. Gemini 4 Neon, Devin'te çalışıyordu, dolayısıyla araçlar farklıydı.
 
@@ -859,26 +848,26 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-54"></a>
-### Örnek 54: [Akvaryum ihlali simülasyonu](https://x.com/plotarmordev/status/2124896438295638375) (yazan [@plotarmordev](https://x.com/plotarmordev))
+### Örnek 54: [Kırık bir akvaryumun simülasyonu](https://x.com/plotarmordev/status/2124896438295638375) (yazan [@plotarmordev](https://x.com/plotarmordev))
 
-**Dinamikleri karşılaştırmadan önce simülasyonun yük oluşturduğunu doğrulayın.**
+**Simüle edilen hareketleri karşılaştırmadan önce oluşturulan her simülasyon sayfasının açıldığını doğrulayın.**
 
 Yazar, ilk GLM-5.4 sayfasının yüklenemediğini, Opus 5.5 sürümünün ise düşen su seviyesi gösterdiğini bildirdi.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.webp" width="520" alt="video 1 · Akvaryum ihlali simülasyonu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.webp" width="520" alt="video 1 · Kırık bir akvaryumun simülasyonu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4">Videoyu oynat</a>
 
 Type: Limit | Date: 2026-11-23
 
 ---
 
 <a id="case-55"></a>
-### Örnek 55: [Minyatür pod yarışçısı prototipleri](https://x.com/loktar00/status/2124887319161590107) (yazan [@loktar00](https://x.com/loktar00))
+### Örnek 55: [Minyatür fütüristik yarış oyunu prototipleri](https://x.com/loktar00/status/2124887319161590107) (yazan [@loktar00](https://x.com/loktar00))
 
 **İki modelin küçük bir yarış oyununu nasıl sahnelediğini karşılaştırın.**
 
 Yaratıcı, GLM-5.4 ve DeepSeek Flash versiyonlarını tek bir videoda yan yana sunuyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.webp" width="520" alt="video 1 · Minyatür pod yarışçısı prototipleri"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.webp" width="520" alt="video 1 · Minyatür fütüristik yarış oyunu prototipleri"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -889,7 +878,7 @@ Type: Evaluation | Date: 2026-11-23
 
 **Resimli bir gece manzarasını karşılaştırın ve yapım süresini kaydedin.**
 
-Yaratıcı bu sokak mahkemesi brifinginde Gemini 4 Neon için 11 dakika ve GLM-5.4 için yaklaşık 108 dakika rapor ediyor.
+Yaratıcı, bu sokak basketbolu sahnesinin Gemini 4 Neon ile 11 dakika, GLM-5.4 ile ise yaklaşık 108 dakika sürdüğünü bildiriyor.
 
 <table>
 <tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-01-40737ae37033.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-01-40737ae37033.webp" width="520" alt="video 1 · Kiraz çiçeği basketbol sahası"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-01-40737ae37033.mp4">Videoyu oynat</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-02-3a0c8ca382e9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-02-3a0c8ca382e9.webp" width="520" alt="video 2 · Kiraz çiçeği basketbol sahası"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-02-3a0c8ca382e9.mp4">Videoyu oynat</a></td></tr>
@@ -900,13 +889,13 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-57"></a>
-### Örnek 57: [Bisiklete binen bir pelikanı canlandıran üç model](https://x.com/bebuu_ai/status/2124827231025537347) (yazan [@bebuu_ai](https://x.com/bebuu_ai))
+### Örnek 57: [Üç modelle canlandırılan bisiklete binen pelikan](https://x.com/bebuu_ai/status/2124827231025537347) (yazan [@bebuu_ai](https://x.com/bebuu_ai))
 
 **Üç modelin animasyonlu çıktılarını tek bir brifingde karşılaştırın.**
 
 Yazar bisikletli pelikan mücadelesi için GPT-6.2 Astra, GLM-5.4 ve Gemini 4 Neon'ten elde edilen sonuçları gösteriyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.webp" width="520" alt="video 1 · Bisiklete binen bir pelikanı canlandıran üç model"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.webp" width="520" alt="video 1 · Üç modelle canlandırılan bisiklete binen pelikan"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -926,17 +915,17 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-59"></a>
-### Örnek 59: [Tek bir HTML dosyasında bisiklete binen tavus kuşu](https://x.com/SahilPanhotra/status/2124798575809077306) (yazan [@SahilPanhotra](https://x.com/SahilPanhotra))
+### Örnek 59: [Tek bir HTML dosyasında bisiklete binen bir tavus kuşu](https://x.com/SahilPanhotra/status/2124798575809077306) (yazan [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-**Tüy ayrıntılarını, bisiklet geometrisini ve kompozisyonunu karşılaştırın.**
+**Tüy ayrıntılarını, bisiklet geometrisini ve görsel kompozisyonu karşılaştırın.**
 
 İçerik oluşturucu, tek dosyalı bir SVG mücadelesi kullanıyor ve GLM-5.4 sonuçlarını ve yan yana değişkenleri, Opus 5.5 ile karşılaştırma da dahil olmak üzere paylaşıyor.
 
 İlgili kaynak gönderileri · [@SahilPanhotra](https://x.com/SahilPanhotra/status/2124781320182374732), [@SahilPanhotra](https://x.com/SahilPanhotra/status/2124773787006840914), [@xingzengji](https://x.com/xingzengji/status/2124793567260639395)
 
 <table>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.webp" width="520" alt="video 1 · Tek bir HTML dosyasında bisiklete binen tavus kuşu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4">Videoyu oynat</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.webp" width="520" alt="video 2 · Tek bir HTML dosyasında bisiklete binen tavus kuşu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4">Videoyu oynat</a></td></tr>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.webp" width="520" alt="video 3 · Tek bir HTML dosyasında bisiklete binen tavus kuşu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4">Videoyu oynat</a></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.webp" width="520" alt="video 1 · Tek bir HTML dosyasında bisiklete binen bir tavus kuşu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4">Videoyu oynat</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.webp" width="520" alt="video 2 · Tek bir HTML dosyasında bisiklete binen bir tavus kuşu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4">Videoyu oynat</a></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.webp" width="520" alt="video 3 · Tek bir HTML dosyasında bisiklete binen bir tavus kuşu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4">Videoyu oynat</a></td></tr>
 </table>
 
 Type: Evaluation | Date: 2026-11-23
@@ -944,27 +933,27 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-60"></a>
-### Örnek 60: [GLM nesilleri arasında kurbağalama](https://x.com/ivanfioravanti/status/2124785920683520487) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
+### Örnek 60: [Frogger oyunu iki GLM versiyonunda](https://x.com/ivanfioravanti/status/2124785920683520487) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-**Değişmeyen bir oyun isteminde karakter ve animasyon seçeneklerini karşılaştırın.**
+**Aynı oyun isteminden üretilen karakter spritelarını ve animasyonlarını karşılaştırın.**
 
-İçerik oluşturucu aynı istemi GLM-5.4 ve GLM-5.2'te çalıştırdı ve yeni yapının sprite ve animasyon fikirlerini dile getirdi.
+İçerik oluşturucu aynı istemi GLM-5.4 ve GLM-5.2'te çalıştırdı ve yeni sürümün spritelarına ve karakter animasyonlarına dikkat çekti.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.webp" width="520" alt="video 1 · GLM nesilleri arasında kurbağalama"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.webp" width="520" alt="video 1 · Frogger oyunu iki GLM versiyonunda"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-23
 
 ---
 
 <a id="case-61"></a>
-### Örnek 61: [Gauss Splat kar köyü](https://x.com/loktar00/status/2124775277482086796) (yazan [@loktar00](https://x.com/loktar00))
+### Örnek 61: [Karlı köy Gaussian Splat ile oluşturuldu](https://x.com/loktar00/status/2124775277482086796) (yazan [@loktar00](https://x.com/loktar00))
 
 **Aynı karla kaplı köyün görsel işleyişini karşılaştırın.**
 
 Yazar ilk olarak GLM-5.4'i DeepSeek Flash ile karşılaştırır ve GPT-6.2 Astra ile ikinci bir karşılaştırma ekler.
 
 <table>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.webp" width="520" alt="video 1 · Gauss Splat kar köyü"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4">Videoyu oynat</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.webp" width="520" alt="video 2 · Gauss Splat kar köyü"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4">Videoyu oynat</a></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.webp" width="520" alt="video 1 · Karlı köy Gaussian Splat ile oluşturuldu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4">Videoyu oynat</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.webp" width="520" alt="video 2 · Karlı köy Gaussian Splat ile oluşturuldu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4">Videoyu oynat</a></td></tr>
 </table>
 
 Type: Evaluation | Date: 2026-11-23
@@ -976,7 +965,7 @@ Type: Evaluation | Date: 2026-11-23
 
 **Farklı ayarlar altında ıslak yüzey yansımalarını ve ışıklandırmayı karşılaştırın.**
 
-Yaratıcı, GLM-5.3 ve Gemini 4 Hydrogen ile karşılaştırmaların yanı sıra GLM-5.4'i yüksek ve maksimum akıl yürütme çabasıyla yayınladı.
+Yaratıcı, GLM-5.4 sonuçlarını yüksek ve maksimum muhakeme ayarlarında, GLM-5.3 ve Gemini 4 Hydrogen ile karşılaştırmalarla birlikte yayınladı.
 
 İlgili kaynak gönderileri · [@leo114119](https://x.com/leo114119/status/2124758230543093796), [@leo114119](https://x.com/leo114119/status/2124755743056535781)
 
@@ -990,13 +979,13 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-63"></a>
-### Örnek 63: [Tek geçişte yüzen ada ve su](https://x.com/ItsmeAjayKV/status/2124763173526094324) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+### Örnek 63: [Yüzen ada ve tek bir istekten elde edilen su](https://x.com/ItsmeAjayKV/status/2124763173526094324) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
 
-**Yapısal bütünlüğü ve su entegrasyonunu tek seferde karşılaştırın.**
+**Modellerin yapıyı tamamlayıp tamamlamadığını ve bir talep verildiğinde suyu doğal olarak bağlayıp bağlamadığını karşılaştırın.**
 
 Yazar, GLM-5.4 ve Qwen4-max sonuçlarını paylaşıyor ve sahne yapısını ve suyla bağlantısını tartışıyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.webp" width="520" alt="video 1 · Tek geçişte yüzen ada ve su"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.webp" width="520" alt="video 1 · Yüzen ada ve tek bir istekten elde edilen su"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -1005,9 +994,9 @@ Type: Evaluation | Date: 2026-11-23
 <a id="case-64"></a>
 ### Örnek 64: [Dört modelde 3D sahne kalitesi](https://x.com/SPAC89/status/2124760560445030409) (yazan [@SPAC89](https://x.com/SPAC89))
 
-**Model efor ayarlarının yanı sıra görsel çıktıyı da değerlendirin.**
+**Oluşturulan sahneleri, her modelin kullandığı muhakeme ayarlarıyla birlikte değerlendirin.**
 
-Yazar, GLM-5.4, Gemini, Opus ve Fable'ı içeren bir 3 boyutlu karşılaştırmayı paylaşıyor ve maksimum çabayla harcanan zamanı tartışıyor.
+Yazar, GLM-5.4, Gemini, Opus ve Fable'ı içeren bir 3 boyutlu karşılaştırmayı paylaşıyor ve maksimum muhakeme ayarında ne kadar zaman harcandığını tartışıyor.
 
 İlgili kaynak gönderileri · [@SPAC89](https://x.com/SPAC89/status/2124828293505409471)
 
@@ -1037,20 +1026,20 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-66"></a>
-### Örnek 66: [İki GLM versiyonunda Moonwalk animasyonu](https://x.com/LatentOperatorX/status/2124757545701269827) (yazan [@LatentOperatorX](https://x.com/LatentOperatorX))
+### Örnek 66: [İki GLM versiyonuyla canlandırılan ay yürüyüşü dansı](https://x.com/LatentOperatorX/status/2124757545701269827) (yazan [@LatentOperatorX](https://x.com/LatentOperatorX))
 
-**Geçen süreyi ve çalıştırma maliyetini sabit görev ayarlarıyla karşılaştırın.**
+**Görev ayarlarını aynı tutarken geçen süreyi ve üretim maliyetini karşılaştırın.**
 
 Yazar, GLM-5.3 ve GLM-5.4'in aynı istem ve ayarlarla çalıştırıldığını bildiriyor ve iki çıktıyı yayınlıyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.webp" width="520" alt="video 1 · İki GLM versiyonunda Moonwalk animasyonu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.webp" width="520" alt="video 1 · İki GLM versiyonuyla canlandırılan ay yürüyüşü dansı"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-23
 
 ---
 
 <a id="case-67"></a>
-### Örnek 67: [ZCode bisikletli pelikan İkizler'e karşı](https://x.com/leo114119/status/2124730925233885656) (yazan [@leo114119](https://x.com/leo114119))
+### Örnek 67: [Pelikan, Gemini ile karşılaştırıldığında ZCode'te bisiklete biniyor](https://x.com/leo114119/status/2124730925233885656) (yazan [@leo114119](https://x.com/leo114119))
 
 **Çevresel kompozisyonu karakter ve bisiklet detaylarıyla karşılaştırın.**
 
@@ -1059,8 +1048,8 @@ Yaratıcı, ilk testleri, kıyı bisikleti SVG'sini ve Gemini 4 Hydrogen ile yan
 İlgili kaynak gönderileri · [@leo114119](https://x.com/leo114119/status/2124730278992367846), [@leo114119](https://x.com/leo114119/status/2124723789133213993), [@wanxubo](https://x.com/wanxubo/status/2124731136744260033)
 
 <table>
-<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.webp" width="520" alt="video 1 · ZCode bisikletli pelikan İkizler&#x27;e karşı"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4">Videoyu oynat</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.webp" width="520" alt="video 2 · ZCode bisikletli pelikan İkizler&#x27;e karşı"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4">Videoyu oynat</a></td></tr>
-<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-03-b549bca4479e.webp" width="520" alt="Kaynak resim 3 · ZCode bisikletli pelikan İkizler&#x27;e karşı"></td></tr>
+<tr><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.webp" width="520" alt="video 1 · Pelikan, Gemini ile karşılaştırıldığında ZCode&#x27;te bisiklete biniyor"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4">Videoyu oynat</a></td><td valign="top"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.webp" width="520" alt="video 2 · Pelikan, Gemini ile karşılaştırıldığında ZCode&#x27;te bisiklete biniyor"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4">Videoyu oynat</a></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-03-b549bca4479e.webp" width="520" alt="Kaynak resim 3 · Pelikan, Gemini ile karşılaştırıldığında ZCode&#x27;te bisiklete biniyor"></td></tr>
 </table>
 
 Type: Evaluation | Date: 2026-11-23
@@ -1068,13 +1057,13 @@ Type: Evaluation | Date: 2026-11-23
 ---
 
 <a id="case-68"></a>
-### Örnek 68: [GLM-5.3 ve 5.4'te Pelikan animasyonu](https://x.com/aiislove666/status/2124729233750815033) (yazan [@aiislove666](https://x.com/aiislove666))
+### Örnek 68: [GLM-5.3 ve 5.4'te bisiklete binen bir pelikan](https://x.com/aiislove666/status/2124729233750815033) (yazan [@aiislove666](https://x.com/aiislove666))
 
 **İki sürümün aynı görsel teste nasıl yaklaştığını görün.**
 
 İçerik oluşturucu, her iki bisiklet pelikanının sonuçlarını yan yana yayınlıyor.
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.webp" width="520" alt="video 1 · GLM-5.3 ve 5.4&#x27;te Pelikan animasyonu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.webp" width="520" alt="video 1 · GLM-5.3 ve 5.4&#x27;te bisiklete binen bir pelikan"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-23
 
@@ -1114,15 +1103,15 @@ Type: Evaluation | Date: 2026-11-22
 ---
 
 <a id="case-71"></a>
-### Örnek 71: [Down Under kanguru bisikleti SVG](https://x.com/leo114119/status/2124409905046261784) (yazan [@leo114119](https://x.com/leo114119))
+### Örnek 71: [Bisiklete binen Avustralyalı bir kangurunun SVG'si](https://x.com/leo114119/status/2124409905046261784) (yazan [@leo114119](https://x.com/leo114119))
 
-**İlgili bir bisiklet mücadelesinde iki model neslini karşılaştırın.**
+**Bisiklete binen bir karakterin animasyonunda iki GLM modeli versiyonunu karşılaştırın.**
 
 İçerik oluşturucu, GLM-5.3'e karşı bir GLM-5.4 önizleme çıktısını paylaşıyor. İkinci gönderi orijinal yaratıcıya atıfta bulunur.
 
 İlgili kaynak gönderileri · [@ItsmeAjayKV](https://x.com/ItsmeAjayKV/status/2124447380158509143)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.webp" width="520" alt="video 1 · Down Under kanguru bisikleti SVG"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4">Videoyu oynat</a>
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.webp" width="520" alt="video 1 · Bisiklete binen Avustralyalı bir kangurunun SVG&#x27;si"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-22
 
@@ -1133,7 +1122,7 @@ Type: Evaluation | Date: 2026-11-22
 
 **Oluşturulan bir tasarımın fiziksel öncüllerine hitap edip etmediğini kontrol edin.**
 
-Gemini 4 Neon ile ön izleme karşılaştırması Ay'da rüzgarın olmadığını ortaya koyuyor.
+Gemini 4 Neon ile ön izleme karşılaştırması, Ay'da rüzgarın olmayışını bir kısıtlama olarak tanımlıyor.
 
 İlgili kaynak gönderileri · [@leo114119](https://x.com/leo114119/status/2124391946756231313)
 
@@ -1161,7 +1150,7 @@ Type: Evaluation | Date: 2026-11-25
 <a id="case-74"></a>
 ### Örnek 74: [Geceleri parlayan mantarlar](https://x.com/filicroval/status/2125346218565914723) (yazan [@filicroval](https://x.com/filicroval))
 
-**Düşük ışıklı bir sahneye yönelik iki eşleştirilmiş istem yaklaşımını karşılaştırın.**
+**Aynı istemi kullanarak bir gece sahnesindeki iki modeli karşılaştırın.**
 
 Yazar, bu testte GLM-5.4 ve Opus 5.5 çıkışlarının benzer göründüğünü söylüyor.
 
@@ -1174,7 +1163,7 @@ Type: Evaluation | Date: 2026-11-24
 <a id="case-75"></a>
 ### Örnek 75: [Başarısız bir taban çizgisine sahip üç modelli sahne](https://x.com/loktar00/status/2124968349020930400) (yazan [@loktar00](https://x.com/loktar00))
 
-**Karşılaştırma kanıtlarını seçerken başarısız çalışmaları görünür tutun.**
+**Görünür karşılaştırmaların yanı sıra kullanılabilir bir sonuç üretmeyen belge modeli çalıştırmaları.**
 
 Yazar, orijinal Inkling Mini çalıştırmasının kullanılabilir bir sonuç üretememesinden sonra GLM-5.4, DeepSeek Flash ve GPT-6.2 Astra'i gösteriyor.
 
