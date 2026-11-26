@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "namespace": {
+    "heading_prefix": "Case",
+    "localized_heading_prefixes": {
+      "README_es.md": "Caso",
+      "README_pt.md": "Caso",
+      "README_ja.md": "事例",
+      "README_ko.md": "사례",
+      "README_de.md": "Fall",
+      "README_fr.md": "Cas",
+      "README_tr.md": "Örnek",
+      "README_zh-TW.md": "案例",
+      "README_zh-CN.md": "案例",
+      "README_ru.md": "Пример"
+    },
+    "anchor_prefix": "case",
+    "numbering_order": "document",
+    "menu_policy": "per-case",
+    "category_anchors": [
+      "three",
+      "cycling",
+      "game",
+      "papers",
+      "model-comparison"
+    ]
+  },
+  "requirements": {
+    "allowed_types": [
+      "Demo",
+      "Tutorial",
+      "Evaluation",
+      "Integration",
+      "Benchmark",
+      "Limit"
+    ]
+  },
+  "structured_data": {
+    "path": "data/use-cases.json",
+    "items_key": "items",
+    "source_field": "source_url",
+    "dedup_field": "dedup_key"
+  },
+  "owner_presentation": {
+    "menu_layout": "centralized-single-table",
+    "acknowledge_layout": "inline-comma",
+    "quick_start_position": "before-first-case",
+    "media_policy": "all-source-media",
+    "video_playback_policy": "r2-playable",
+    "localization_fallback": "block"
+  }
+}

@@ -1,0 +1,17 @@
+name: Case suggestion or correction
+description: Suggest a sourced use case or report an attribution or media error.
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original source URL
+      description: Link to the creator's public source or the affected case.
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: What should we add or correct?
+      description: Include the case number if applicable and describe the evidence.
+    validations:
+      required: true

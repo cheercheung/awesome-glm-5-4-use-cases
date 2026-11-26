@@ -1,0 +1,2139 @@
+{
+  "schema_version": 1,
+  "model": "GLM-5.4",
+  "items": [
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2125615300825796878",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2125615300825796878",
+      "public_case_number": 1,
+      "title": "Pine cabin with day-night controls",
+      "takeaway": "Generate a small scene with interactive lighting and weather.",
+      "type": "Demo",
+      "date": "2026-11-25",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author shows a one-shot isometric pine forest with a cabin and notes that the cabin looks undersized.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2125615300825796878",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125613862603161600/vid/avc1/640x360/gp8sm74HHi6t1JKA.mp4?tag=29",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-01-01-efba3dcfe096.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-01-01-efba3dcfe096.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2125488015292383643",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2125488015292383643",
+      "public_case_number": 2,
+      "title": "Australian outback diorama",
+      "takeaway": "Block out a landscape with moving animals and sunset lighting.",
+      "type": "Demo",
+      "date": "2026-11-25",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The published scene includes jumping kangaroos, emus and a dry creek bed. The creator shares token usage for this run.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2125488015292383643",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125486999411007488/vid/avc1/640x360/zWOtcmJHg9zZonpF.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-02-01-539edddef7ec.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-02-01-539edddef7ec.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/NFT_Chen/status/2125277324954505223",
+      "author_handle": "NFT_Chen",
+      "author_url": "https://x.com/NFT_Chen",
+      "dedup_key": "https://x.com/NFT_Chen/status/2125277324954505223",
+      "public_case_number": 3,
+      "title": "Blender lunar mission animation",
+      "takeaway": "See how a code-driven animation stages a lunar mission.",
+      "type": "Demo",
+      "date": "2026-11-24",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "A repost attributes the launch, docking, moonwalk and rover scenes to GLM-5.4 with Blender. The posting account is the source of the shared footage.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/NFT_Chen/status/2125277324954505223",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125276406255144960/vid/avc1/640x360/Is4bZHm_IWa3Bx-N.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-03-01-4a8f8285d85d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-03-01-4a8f8285d85d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2125185061159137375",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2125185061159137375",
+      "public_case_number": 4,
+      "title": "Flying pagoda from a dragon's perspective",
+      "takeaway": "Generate a scene around a directed camera viewpoint.",
+      "type": "Demo",
+      "date": "2026-11-24",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author shares a ZCode scene and says they used no external tools in the generation.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2125185061159137375",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125183706994524161/vid/avc1/640x360/_VJOS4GOTugb7b-3.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-04-01-7de41dab7eb3.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-04-01-7de41dab7eb3.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ivanfioravanti/status/2125159992542335190",
+      "author_handle": "ivanfioravanti",
+      "author_url": "https://x.com/ivanfioravanti",
+      "dedup_key": "https://x.com/ivanfioravanti/status/2125159992542335190",
+      "public_case_number": 5,
+      "title": "Mechanical watch model",
+      "takeaway": "Inspect a generated mechanical object before testing a second model.",
+      "type": "Demo",
+      "date": "2026-11-24",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator shows the GLM-5.4 watch from two media attachments and says a comparison run was in progress at the time.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ivanfioravanti/status/2125159992542335190",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125145642678751232/vid/avc1/480x600/Yx8UcB_RDEmDVI7w.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-01-d13434df7f97.mp4"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/ivanfioravanti/status/2125159992542335190",
+          "source_media_url": "https://pbs.twimg.com/media/HX4I0gcWAAAiN0H.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-05-02-fcfdadcbcfd3.webp"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/NFT_Chen/status/2125138973614088267",
+      "author_handle": "NFT_Chen",
+      "author_url": "https://x.com/NFT_Chen",
+      "dedup_key": "https://x.com/NFT_Chen/status/2125138973614088267",
+      "public_case_number": 6,
+      "title": "Jacaranda house through the day",
+      "takeaway": "Check whether a scene stays coherent under changing light.",
+      "type": "Demo",
+      "date": "2026-11-24",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The footage shows a white facade and jacaranda tree as the lighting moves from daylight through evening to night.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/NFT_Chen/status/2125138973614088267",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125137912778178560/vid/avc1/640x360/E25TTXpaZUJOk6wO.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-06-01-6e622f35aad8.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/heRiverYY/status/2125114693505400843",
+      "author_handle": "heRiverYY",
+      "author_url": "https://x.com/heRiverYY",
+      "dedup_key": "https://x.com/heRiverYY/status/2125114693505400843",
+      "public_case_number": 7,
+      "title": "Unfinished 3D rocket launch",
+      "takeaway": "Set a time limit for a complex 3D generation task.",
+      "type": "Limit",
+      "date": "2026-11-24",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author stopped after about 3 hours and 12 minutes and published screenshots and footage of the unfinished launch scene.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/heRiverYY/status/2125114693505400843",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125095528673562624/vid/avc1/640x360/hbAz66yi2-dTEJk3.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-07-01-3928fdff14c2.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-07-01-3928fdff14c2.mp4"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/heRiverYY/status/2125114693505400843",
+          "source_media_url": "https://pbs.twimg.com/media/HX3bH8QbEAAdkGm.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-07-02-ae4f04a44a46.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/heRiverYY/status/2125114693505400843",
+          "source_media_url": "https://pbs.twimg.com/media/HX3bH8ObkAEFqaS.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-07-03-bd132f696e2b.webp"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2125016798190027262",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2125016798190027262",
+      "public_case_number": 8,
+      "title": "Floating voxel towers",
+      "takeaway": "Inspect variety in a multi-object voxel scene.",
+      "type": "Demo",
+      "date": "2026-11-24",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The resulting scene contains seven floating buildings plus birds. The creator calls out the long generation time.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2125016798190027262",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124995809477615616/vid/avc1/750x360/lbporew1UrryQIy5.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-08-01-ee1aa5da825c.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-08-01-ee1aa5da825c.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/cfenghub/status/2125011513195082204",
+      "author_handle": "cfenghub",
+      "author_url": "https://x.com/cfenghub",
+      "dedup_key": "https://x.com/cfenghub/status/2125011513195082204",
+      "public_case_number": 9,
+      "title": "Beat-synced particle animation",
+      "takeaway": "Check whether a generated animation meets its performance target.",
+      "type": "Limit",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author aimed for three million synchronized particles with Three.js and GLSL and reports that the recorded demo ran with one million.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/cfenghub/status/2125011513195082204",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124973374233362432/vid/avc1/688x360/XIGeb-0uE4dTYDGY.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-09-01-92408d05524d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-09-01-92408d05524d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2124978706586477050",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2124978706586477050",
+      "public_case_number": 10,
+      "title": "Lighthouse with a wireframe toggle",
+      "takeaway": "Expose lighting and wireframe controls in a generated Three.js scene.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator shares a one-shot scene containing a lighthouse and a small house with multiple lighting settings.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2124978706586477050",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124977213762416641/vid/avc1/640x360/uqEz5g13S4-SOwH5.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-10-01-f9128050c784.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-10-01-f9128050c784.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/superalesha/status/2124930242972156027",
+      "author_handle": "superalesha",
+      "author_url": "https://x.com/superalesha",
+      "dedup_key": "https://x.com/superalesha/status/2124930242972156027",
+      "public_case_number": 11,
+      "title": "WebGL2 photon tracer",
+      "takeaway": "Ask for a graphics implementation without external libraries.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author reports that GLM-5.4 built two raw WebGL2 scenes in OpenCode from scratch and shares their visual output.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/superalesha/status/2124930242972156027",
+          "source_media_url": "https://video.twimg.com/ext_tw_video/2124930130640318464/pu/vid/avc1/640x360/gjISpvEY8nej88fN.mp4?tag=12",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-11-01-32ed762bfec1.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/kepochnik/status/2124911437772669313",
+      "author_handle": "kepochnik",
+      "author_url": "https://x.com/kepochnik",
+      "dedup_key": "https://x.com/kepochnik/status/2124911437772669313",
+      "public_case_number": 12,
+      "title": "A flight from space to Earth",
+      "takeaway": "Prototype a continuous camera move toward a planet.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator publishes the resulting fly-in and reports a 44-minute run.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/kepochnik/status/2124911437772669313",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124911092782522368/vid/avc1/640x360/7mWgNFaSJjwvAbJc.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-12-01-a9c1e1a91847.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-12-01-a9c1e1a91847.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/dragono64v/status/2124819635828887944",
+      "author_handle": "dragono64v",
+      "author_url": "https://x.com/dragono64v",
+      "dedup_key": "https://x.com/dragono64v/status/2124819635828887944",
+      "public_case_number": 13,
+      "title": "Rainy convenience store demo",
+      "takeaway": "Inspect rain, lighting and color in a short urban scene.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/BilalGreyrat/status/2124884777501172045",
+          "author_handle": "BilalGreyrat"
+        },
+        {
+          "source_url": "https://x.com/itsfazley/status/2124885765528453299",
+          "author_handle": "itsfazley"
+        }
+      ],
+      "body_notes": "Several posts circulate the same demo and attribute it to GLM-5.4. One account reports a long run at maximum reasoning effort.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/BilalGreyrat/status/2124884777501172045",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124818114542223360/vid/avc1/618x360/7HisC-VX991nLBII.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-13-01-5e900e08a36d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-13-01-5e900e08a36d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ivanfioravanti/status/2124884426072916153",
+      "author_handle": "ivanfioravanti",
+      "author_url": "https://x.com/ivanfioravanti",
+      "dedup_key": "https://x.com/ivanfioravanti/status/2124884426072916153",
+      "public_case_number": 14,
+      "title": "Japanese travel pop-up book",
+      "takeaway": "Build page-turning motion into a paper diorama.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator used maximum reasoning effort for an animated book built around travel scenes in Japan.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ivanfioravanti/status/2124884426072916153",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124875788969193472/vid/avc1/688x360/FnefNi6Wki14bR0h.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-14-01-65add0d8e274.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-14-01-65add0d8e274.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/Mr_Salio/status/2124838731345453467",
+      "author_handle": "Mr_Salio",
+      "author_url": "https://x.com/Mr_Salio",
+      "dedup_key": "https://x.com/Mr_Salio/status/2124838731345453467",
+      "public_case_number": 15,
+      "title": "Interactive 3D birdwatching",
+      "takeaway": "Use mathematical geometry and shaders for close-up wildlife.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/chetaslua/status/2124830505413829082",
+          "author_handle": "chetaslua"
+        },
+        {
+          "source_url": "https://x.com/ai_for_success/status/2124820522873786512",
+          "author_handle": "ai_for_success"
+        }
+      ],
+      "body_notes": "Z.ai credits the work to 夜神不说话. The launch demo uses mathematical geometry and custom GLSL shaders, and the linked X posts share the demonstration.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/Mr_Salio/status/2124838731345453467",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124838575413866496/vid/avc1/640x360/h0_SHUkJ2KOyQa01.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-15-01-75b7c837dfe5.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-15-01-75b7c837dfe5.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/chetaslua/status/2124830505413829082",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124830365047238656/vid/avc1/640x360/URGFqbT7ANcvFB1o.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-15-02-4de684a50b11.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-15-02-4de684a50b11.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ai_for_success/status/2124820522873786512",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124818896293367808/vid/avc1/640x360/UDLao5R8nLIbTFqp.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-15-03-0dfc6298346d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-15-03-0dfc6298346d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/qwjcool/status/2124823187016020441",
+      "author_handle": "qwjcool",
+      "author_url": "https://x.com/qwjcool",
+      "dedup_key": "https://x.com/qwjcool/status/2124823187016020441",
+      "public_case_number": 16,
+      "title": "ASCII animation on a coastal road",
+      "takeaway": "Check for literal handling of a typo before investing in a long run.",
+      "type": "Limit",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator says GLM-5.4 produced a car-only result after more than six hours and compares the runtime with a previous Gemini run.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/qwjcool/status/2124823187016020441",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124821824722903040/vid/avc1/640x360/UDLBk2I9MFYaW_8P.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-16-01-e4b290ea0836.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-16-01-e4b290ea0836.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/niklaslenz_ai/status/2124813394129633627",
+      "author_handle": "niklaslenz_ai",
+      "author_url": "https://x.com/niklaslenz_ai",
+      "dedup_key": "https://x.com/niklaslenz_ai/status/2124813394129633627",
+      "public_case_number": 17,
+      "title": "Terra Cubus voxel planet",
+      "takeaway": "Fit six distinct environments into one interactive scene.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator reports generating a six-sided planet from one prompt and separately adjusting the camera controls.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/niklaslenz_ai/status/2124813394129633627",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124812687846572032/vid/avc1/480x600/aJZIWybqi-tUAkl0.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-17-01-117155010645.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-17-01-117155010645.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/nemumusitocha/status/2124803805342826658",
+      "author_handle": "nemumusitocha",
+      "author_url": "https://x.com/nemumusitocha",
+      "dedup_key": "https://x.com/nemumusitocha/status/2124803805342826658",
+      "public_case_number": 18,
+      "title": "Castle reference image retry",
+      "takeaway": "Verify that the reference image was read before judging the result.",
+      "type": "Limit",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/nemumusitocha/status/2124752890611040543",
+          "author_handle": "nemumusitocha"
+        }
+      ],
+      "body_notes": "The author reran the task after noticing the image had not been read. They show both attempts and point to a remaining issue above the gate.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/nemumusitocha/status/2124803805342826658",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124803502983741441/vid/avc1/640x360/006WcHgu7PzwRZRy.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-01-7d1089afbdf2.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-01-7d1089afbdf2.mp4"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/nemumusitocha/status/2124803805342826658",
+          "source_media_url": "https://pbs.twimg.com/media/HXzRhz2bIAAKCNL.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-02-7e290f4805a6.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/nemumusitocha/status/2124803805342826658",
+          "source_media_url": "https://pbs.twimg.com/media/HXzRhz3acAE87pC.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-03-e8db5a779bda.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/nemumusitocha/status/2124803805342826658",
+          "source_media_url": "https://pbs.twimg.com/media/HXzRh0FbsAAnIeD.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-04-6b1f1c365372.webp"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/nemumusitocha/status/2124752890611040543",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124752642849308672/vid/avc1/640x360/EImc5AoZhl2_hz01.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-05-f569c9becb5e.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-05-f569c9becb5e.mp4"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/nemumusitocha/status/2124752890611040543",
+          "source_media_url": "https://pbs.twimg.com/media/HXyjRW8asAASRs2.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-06-b6c89ea90bf4.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/nemumusitocha/status/2124752890611040543",
+          "source_media_url": "https://pbs.twimg.com/media/HXyjRXAaUAA6kJ6.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-07-c3a371cdc197.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/nemumusitocha/status/2124752890611040543",
+          "source_media_url": "https://pbs.twimg.com/media/HXyjRXHbkAAHRzK.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-18-08-4ba7d5625ac5.webp"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ivanfioravanti/status/2124793951546691814",
+      "author_handle": "ivanfioravanti",
+      "author_url": "https://x.com/ivanfioravanti",
+      "dedup_key": "https://x.com/ivanfioravanti/status/2124793951546691814",
+      "public_case_number": 19,
+      "title": "The Reaper's voxel night ride",
+      "takeaway": "Generate a stylized voxel scene with sound and motion.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator says the response included moonlight, long shadows, a full animation rig and a soundtrack.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ivanfioravanti/status/2124793951546691814",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124793788291772417/vid/avc1/464x360/qr7NCQpb8u6D7g02.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-19-01-190d039a2f69.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/Kmno4Z62942/status/2124760751843991771",
+      "author_handle": "Kmno4Z62942",
+      "author_url": "https://x.com/Kmno4Z62942",
+      "dedup_key": "https://x.com/Kmno4Z62942/status/2124760751843991771",
+      "public_case_number": 20,
+      "title": "Single-file Li River and FPS prototypes",
+      "takeaway": "Package interactive prototypes as shareable HTML files.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator reports testing a Li River scene and a first-person game on a preview build, with single-file HTML as the format constraint.",
+      "media": [
+        {
+          "kind": "image",
+          "source_url": "https://x.com/Kmno4Z62942/status/2124760751843991771",
+          "source_media_url": "https://pbs.twimg.com/media/HXyqh19acAA1kd-.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-20-01-404783abaef7.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/Kmno4Z62942/status/2124760751843991771",
+          "source_media_url": "https://pbs.twimg.com/media/HXyqivuawAEPkgU.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-20-02-bc2f2feee4b3.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/Kmno4Z62942/status/2124760751843991771",
+          "source_media_url": "https://pbs.twimg.com/media/HXyqkLDbkAAmzoJ.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-20-03-af66ca84178a.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/Kmno4Z62942/status/2124760751843991771",
+          "source_media_url": "https://pbs.twimg.com/media/HXyqlkNbIAAk1ZB.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-20-04-54aa8e842fd4.webp"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/RezAIT00/status/2124755397034578258",
+      "author_handle": "RezAIT00",
+      "author_url": "https://x.com/RezAIT00",
+      "dedup_key": "https://x.com/RezAIT00/status/2124755397034578258",
+      "public_case_number": 21,
+      "title": "Tokyo street reconstruction",
+      "takeaway": "Review a city scene for layout, lighting and depth.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator shares GLM-5.4 footage of a Tokyo street and discusses the build in the source post.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/RezAIT00/status/2124755397034578258",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124755367145947136/vid/avc1/540x540/fgLTYCX02n6jj_CR.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-21-01-bb254e6a163f.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/RezAIT00/status/2124754993353719994",
+      "author_handle": "RezAIT00",
+      "author_url": "https://x.com/RezAIT00",
+      "dedup_key": "https://x.com/RezAIT00/status/2124754993353719994",
+      "public_case_number": 22,
+      "title": "Paris street reconstruction",
+      "takeaway": "Check whether a generated city scene reads as its intended location.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator posts footage of the Paris scene generated with GLM-5.4.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/RezAIT00/status/2124754993353719994",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124754965906251777/vid/avc1/640x360/qUwcOgzf_FmA9ZpT.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-22-01-1e54118ba66d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-22-01-1e54118ba66d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/mikeluan123/status/2124727805409980521",
+      "author_handle": "mikeluan123",
+      "author_url": "https://x.com/mikeluan123",
+      "dedup_key": "https://x.com/mikeluan123/status/2124727805409980521",
+      "public_case_number": 23,
+      "title": "Hello Hello musical animation",
+      "takeaway": "Orchestrate visuals and music as separate parts of a video workflow.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "Mike Luan used GLM-5.4 in the production, rendered visuals with HTML and Canvas, and used a separate music-generation model for the soundtrack.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/mikeluan123/status/2124727805409980521",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124727507488579584/vid/avc1/640x360/NQEuBf_iRBGHyL5B.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-23-01-733d572bb4e4.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/loktar00/status/2124765267066491329",
+      "author_handle": "loktar00",
+      "author_url": "https://x.com/loktar00",
+      "dedup_key": "https://x.com/loktar00/status/2124765267066491329",
+      "public_case_number": 24,
+      "title": "Snow scene generation failure",
+      "takeaway": "Check whether additional turns recover from an initial error.",
+      "type": "Limit",
+      "date": "2026-11-23",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author shares a first-attempt error and describes their follow-up attempts.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2124765267066491329",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124765089362214912/vid/avc1/480x852/nDuPADN6REuaMhF-.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/kiteciyuan48037/status/2125475044331839732",
+      "author_handle": "kiteciyuan48037",
+      "author_url": "https://x.com/kiteciyuan48037",
+      "dedup_key": "https://x.com/kiteciyuan48037/status/2125475044331839732",
+      "public_case_number": 25,
+      "title": "A quick pelican cycling test",
+      "takeaway": "Use a small visual task to inspect the first result.",
+      "type": "Demo",
+      "date": "2026-11-25",
+      "category": "cycling",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author identifies the screenshot as their GLM-5.4 pelican test.",
+      "media": [
+        {
+          "kind": "image",
+          "source_url": "https://x.com/kiteciyuan48037/status/2125475044331839732",
+          "source_media_url": "https://pbs.twimg.com/media/HX80R5BbEAAeaR0.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-25-01-e41f81c4dac1.webp"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/j4kcdq/status/2124777153984381252",
+      "author_handle": "j4kcdq",
+      "author_url": "https://x.com/j4kcdq",
+      "dedup_key": "https://x.com/j4kcdq/status/2124777153984381252",
+      "public_case_number": 26,
+      "title": "Backward pedaling in a pelican animation",
+      "takeaway": "Inspect the direction of cyclic motion in an animation.",
+      "type": "Limit",
+      "date": "2026-11-23",
+      "category": "cycling",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author points out that the legs are pedaling backward in an otherwise recognizable cycling scene.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/j4kcdq/status/2124777153984381252",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124776616744415232/vid/avc1/640x360/n5XwMfO1sRb9U39t.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-26-01-2784abe989f4.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-26-01-2784abe989f4.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/xiangning0/status/2124763740713435563",
+      "author_handle": "xiangning0",
+      "author_url": "https://x.com/xiangning0",
+      "dedup_key": "https://x.com/xiangning0/status/2124763740713435563",
+      "public_case_number": 27,
+      "title": "Cycling pelican after four iterations",
+      "takeaway": "Track how repeated generation affects time to delivery.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "cycling",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author reports that the model iterated through four versions and took more than an hour to return the final animation.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/xiangning0/status/2124763740713435563",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124763549784502272/vid/avc1/576x360/TfFHQk7mxu_VG7E3.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-27-01-ab9dfe177dba.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/NFT_Chen/status/2124740212744192088",
+      "author_handle": "NFT_Chen",
+      "author_url": "https://x.com/NFT_Chen",
+      "dedup_key": "https://x.com/NFT_Chen/status/2124740212744192088",
+      "public_case_number": 28,
+      "title": "Pelican cycling from northeast China to Antarctica",
+      "takeaway": "Link route progress to multiple interface indicators.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "cycling",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator shows an interactive page that updates distance, temperature, the route map and the progress bar as scenes change.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/NFT_Chen/status/2124740212744192088",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124738386665832448/vid/avc1/640x360/3bPMpOCjYF7YwomK.mp4?tag=29",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-28-01-c5c9f514532b.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-28-01-c5c9f514532b.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/louszbd/status/2124763783805694457",
+      "author_handle": "louszbd",
+      "author_url": "https://x.com/louszbd",
+      "dedup_key": "https://x.com/louszbd/status/2124763783805694457",
+      "public_case_number": 29,
+      "title": "Brickworld game prototype",
+      "takeaway": "Build a small game with a defined endpoint.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "game",
+      "kind": "usecase",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/testingcatalog/status/2124825630852194638",
+          "author_handle": "testingcatalog"
+        },
+        {
+          "source_url": "https://x.com/karanC_12/status/2124772516401168823",
+          "author_handle": "karanC_12"
+        }
+      ],
+      "body_notes": "The creator describes a game that ends on a launchpad. The published footage shows the map, scoring and objectives.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/louszbd/status/2124763783805694457",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124763337292746752/vid/avc1/664x360/KoOVZBtLgyjoOKSF.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-29-01-ab67998becb8.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-29-01-ab67998becb8.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/testingcatalog/status/2124825630852194638",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124825507539640320/vid/avc1/664x360/xsqIpXyW7rNZOij_.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-29-02-69875825f36f.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-29-02-69875825f36f.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/bijanbowen/status/2125460689015980038",
+      "author_handle": "bijanbowen",
+      "author_url": "https://x.com/bijanbowen",
+      "dedup_key": "https://x.com/bijanbowen/status/2125460689015980038",
+      "public_case_number": 30,
+      "title": "Bowling horror game",
+      "takeaway": "Prototype a game with Blender and Godot.",
+      "type": "Demo",
+      "date": "2026-11-25",
+      "category": "game",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator names both tools and shares gameplay footage from the GLM-5.4-assisted build.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/bijanbowen/status/2125460689015980038",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125459605966700544/vid/avc1/640x360/nehigPr0gfs9YY-Y.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-30-01-8f0645635d63.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-30-01-8f0645635d63.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/loktar00/status/2125102425824710670",
+      "author_handle": "loktar00",
+      "author_url": "https://x.com/loktar00",
+      "dedup_key": "https://x.com/loktar00/status/2125102425824710670",
+      "public_case_number": 31,
+      "title": "Dispatch rider game",
+      "takeaway": "Explore camera changes during gameplay.",
+      "type": "Demo",
+      "date": "2026-11-24",
+      "category": "game",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The game's creator calls out an unexpected perspective change and shows it in the running prototype.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2125102425824710670",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125102264385753088/vid/avc1/640x360/9hFlcpixi7I9Xbss.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-31-01-c1d3eedab9bb.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2125022416787415452",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2125022416787415452",
+      "public_case_number": 32,
+      "title": "Code-generated lion dance game",
+      "takeaway": "Build a 3D game with code-generated art and sound.",
+      "type": "Demo",
+      "date": "2026-11-24",
+      "category": "game",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The author reports creating the scene, character motion and percussion without pre-existing image or audio files and keeping the game under 1 MB.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2125022416787415452",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125022136066887680/vid/avc1/672x378/RSvOgvsMLTLlRXNB.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-32-01-861fb0a896a0.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-32-01-861fb0a896a0.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/izag82161/status/2124926484565647535",
+      "author_handle": "izag82161",
+      "author_url": "https://x.com/izag82161",
+      "dedup_key": "https://x.com/izag82161/status/2124926484565647535",
+      "public_case_number": 33,
+      "title": "Trail-running game at dawn",
+      "takeaway": "Prototype the look and movement of a trail-running game.",
+      "type": "Demo",
+      "date": "2026-11-23",
+      "category": "game",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator shares a playable-looking prototype video set on a mountain ridge at first light.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/izag82161/status/2124926484565647535",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124925960181125121/vid/avc1/640x360/K5KCszsNLzOPpz8H.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-33-01-02d83350d183.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/RezAIT00/status/2124891677362200902",
+      "author_handle": "RezAIT00",
+      "author_url": "https://x.com/RezAIT00",
+      "dedup_key": "https://x.com/RezAIT00/status/2124891677362200902",
+      "public_case_number": 34,
+      "title": "Unfinished voxel sandbox prototype",
+      "takeaway": "Review intermediate footage when a build stops early.",
+      "type": "Limit",
+      "date": "2026-11-23",
+      "category": "game",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator says they stopped the sandbox project before it was complete and shares what the build could already display.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/RezAIT00/status/2124891677362200902",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124890166640656384/vid/avc1/640x360/YTusUo7R-X0GyUQw.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-34-01-833042aab3bf.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-34-01-833042aab3bf.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/askalphaxiv/status/2124901790193967187",
+      "author_handle": "askalphaxiv",
+      "author_url": "https://x.com/askalphaxiv",
+      "dedup_key": "https://x.com/askalphaxiv/status/2124901790193967187",
+      "public_case_number": 35,
+      "title": "Two-minute paper explainers",
+      "takeaway": "Turn a research paper into a short explainer readers can watch.",
+      "type": "Integration",
+      "date": "2026-11-23",
+      "category": "papers",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "alphaXiv shows a paper-to-video workflow and says videos for trending papers can be viewed on its homepage.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/askalphaxiv/status/2124901790193967187",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124808647087947776/vid/avc1/640x360/cXm7uqpzAxnKSPFO.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-35-01-f93d2a0a5410.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2125745097430216940",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2125745097430216940",
+      "public_case_number": 36,
+      "title": "Christmas park ice rink",
+      "takeaway": "Compare one-shot generation of crowded isometric scenes.",
+      "type": "Evaluation",
+      "date": "2026-11-26",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author ran the same prompt on GLM-5.4 and DeepSeek and compared skater movement, scene scale and token usage.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2125745097430216940",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125707276266901504/vid/avc1/640x360/IuvdYx5ImIXnCL7g.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-36-01-87253278765d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-36-01-87253278765d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/gmi_cloud/status/2125744736598409255",
+      "author_handle": "gmi_cloud",
+      "author_url": "https://x.com/gmi_cloud",
+      "dedup_key": "https://x.com/gmi_cloud/status/2125744736598409255",
+      "public_case_number": 37,
+      "title": "3D modeling quality and runtime",
+      "takeaway": "Compare visual quality and elapsed time together.",
+      "type": "Evaluation",
+      "date": "2026-11-26",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "GMI Cloud presents GLM-5.4 alongside Kimi K3.1 and reports that the GLM run took about ten times as long in this test.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/gmi_cloud/status/2125744736598409255",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125731105747910656/vid/avc1/480x590/CV_lAMiRbALSzIB0.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-37-01-a33e41ee9a5a.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-37-01-a33e41ee9a5a.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/AlicanKiraz0/status/2125643741616861346",
+      "author_handle": "AlicanKiraz0",
+      "author_url": "https://x.com/AlicanKiraz0",
+      "dedup_key": "https://x.com/AlicanKiraz0/status/2125643741616861346",
+      "public_case_number": 38,
+      "title": "Cargo ship capsizing simulation",
+      "takeaway": "Evaluate wave, flooding and collision behavior across seeds.",
+      "type": "Benchmark",
+      "date": "2026-11-25",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author compared GLM-5.4 and DeepSeek implementations of a ship-physics task across four seeds and included static and dynamic trials.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/AlicanKiraz0/status/2125643741616861346",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125643476570095616/vid/avc1/480x526/CdK8X_IgcWon5R6h.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-38-01-635c4f48996b.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-38-01-635c4f48996b.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2125544058680651964",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2125544058680651964",
+      "public_case_number": 39,
+      "title": "Bamboo forest and panda diorama",
+      "takeaway": "Compare fog, slope and object visibility on a shared prompt.",
+      "type": "Evaluation",
+      "date": "2026-11-25",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The same task was run on GLM-5.4 and DeepSeek. The creator discusses terrain, fog, panda visibility and scene density.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2125544058680651964",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125542832215916544/vid/avc1/640x360/S6Bp489IMM0wrCmu.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-39-01-e8cecc8ddc07.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-39-01-e8cecc8ddc07.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2125433632076837024",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2125433632076837024",
+      "public_case_number": 40,
+      "title": "Cherry blossoms in a Japanese village",
+      "takeaway": "Compare two interpretations of the same isometric composition.",
+      "type": "Evaluation",
+      "date": "2026-11-25",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author asked GLM-5.4 and DeepSeek to build a mountain village and highlights differences in composition and modeling.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2125433632076837024",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125432050425749504/vid/avc1/640x360/wgBTEQCAVD7rnHbm.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-40-01-88e0b7515943.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-40-01-88e0b7515943.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/filicroval/status/2125300216257749281",
+      "author_handle": "filicroval",
+      "author_url": "https://x.com/filicroval",
+      "dedup_key": "https://x.com/filicroval/status/2125300216257749281",
+      "public_case_number": 41,
+      "title": "Pelican test against Opus 5.5",
+      "takeaway": "Track the cost of matched-prompt visual runs.",
+      "type": "Evaluation",
+      "date": "2026-11-24",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author says the same prompt was used for both models and reports lower cost for their GLM run.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/filicroval/status/2125300216257749281",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125299715168178177/vid/avc1/480x540/WuoCa-1NpDdvm53U.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-41-01-d1c88d2efc2d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/sfxnz/status/2125239988623200754",
+      "author_handle": "sfxnz",
+      "author_url": "https://x.com/sfxnz",
+      "dedup_key": "https://x.com/sfxnz/status/2125239988623200754",
+      "public_case_number": 42,
+      "title": "Concept car modeling challenge",
+      "takeaway": "Compare atmosphere and world-building under the same brief.",
+      "type": "Evaluation",
+      "date": "2026-11-24",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author used the same prompt for GLM-5.4 and DeepSeek in their respective harnesses and comments on the resulting scenes.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/sfxnz/status/2125239988623200754",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125237883397140480/vid/avc1/540x540/JqHRsfNnQ1-LYE_M.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-42-01-f0b18266d074.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-42-01-f0b18266d074.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/notjazii/status/2125209375782601108",
+      "author_handle": "notjazii",
+      "author_url": "https://x.com/notjazii",
+      "dedup_key": "https://x.com/notjazii/status/2125209375782601108",
+      "public_case_number": 43,
+      "title": "HungerG and GLM on one prompt",
+      "takeaway": "Compare elapsed time and tokens at each model's highest available effort.",
+      "type": "Evaluation",
+      "date": "2026-11-24",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author reports using a shared prompt and records different runtimes and token consumption under their own setup.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/notjazii/status/2125209375782601108",
+          "source_media_url": "https://video.twimg.com/tweet_video/HX5BWGUbgAAhQmX.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-43-01-a6f9ae258380.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ivanfioravanti/status/2124937274148499896",
+      "author_handle": "ivanfioravanti",
+      "author_url": "https://x.com/ivanfioravanti",
+      "dedup_key": "https://x.com/ivanfioravanti/status/2124937274148499896",
+      "public_case_number": 44,
+      "title": "Winterlicht Christmas diorama",
+      "takeaway": "Consider follow-up fixes and latency when comparing visuals.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/ivanfioravanti/status/2125171316151951692",
+          "author_handle": "ivanfioravanti"
+        }
+      ],
+      "body_notes": "The creator posted both GLM-5.4 and Gemini 4 Neon versions and reports different runtimes and a need for follow-up fixes in the GLM workflow.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ivanfioravanti/status/2124937274148499896",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124935204640833537/vid/avc1/580x360/xLr8QTI574yAIzuy.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-44-01-d982da17201d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-44-01-d982da17201d.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ivanfioravanti/status/2125171316151951692",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125150078780264449/vid/avc1/698x360/kOV-ABeqMvYy9vum.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-44-02-306c83d506f5.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-44-02-306c83d506f5.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2125039198117749127",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2125039198117749127",
+      "public_case_number": 45,
+      "title": "Rocket-powered Tesla SVG",
+      "takeaway": "Compare depth of field, exhaust and visual composition.",
+      "type": "Evaluation",
+      "date": "2026-11-24",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "A side-by-side SVG test contrasts the depth treatment and lighting in GLM-5.4 and Gemini 4 Neon.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2125039198117749127",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125002756788523008/vid/avc1/480x520/T0_3PBAoLB8PEO0l.mp4?tag=29",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-45-01-12a7a9475acf.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-45-01-12a7a9475acf.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2125019064225468475",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2125019064225468475",
+      "public_case_number": 46,
+      "title": "Water rendering on one prompt",
+      "takeaway": "Evaluate water surfaces in a one-shot generation.",
+      "type": "Evaluation",
+      "date": "2026-11-24",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator says GLM-5.4 and DeepSeek used the same prompt without tool calls and compares their handling of the water.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2125019064225468475",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124979392925585408/vid/avc1/640x360/cT4aAi0r8uNVIDQU.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-46-01-4bfe9ee73b62.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/simonw/status/2125017693917155424",
+      "author_handle": "simonw",
+      "author_url": "https://x.com/simonw",
+      "dedup_key": "https://x.com/simonw/status/2125017693917155424",
+      "public_case_number": 47,
+      "title": "Pelican cycling across four GLM releases",
+      "takeaway": "Use the same drawing challenge to spot changes between releases.",
+      "type": "Evaluation",
+      "date": "2026-11-24",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "Simon Willison compares versions 5.1 through 5.4 and highlights a visual style shift between 5.2 and 5.3.",
+      "media": [
+        {
+          "kind": "image",
+          "source_url": "https://x.com/simonw/status/2125017693917155424",
+          "source_media_url": "https://pbs.twimg.com/media/HX2UVBZa4AA0kHD.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-47-01-96266cfde9b0.webp"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2125007234971164783",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2125007234971164783",
+      "public_case_number": 48,
+      "title": "ZCode drawing sampler",
+      "takeaway": "Compare several drawn objects while tracking runtime and tokens.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The post includes screenshots for GLM-5.4 and Gemini 4 Neon and records the time and token use of the ZCode run.",
+      "media": [
+        {
+          "kind": "image",
+          "source_url": "https://x.com/leo114119/status/2125007234971164783",
+          "source_media_url": "https://pbs.twimg.com/media/HX19BW2bIAEAMRe.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-01-8714a6340e24.webp"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/leo114119/status/2125007234971164783",
+          "source_media_url": "https://pbs.twimg.com/media/HX19DqyagAAAe9w.png",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-48-02-31db5ae02082.webp"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/filicroval/status/2124968635122721202",
+      "author_handle": "filicroval",
+      "author_url": "https://x.com/filicroval",
+      "dedup_key": "https://x.com/filicroval/status/2124968635122721202",
+      "public_case_number": 49,
+      "title": "Voxel cat knocking over a glass",
+      "takeaway": "Evaluate motion using the same scene across model generations.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author generated the cat animation with GLM-5.4 and ran the same prompt on GLM-5.3.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/filicroval/status/2124968635122721202",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124967576417513472/vid/avc1/480x540/oP6616XW2qegw0PE.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-49-01-0e32355442a4.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-49-01-0e32355442a4.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/JustinGorya/status/2124968064529662244",
+      "author_handle": "JustinGorya",
+      "author_url": "https://x.com/JustinGorya",
+      "dedup_key": "https://x.com/JustinGorya/status/2124968064529662244",
+      "public_case_number": 50,
+      "title": "Game playability across two models",
+      "takeaway": "Play each build and check object logic alongside delivery time.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The tester describes bugs and interactive behavior in both builds. Gemini 4 Neon ran in Devin, so the tools differed. At the time of collection, the author’s X profile described them as a Devin AI and Cognition ambassador.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/JustinGorya/status/2124968064529662244",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124966698298093568/vid/avc1/480x540/u1MsPduYU3nDju4e.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-50-01-548371b8f32b.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-50-01-548371b8f32b.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/loktar00/status/2124956400304398741",
+      "author_handle": "loktar00",
+      "author_url": "https://x.com/loktar00",
+      "dedup_key": "https://x.com/loktar00/status/2124956400304398741",
+      "public_case_number": 51,
+      "title": "Dungeon game prototypes",
+      "takeaway": "Compare two models on the same dungeon concept.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator shares running examples from GLM-5.4 and DeepSeek Flash and identifies where the dungeon prompt was shared.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2124956400304398741",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124941390073237504/vid/avc1/480x540/KjtH48Cb6Mt8fEaA.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-51-01-4f158cb558eb.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-51-01-4f158cb558eb.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/loktar00/status/2124931575372509439",
+      "author_handle": "loktar00",
+      "author_url": "https://x.com/loktar00",
+      "dedup_key": "https://x.com/loktar00/status/2124931575372509439",
+      "public_case_number": 52,
+      "title": "Bee on a sunflower",
+      "takeaway": "Compare two model outputs on a small nature scene.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator publishes side-by-side results from GLM-5.4 and DeepSeek for a bee-and-sunflower task.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2124931575372509439",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124931390458200064/vid/avc1/480x852/_-Zqt0VSGotJNQaF.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-52-01-b84a3d8b7c9b.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-52-01-b84a3d8b7c9b.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ivanfioravanti/status/2124919049008112119",
+      "author_handle": "ivanfioravanti",
+      "author_url": "https://x.com/ivanfioravanti",
+      "dedup_key": "https://x.com/ivanfioravanti/status/2124919049008112119",
+      "public_case_number": 53,
+      "title": "Tiger Reef voxel scene",
+      "takeaway": "Balance voxel detail against geometric accuracy.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator compares GLM-5.4 with DeepSeek and reports richer detail alongside some geometry errors in the GLM result.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ivanfioravanti/status/2124919049008112119",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124918455535058945/vid/avc1/692x360/5Ub-RWAaLUAYlLL-.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-53-01-eba920502eea.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-53-01-eba920502eea.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/plotarmordev/status/2124896438295638375",
+      "author_handle": "plotarmordev",
+      "author_url": "https://x.com/plotarmordev",
+      "dedup_key": "https://x.com/plotarmordev/status/2124896438295638375",
+      "public_case_number": 54,
+      "title": "Aquarium breach simulation",
+      "takeaway": "Verify that simulation builds load before comparing dynamics.",
+      "type": "Limit",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author reports that the initial GLM-5.4 page failed to load, while the Opus 5.5 version showed a falling water level.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/plotarmordev/status/2124896438295638375",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124895910845165568/vid/avc1/1016x360/MkLWnCusroKXEkGW.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-54-01-ddc8567a99b4.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/loktar00/status/2124887319161590107",
+      "author_handle": "loktar00",
+      "author_url": "https://x.com/loktar00",
+      "dedup_key": "https://x.com/loktar00/status/2124887319161590107",
+      "public_case_number": 55,
+      "title": "Miniature pod racer prototypes",
+      "takeaway": "Compare how two models stage a small racing game.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator presents GLM-5.4 and DeepSeek Flash versions side by side in a single video.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2124887319161590107",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124887169856610304/vid/avc1/480x852/T9k30DbIE9lF6FtP.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-55-01-8b5ba0e85dc8.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/mhgd3250905/status/2124884267436228885",
+      "author_handle": "mhgd3250905",
+      "author_url": "https://x.com/mhgd3250905",
+      "dedup_key": "https://x.com/mhgd3250905/status/2124884267436228885",
+      "public_case_number": 56,
+      "title": "Cherry blossom basketball court",
+      "takeaway": "Compare an illustrated night scene and record its build time.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator reports 11 minutes for Gemini 4 Neon and about 108 minutes for GLM-5.4 on this street-court brief.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/mhgd3250905/status/2124884267436228885",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124883764388265986/vid/avc1/362x360/L1dtbRnfMZxw-Rll.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-01-40737ae37033.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-01-40737ae37033.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/mhgd3250905/status/2124884267436228885",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124884008781938688/vid/avc1/366x360/4WF04P3dMdIP52b_.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-02-3a0c8ca382e9.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-56-02-3a0c8ca382e9.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/bebuu_ai/status/2124827231025537347",
+      "author_handle": "bebuu_ai",
+      "author_url": "https://x.com/bebuu_ai",
+      "dedup_key": "https://x.com/bebuu_ai/status/2124827231025537347",
+      "public_case_number": 57,
+      "title": "Three models animate a cycling pelican",
+      "takeaway": "Compare the animated outputs from three models on one brief.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author shows their results from GPT-6.2 Astra, GLM-5.4 and Gemini 4 Neon for the cycling pelican challenge.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/bebuu_ai/status/2124827231025537347",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124827143234564096/vid/avc1/640x360/SIUyZJIrj8kB8GNu.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-57-01-ae9830f16e38.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2124801100918448547",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2124801100918448547",
+      "public_case_number": 58,
+      "title": "GLM and DeepSeek frontend comparison",
+      "takeaway": "Compare a new model with an established frontend baseline.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator uses their regular DeepSeek model as the reference and shares side-by-side output.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2124801100918448547",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124799548933713922/vid/avc1/640x360/pgzOS-jZOqumLJ0Q.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-58-01-9cec371f2265.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-58-01-9cec371f2265.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/SahilPanhotra/status/2124798575809077306",
+      "author_handle": "SahilPanhotra",
+      "author_url": "https://x.com/SahilPanhotra",
+      "dedup_key": "https://x.com/SahilPanhotra/status/2124798575809077306",
+      "public_case_number": 59,
+      "title": "Cycling peacock in a single HTML file",
+      "takeaway": "Compare feather detail, bicycle geometry and composition.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/SahilPanhotra/status/2124781320182374732",
+          "author_handle": "SahilPanhotra"
+        },
+        {
+          "source_url": "https://x.com/SahilPanhotra/status/2124773787006840914",
+          "author_handle": "SahilPanhotra"
+        },
+        {
+          "source_url": "https://x.com/xingzengji/status/2124793567260639395",
+          "author_handle": "xingzengji"
+        }
+      ],
+      "body_notes": "The creator uses a single-file SVG challenge and shares GLM-5.4 results and side-by-side variants, including a comparison with Opus 5.5.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/SahilPanhotra/status/2124798575809077306",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124798416064778240/vid/avc1/540x540/YctWw7ooxKD1A6DB.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-01-b72f88f6119b.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/SahilPanhotra/status/2124781320182374732",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124781182164598784/vid/avc1/540x540/7YxmOUBXHrN3wTN6.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-02-c45c51b443cd.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/SahilPanhotra/status/2124773787006840914",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124771298735960064/vid/avc1/640x360/mIq-YsFjU-UiV3bs.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-59-03-3e75f4ab83bb.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ivanfioravanti/status/2124785920683520487",
+      "author_handle": "ivanfioravanti",
+      "author_url": "https://x.com/ivanfioravanti",
+      "dedup_key": "https://x.com/ivanfioravanti/status/2124785920683520487",
+      "public_case_number": 60,
+      "title": "Frogger across GLM generations",
+      "takeaway": "Compare sprite and animation choices on an unchanged game prompt.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator ran the same prompt on GLM-5.4 and GLM-5.2 and calls out the newer build's sprites and animation ideas.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ivanfioravanti/status/2124785920683520487",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124785743511842816/vid/avc1/360x360/c7w0LHrgFT6OwFSc.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-60-01-fc9ab9dfd347.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/loktar00/status/2124775277482086796",
+      "author_handle": "loktar00",
+      "author_url": "https://x.com/loktar00",
+      "dedup_key": "https://x.com/loktar00/status/2124775277482086796",
+      "public_case_number": 61,
+      "title": "Gaussian Splat snow village",
+      "takeaway": "Compare the visual treatment of the same snow-covered village.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author first compares GLM-5.4 with DeepSeek Flash and adds a second comparison against GPT-6.2 Astra.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2124775277482086796",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124774789038346240/vid/avc1/480x852/hbQk_IGjIRKniodY.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-01-95fb852295c4.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2124775277482086796",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124775193314721792/vid/avc1/480x852/yvTHqLenEGLOslMB.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-61-02-e027e80f3110.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2124764112353992929",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2124764112353992929",
+      "public_case_number": 62,
+      "title": "Rainy convenience store in ZCode",
+      "takeaway": "Compare wet-surface reflections and lighting under different settings.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/leo114119/status/2124758230543093796",
+          "author_handle": "leo114119"
+        },
+        {
+          "source_url": "https://x.com/leo114119/status/2124755743056535781",
+          "author_handle": "leo114119"
+        }
+      ],
+      "body_notes": "The creator posted GLM-5.4 at high and maximum reasoning effort, alongside comparisons with GLM-5.3 and Gemini 4 Hydrogen.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124764112353992929",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124764010730201088/vid/avc1/480x678/G6qpkfWImQSVc9cb.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-62-01-ea417a654830.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-62-01-ea417a654830.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124758230543093796",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124758108195139584/vid/avc1/480x624/fXFXLYGJ3uGGwIxi.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-62-02-3f3262717c4d.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-62-02-3f3262717c4d.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124755743056535781",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124755664140644352/vid/avc1/560x360/4DNYXMW8rrByTZGc.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-62-03-d5d062d17315.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-62-03-d5d062d17315.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2124763173526094324",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2124763173526094324",
+      "public_case_number": 63,
+      "title": "Floating island and water in one pass",
+      "takeaway": "Compare structural completeness and water integration in one shot.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author shares GLM-5.4 and Qwen4-max results and discusses the scene structure and the connection to the water.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2124763173526094324",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124762438201679873/vid/avc1/640x360/QTkfq35ZzMNl5Tlz.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-63-01-9810fe9f0171.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/SPAC89/status/2124760560445030409",
+      "author_handle": "SPAC89",
+      "author_url": "https://x.com/SPAC89",
+      "dedup_key": "https://x.com/SPAC89/status/2124760560445030409",
+      "public_case_number": 64,
+      "title": "3D scene quality across four models",
+      "takeaway": "Assess visual output alongside model effort settings.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/SPAC89/status/2124828293505409471",
+          "author_handle": "SPAC89"
+        }
+      ],
+      "body_notes": "The author shares a 3D comparison involving GLM-5.4, Gemini, Opus and Fable and discusses the time spent at maximum effort.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/SPAC89/status/2124760560445030409",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124760428240687104/vid/avc1/640x360/R7KFakrivG_D6Uvb.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-64-01-4992bdda65a8.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-64-01-4992bdda65a8.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/SPAC89/status/2124828293505409471",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124827300046790656/vid/avc1/640x360/MnZA4eTV9hYxUSDj.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-64-02-ec79600d5a4c.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-64-02-ec79600d5a4c.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2124746198141849605",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2124746198141849605",
+      "public_case_number": 65,
+      "title": "Glass mechanical peacock animation",
+      "takeaway": "Compare material rendering and runtime on the same SVG task.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/AnikaCodes/status/2124758818349527508",
+          "author_handle": "AnikaCodes"
+        },
+        {
+          "source_url": "https://x.com/leo114119/status/2124745667696619877",
+          "author_handle": "leo114119"
+        }
+      ],
+      "body_notes": "The original creator shares GLM-5.4 and Gemini 4 Hydrogen results and says the GLM run took more than an hour.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/AnikaCodes/status/2124758818349527508",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124745788014333952/vid/avc1/480x578/eL-hqIXjxhTg3oRg.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-65-01-a8c70fd10158.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-65-01-a8c70fd10158.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124745667696619877",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124745032003657728/vid/avc1/796x360/Fi48cKsp0CtwEVl0.mp4?tag=29",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-65-03-5d608a10c593.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-65-03-5d608a10c593.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/LatentOperatorX/status/2124757545701269827",
+      "author_handle": "LatentOperatorX",
+      "author_url": "https://x.com/LatentOperatorX",
+      "dedup_key": "https://x.com/LatentOperatorX/status/2124757545701269827",
+      "public_case_number": 66,
+      "title": "Moonwalk animation across two GLM versions",
+      "takeaway": "Compare elapsed time and run cost with fixed task settings.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author reports running GLM-5.3 and GLM-5.4 with the same prompt and settings and publishes the two outputs.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/LatentOperatorX/status/2124757545701269827",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124757502797479936/vid/avc1/480x540/RhI_u-2nIZcUJZDu.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-66-01-35d374e0b9fa.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2124730925233885656",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2124730925233885656",
+      "public_case_number": 67,
+      "title": "ZCode cycling pelican against Gemini",
+      "takeaway": "Compare environmental composition with character and bicycle detail.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/leo114119/status/2124730278992367846",
+          "author_handle": "leo114119"
+        },
+        {
+          "source_url": "https://x.com/leo114119/status/2124723789133213993",
+          "author_handle": "leo114119"
+        },
+        {
+          "source_url": "https://x.com/wanxubo/status/2124731136744260033",
+          "author_handle": "wanxubo"
+        }
+      ],
+      "body_notes": "The creator shares early tests, a coastal cycling SVG and a side-by-side comparison with Gemini 4 Hydrogen.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124730925233885656",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124730739740876800/vid/avc1/480x496/giddUMykgpo9AGWd.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-01-3e6f0fbcd27f.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124730278992367846",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124730209886994432/vid/avc1/804x360/nWsvP5QLxQZ_ueCL.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-02-b9be5b1583d9.mp4"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/leo114119/status/2124723789133213993",
+          "source_media_url": "https://pbs.twimg.com/media/HXyI6BgbIAA4ivj.png",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-67-03-b549bca4479e.webp"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/aiislove666/status/2124729233750815033",
+      "author_handle": "aiislove666",
+      "author_url": "https://x.com/aiislove666",
+      "dedup_key": "https://x.com/aiislove666/status/2124729233750815033",
+      "public_case_number": 68,
+      "title": "Pelican animation on GLM-5.3 and 5.4",
+      "takeaway": "See how two releases approach the same visual test.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator publishes both cycling pelican results side by side.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/aiislove666/status/2124729233750815033",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124729181879910400/vid/avc1/480x632/-ytyBPkmJyG2qhxH.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-68-01-10ff101ff79e.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/dragono64v/status/2124488983451410486",
+      "author_handle": "dragono64v",
+      "author_url": "https://x.com/dragono64v",
+      "dedup_key": "https://x.com/dragono64v/status/2124488983451410486",
+      "public_case_number": 69,
+      "title": "Cathedral, double-helix library and turbine",
+      "takeaway": "Compare geometry across architectural and mechanical subjects.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/NFT_Chen/status/2124479514080399700",
+          "author_handle": "NFT_Chen"
+        }
+      ],
+      "body_notes": "The posts share one preview-build demo against GPT-6 Astra and describe differences in structure and lighting on three tasks.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/dragono64v/status/2124488983451410486",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124478404699521024/vid/avc1/480x600/h1ehwMWPKcYxSPK_.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-69-01-97c40f770bfe.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-69-01-97c40f770bfe.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/xiax0603/status/2124413596696535508",
+      "author_handle": "xiax0603",
+      "author_url": "https://x.com/xiax0603",
+      "dedup_key": "https://x.com/xiax0603/status/2124413596696535508",
+      "public_case_number": 70,
+      "title": "SVG piano animation under a lemon tree",
+      "takeaway": "Compare flat illustration and dimensional staging under one brief.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/leo114119/status/2124402515877982464",
+          "author_handle": "leo114119"
+        },
+        {
+          "source_url": "https://x.com/leo114119/status/2124391456987288009",
+          "author_handle": "leo114119"
+        }
+      ],
+      "body_notes": "The posts show the GLM-5.4 preview and Gemini 4 Neon interpreting the same piano scene with different approaches to light and depth.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/xiax0603/status/2124413596696535508",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124413543344959488/vid/avc1/480x546/uvzPExdLkmEC8dlh.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-70-01-48554bfaa1c8.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-70-01-48554bfaa1c8.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124402515877982464",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124402287363973120/vid/avc1/480x546/IOsTh3X3AtxjAUGZ.mp4?tag=29",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-70-02-90546df4fc27.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-70-02-90546df4fc27.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124391456987288009",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124391190313451520/vid/avc1/790x360/o0UZcz32V54TcLoC.mp4?tag=29",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-70-03-684281514630.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-70-03-684281514630.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2124409905046261784",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2124409905046261784",
+      "public_case_number": 71,
+      "title": "Down Under kangaroo cycling SVG",
+      "takeaway": "Compare two model generations on a related cycling challenge.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/ItsmeAjayKV/status/2124447380158509143",
+          "author_handle": "ItsmeAjayKV"
+        }
+      ],
+      "body_notes": "The creator shares a GLM-5.4 preview output against GLM-5.3. The second post credits the original creator.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124409905046261784",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124409777350680576/vid/avc1/362x360/utgV-wrITkOUPJlF.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-71-01-5f7dcad32a58.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/leo114119/status/2124407526037078461",
+      "author_handle": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "dedup_key": "https://x.com/leo114119/status/2124407526037078461",
+      "public_case_number": 72,
+      "title": "Lunar wind turbine animation",
+      "takeaway": "Check whether a generated design addresses its physical premise.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [
+        {
+          "source_url": "https://x.com/leo114119/status/2124391946756231313",
+          "author_handle": "leo114119"
+        }
+      ],
+      "body_notes": "The preview comparison with Gemini 4 Neon calls out the lack of wind on the Moon.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124407526037078461",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124407244683153408/vid/avc1/364x360/yCoAH6bSLDRLKIZa.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-72-01-3780833b00fe.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-72-01-3780833b00fe.mp4"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://x.com/leo114119/status/2124391946756231313",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124391882994450432/vid/avc1/800x360/K7-Znl_Gk230LiPc.mp4?tag=29",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-72-02-a61c0706d0bd.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-72-02-a61c0706d0bd.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/loktar00/status/2125386096213446760",
+      "author_handle": "loktar00",
+      "author_url": "https://x.com/loktar00",
+      "dedup_key": "https://x.com/loktar00/status/2125386096213446760",
+      "public_case_number": 73,
+      "title": "Indoor race track comparison",
+      "takeaway": "Compare track layout, environmental lighting and scene composition.",
+      "type": "Evaluation",
+      "date": "2026-11-25",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator shows GLM-5.4 and DeepSeek footage in one post.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2125386096213446760",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125385891145244672/vid/avc1/480x852/hIe9MV_4Kzrrwt2N.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-73-01-8395bf976a63.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-73-01-8395bf976a63.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/filicroval/status/2125346218565914723",
+      "author_handle": "filicroval",
+      "author_url": "https://x.com/filicroval",
+      "dedup_key": "https://x.com/filicroval/status/2125346218565914723",
+      "public_case_number": 74,
+      "title": "Glowing mushrooms at night",
+      "takeaway": "Compare two matched-prompt approaches to a low-light scene.",
+      "type": "Evaluation",
+      "date": "2026-11-24",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author says the GLM-5.4 and Opus 5.5 outputs looked similar in this test.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/filicroval/status/2125346218565914723",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125329993223852033/vid/avc1/480x540/DBYtTS4fUFvUqhdx.mp4?tag=29",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-74-01-75b30027e9a6.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-74-01-75b30027e9a6.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/loktar00/status/2124968349020930400",
+      "author_handle": "loktar00",
+      "author_url": "https://x.com/loktar00",
+      "dedup_key": "https://x.com/loktar00/status/2124968349020930400",
+      "public_case_number": 75,
+      "title": "Three-model scene with a failed baseline",
+      "takeaway": "Keep unsuccessful runs visible when selecting comparison evidence.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author shows GLM-5.4, DeepSeek Flash and GPT-6.2 Astra after the original Inkling Mini run failed to produce a usable result.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/loktar00/status/2124968349020930400",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124968302334111744/vid/avc1/640x360/MVoSushjEQ1ahP4B.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-75-01-82fee197e01f.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-75-01-82fee197e01f.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/Mr_Salio/status/2124792127422959781",
+      "author_handle": "Mr_Salio",
+      "author_url": "https://x.com/Mr_Salio",
+      "dedup_key": "https://x.com/Mr_Salio/status/2124792127422959781",
+      "public_case_number": 76,
+      "title": "Seaplane rendering comparison",
+      "takeaway": "Compare water, aircraft form and framing in generated scenes.",
+      "type": "Evaluation",
+      "date": "2026-11-23",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The source shows GLM-5.4 and Gemini 4 Neon versions within one video.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/Mr_Salio/status/2124792127422959781",
+          "source_media_url": "https://video.twimg.com/amplify_video/2124791950310039552/vid/avc1/640x360/-no664jBSVNB9zYX.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-76-01-ec6ec059a9f3.webp",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-76-01-ec6ec059a9f3.mp4"
+        }
+      ]
+    }
+  ]
+}
