@@ -16,7 +16,7 @@
 
 ## 📊 概述
 
-- **76 精選 GLM-5.4 案例** · 包括 41 個模型比較以及 3D 場景、動畫、遊戲原型、騎行挑戰和研究的覆蓋範圍。
+- **80 精選 GLM-5.4 案例** · 包括 44 個模型比較以及 3D 場景、動畫、遊戲原型、騎行挑戰和研究的覆蓋範圍。
 - 每個條目都包含來源貼文、發布帳戶、日期、一個實用要點和視覺證據。
 
 > [!NOTE]
@@ -55,6 +55,7 @@
 | [巴黎街景重建](#case-22) | 3D、動畫與影片 | 檢查生成的街景能否讓人辨認出目標城市。 | Demo |
 | [音樂動畫《Hello! Hello!》](#case-23) | 3D、動畫與影片 | 在影片工作流裡分別組織視覺和音樂。 | Demo |
 | [雪景首次生成報錯](#case-24) | 3D、動畫與影片 | 檢查後續對話能否修復首次生成的錯誤。 | Limit |
+| [赤色鳥居通往山頂神社](#case-77) | 3D、動畫與影片 | 用一條提示詞構建可互動的登山場景。 | Demo |
 | [鵜鶘騎車快速測試](#case-25) | 自行車測試 | 用一個小型視覺任務檢查初次輸出。 | Demo |
 | [騎車鵜鶘反向踩踏](#case-26) | 自行車測試 | 檢查動畫裡迴圈動作的方向。 | Limit |
 | [四輪迭代的鵜鶘騎車動畫](#case-27) | 自行車測試 | 記錄多輪生成對交付耗時的影響。 | Demo |
@@ -107,6 +108,9 @@
 | [夜景裡的發光蘑菇](#case-74) | 模型比較 | 用相同提示詞對照兩種模型的弱光場景。 | Evaluation |
 | [含失敗基線的三模型場景對照](#case-75) | 模型比較 | 比較能生成成品的模型時，同時記錄未成功的測試。 | Evaluation |
 | [水上飛機渲染對照](#case-76) | 模型比較 | 比較水體、機身造型和鏡頭取景。 | Evaluation |
+| [Terminal-Bench 4.0 模型對比](#case-78) | 模型比較 | 對照不同代模型在終端任務中的得分。 | Benchmark |
+| [KernelBench-CUDA 三項最佳化測試](#case-79) | 模型比較 | 同時檢查結果正確性和最佳化隨時間的變化。 | Benchmark |
+| [KernelBench-Mega 最佳化軌跡](#case-80) | 模型比較 | 記錄首次得分耗時和最終加速比。 | Benchmark |
 
 | 章節 | 用途 |
 | --- | --- |
@@ -447,6 +451,19 @@ Type: Demo | Date: 2026-11-23
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.webp" width="520" alt="影片 1 · 雪景首次生成報錯"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.mp4">播放影片</a>
 
 Type: Limit | Date: 2026-11-23
+
+---
+
+<a id="case-77"></a>
+### 案例 77: [赤色鳥居通往山頂神社](https://x.com/ItsmeAjayKV/status/2125926039800943087) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**用一條提示詞構建可互動的登山場景。**
+
+作者稱 GLM-5.4 一次生成場景，未使用視覺輸入、智慧體框架或工具呼叫。畫面展示紅色鳥居沿山路通往神社。作者還報告成品包含攀登動畫和音效。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="影片 1 · 赤色鳥居通往山頂神社"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">播放影片</a>
+
+Type: Demo | Date: 2026-11-26
 
 ---
 
@@ -1186,6 +1203,47 @@ Type: Evaluation | Date: 2026-11-23
 
 ---
 
+<a id="case-78"></a>
+### 案例 78: [Terminal-Bench 4.0 模型對比](https://x.com/gosrum/status/2125929544439713793) (作者 [@gosrum](https://x.com/gosrum))
+
+**對照不同代模型在終端任務中的得分。**
+
+評測者釋出兩張 Terminal-Bench 4.0 圖表，並報告這次 GLM-5.4 的分數高於 GLM-5.3。各模型的測試配置有所不同。費用圖採用上一代 GLM 的價格作估算。
+
+<table>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-78-01-85bbd5ef21a3.jpg" width="520" alt="來源圖片 1 · Terminal-Bench 4.0 模型對比"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-78-02-45920d7a004c.jpg" width="520" alt="來源圖片 2 · Terminal-Bench 4.0 模型對比"></td></tr>
+</table>
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-79"></a>
+### 案例 79: [KernelBench-CUDA 三項最佳化測試](https://x.com/elliotarledge/status/2126014403237830883) (作者 [@elliotarledge](https://x.com/elliotarledge))
+
+**同時檢查結果正確性和最佳化隨時間的變化。**
+
+作者報告，GLM-5.4 在 RTX PRO 6000 上透過全部三項 CUDA 任務，GLM-5.3 則透過一項。圖表記錄解碼、融合 MoE 和稀疏注意力的進展，並與其他模型的結果對照。
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-79-01-f8758415bb2f.jpg" width="520" alt="來源圖片 1 · KernelBench-CUDA 三項最佳化測試">
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-80"></a>
+### 案例 80: [KernelBench-Mega 最佳化軌跡](https://x.com/elliotarledge/status/2126014667281793521) (作者 [@elliotarledge](https://x.com/elliotarledge))
+
+**記錄首次得分耗時和最終加速比。**
+
+作者稱 GLM-5.4 在首次得分前花了超過五小時做原型，整輪約 14 小時後達到 24.5 倍加速。圖表同時列出其他三個模型的對照結果。
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="來源圖片 1 · KernelBench-Mega 最佳化軌跡">
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
 <a id="related-repositories"></a>
 ## 相關儲存庫
 
@@ -1196,6 +1254,6 @@ Type: Evaluation | Date: 2026-11-23
 
 感謝發布此處收集的實驗的創作者和社群。
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge)
 
 如果案例需要信用更正或刪除，請使用其來源連結開啟問題。

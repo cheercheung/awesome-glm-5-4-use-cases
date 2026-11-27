@@ -16,7 +16,7 @@ Parcourez les projets par tâche, suivez les publications originales pour conna�
 
 ## 📊 Aperçu
 
-- **76 cas GLM-5.4 sélectionnés** · comprenant 41 comparaisons de modèles et couverture de scènes 3D, d'animations, de prototypes de jeux, de défis cyclistes et de recherches.
+- **80 cas GLM-5.4 sélectionnés** · comprenant 44 comparaisons de modèles et couverture de scènes 3D, d'animations, de prototypes de jeux, de défis cyclistes et de recherches.
 - Chaque entrée comprend une publication source, un compte de publication, une date, un point pratique et des preuves visuelles.
 
 > [!NOTE]
@@ -55,6 +55,7 @@ Parcourez les projets par tâche, suivez les publications originales pour conna�
 | [Reconstruction d'une rue de Paris](#case-22) | 3D, animation et vidéo | Vérifiez si la scène de ville générée est reconnaissable comme étant la ville souhaitée. | Demo |
 | [Animation vidéo musicale pour Hello! Hello!](#case-23) | 3D, animation et vidéo | Orchestrez les visuels et la musique en tant que parties distinctes d’un flux de travail vidéo. | Demo |
 | [Échec de la génération de scènes de neige](#case-24) | 3D, animation et vidéo | Vérifiez si l’envoi de messages de suivi résout une erreur dès la première tentative du modèle. | Limit |
+| [Sanctuaire de montagne aux torii rouges](#case-77) | 3D, animation et vidéo | Prototypez une ascension interactive à partir d’une seule invite. | Demo |
 | [Un test rapide de cyclisme pélican](#case-25) | Tests de cyclisme | Utilisez une petite tâche visuelle pour inspecter le premier résultat. | Demo |
 | [Pédaler en arrière dans une animation de pélican](#case-26) | Tests de cyclisme | Inspectez la direction du mouvement cyclique dans une animation. | Limit |
 | [Pelican faisant du vélo après quatre itérations](#case-27) | Tests de cyclisme | Suivez l’impact de la génération répétée sur le délai de livraison. | Demo |
@@ -107,6 +108,9 @@ Parcourez les projets par tâche, suivez les publications originales pour conna�
 | [Champignons lumineux la nuit](#case-74) | Comparaison de modèles | Comparez deux modèles sur une scène nocturne en utilisant la même invite. | Evaluation |
 | [Scène à trois modèles avec une ligne de base défaillante](#case-75) | Comparaison de modèles | Documenter les exécutions du modèle qui n'ont pas produit de résultat utilisable parallèlement aux comparaisons visibles. | Evaluation |
 | [Comparaison du rendu des hydravions](#case-76) | Comparaison de modèles | Comparez l'eau, la forme de l'avion et le cadrage dans les scènes générées. | Evaluation |
+| [Comparaison des modèles Terminal-Bench 4.0](#case-78) | Comparaison de modèles | Comparez les scores de plusieurs générations de modèles sur des tâches en ligne de commande. | Benchmark |
+| [Optimisation KernelBench-CUDA sur trois tâches](#case-79) | Comparaison de modèles | Comparez l'exactitude et la façon dont l'optimisation progresse au fil du temps. | Benchmark |
+| [Trajectoire d'optimisation KernelBench-Mega](#case-80) | Comparaison de modèles | Comparez le délai avant le premier résultat mesuré et le gain de vitesse final. | Benchmark |
 
 | Section | Objectif |
 | --- | --- |
@@ -447,6 +451,19 @@ L'auteur partage une erreur de première tentative et décrit ses tentatives de 
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.webp" width="520" alt="Vidéo 1 · Échec de la génération de scènes de neige"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.mp4">Lire la vidéo</a>
 
 Type: Limit | Date: 2026-11-23
+
+---
+
+<a id="case-77"></a>
+### Cas 77: [Sanctuaire de montagne aux torii rouges](https://x.com/ItsmeAjayKV/status/2125926039800943087) (par [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Prototypez une ascension interactive à partir d’une seule invite.**
+
+L’auteur indique que GLM-5.4 a généré la scène à partir d’une seule consigne, sans entrée visuelle, sans environnement agentique et sans appel d’outil. La vidéo montre des torii rouges qui jalonnent le chemin jusqu’à un sanctuaire. L’auteur signale aussi une animation d’ascension et des effets sonores.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="Vidéo 1 · Sanctuaire de montagne aux torii rouges"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">Lire la vidéo</a>
+
+Type: Demo | Date: 2026-11-26
 
 ---
 
@@ -1186,6 +1203,47 @@ Type: Evaluation | Date: 2026-11-23
 
 ---
 
+<a id="case-78"></a>
+### Cas 78: [Comparaison des modèles Terminal-Bench 4.0](https://x.com/gosrum/status/2125929544439713793) (par [@gosrum](https://x.com/gosrum))
+
+**Comparez les scores de plusieurs générations de modèles sur des tâches en ligne de commande.**
+
+L'évaluateur partage deux graphiques Terminal-Bench 4.0 et rapporte que GLM-5.4 a obtenu un score supérieur à GLM-5.3 lors de son exécution. Les configurations diffèrent selon les modèles. Pour le tableau des coûts, l’évaluateur a utilisé les prix de la version précédente du GLM comme estimation.
+
+<table>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-78-01-85bbd5ef21a3.jpg" width="520" alt="Image source 1 · Comparaison des modèles Terminal-Bench 4.0"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-78-02-45920d7a004c.jpg" width="520" alt="Image source 2 · Comparaison des modèles Terminal-Bench 4.0"></td></tr>
+</table>
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-79"></a>
+### Cas 79: [Optimisation KernelBench-CUDA sur trois tâches](https://x.com/elliotarledge/status/2126014403237830883) (par [@elliotarledge](https://x.com/elliotarledge))
+
+**Comparez l'exactitude et la façon dont l'optimisation progresse au fil du temps.**
+
+Selon l’auteur, GLM-5.4 a réussi les trois tâches CUDA sur une RTX PRO 6000, tandis que GLM-5.3 en a réussi une. Les graphiques comparent avec d’autres modèles les progrès en décodage, en MoE fusionné et en attention clairsemée.
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-79-01-f8758415bb2f.jpg" width="520" alt="Image source 1 · Optimisation KernelBench-CUDA sur trois tâches">
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-80"></a>
+### Cas 80: [Trajectoire d'optimisation KernelBench-Mega](https://x.com/elliotarledge/status/2126014667281793521) (par [@elliotarledge](https://x.com/elliotarledge))
+
+**Comparez le délai avant le premier résultat mesuré et le gain de vitesse final.**
+
+L'auteur rapporte que GLM-5.4 a passé plus de cinq heures à prototyper avant une exécution notée et a atteint une accélération de 24,5 fois après environ 14 heures. Le graphique compare cette exécution avec trois autres modèles.
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="Image source 1 · Trajectoire d&#x27;optimisation KernelBench-Mega">
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
 <a id="related-repositories"></a>
 ## Dépôts associés
 
@@ -1196,6 +1254,6 @@ Type: Evaluation | Date: 2026-11-23
 
 Merci aux créateurs et aux communautés qui ont publié les expériences collectées ici.
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge)
 
 Si un cas nécessite une correction ou une suppression de crédit, veuillez ouvrir un problème avec son lien source.

@@ -16,7 +16,7 @@
 
 ## 📊 概要
 
-- **GLM-5.4ケース厳選76選** · 41 のモデルの比較と、3D シーン、アニメーション、ゲームのプロトタイプ、サイクリングの課題と研究のカバレッジが含まれます。
+- **GLM-5.4ケース厳選80選** · 44 のモデルの比較と、3D シーン、アニメーション、ゲームのプロトタイプ、サイクリングの課題と研究のカバレッジが含まれます。
 - 各エントリには、ソース投稿、投稿アカウント、日付、実用的なポイント、および視覚的証拠が含まれます。
 
 > [!NOTE]
@@ -55,6 +55,7 @@
 | [パリの街路再建](#case-22) | 3D・アニメーション・動画 | 生成された都市シーンが目的の都市として認識できるかどうかを確認します。 | Demo |
 | [Hello! Hello! ミュージックビデオアニメーション](#case-23) | 3D・アニメーション・動画 | ビジュアルと音楽をビデオ ワークフローの別個の部分として調整します。 | Demo |
 | [雪景色の生成に失敗しました](#case-24) | 3D・アニメーション・動画 | フォローアップ メッセージを送信すると、モデルの最初の試行でエラーが解決されるかどうかを確認します。 | Limit |
+| [赤い鳥居が連なる山頂の神社](#case-77) | 3D・アニメーション・動画 | 単一のプロンプトからインタラクティブな上昇のプロトタイプを作成します。 | Demo |
 | [ペリカンの簡単なサイクリングテスト](#case-25) | 自転車の描画テスト | 小さな視覚的なタスクを使用して、最初の結果を検査します。 | Demo |
 | [ペリカンのアニメーションで後ろ向きにペダリングする](#case-26) | 自転車の描画テスト | アニメーション内の周期的な動きの方向を検査します。 | Limit |
 | [4 回の反復を経て自転車に乗るペリカン](#case-27) | 自転車の描画テスト | 繰り返し生成が配信までの時間にどのような影響を与えるかを追跡します。 | Demo |
@@ -107,6 +108,9 @@
 | [夜に光るキノコ](#case-74) | モデル比較 | 同じプロンプトを使用して、夜間のシーンで 2 つのモデルを比較します。 | Evaluation |
 | [ベースラインが失敗した 3 つのモデルのシーン](#case-75) | モデル比較 | 目に見える比較とともに使用可能な結果を生成しなかったドキュメント モデルの実行。 | Evaluation |
 | [水上飛行機のレンダリング比較](#case-76) | モデル比較 | 生成されたシーンで水、航空機の形状、フレーミングを比較します。 | Evaluation |
+| [Terminal-Bench 4.0 モデル比較](#case-78) | モデル比較 | 世代の異なるモデルがターミナル上の課題で得たスコアを比較します。 | Benchmark |
+| [3 つのタスクにわたる KernelBench-CUDA の最適化](#case-79) | モデル比較 | 正確さと、最適化が時間の経過とともにどのように進行するかを比較します。 | Benchmark |
+| [KernelBench-Mega最適化の軌跡](#case-80) | モデル比較 | 初回のスコア計測までの時間と、最終的な高速化倍率を比較します。 | Benchmark |
 
 | 項目 | 内容 |
 | --- | --- |
@@ -447,6 +451,19 @@ Type: Demo | Date: 2026-11-23
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.webp" width="520" alt="ビデオ 1 · 雪景色の生成に失敗しました"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-24-01-d9c3b0d3fd9e.mp4">ビデオを再生する</a>
 
 Type: Limit | Date: 2026-11-23
+
+---
+
+<a id="case-77"></a>
+### 事例 77: [赤い鳥居が連なる山頂の神社](https://x.com/ItsmeAjayKV/status/2125926039800943087) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**単一のプロンプトからインタラクティブな上昇のプロトタイプを作成します。**
+
+著者によると、GLM-5.4 は画像入力、エージェントの実行環境、ツール呼び出しを使わず、1 回の指示でこのシーンを生成しました。映像では、赤い鳥居が山頂の神社へと続いています。著者は登る動きのアニメーションと効果音も生成されたと報告しています。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="ビデオ 1 · 赤い鳥居が連なる山頂の神社"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">ビデオを再生する</a>
+
+Type: Demo | Date: 2026-11-26
 
 ---
 
@@ -1186,6 +1203,47 @@ Type: Evaluation | Date: 2026-11-23
 
 ---
 
+<a id="case-78"></a>
+### 事例 78: [Terminal-Bench 4.0 モデル比較](https://x.com/gosrum/status/2125929544439713793) (作者 [@gosrum](https://x.com/gosrum))
+
+**世代の異なるモデルがターミナル上の課題で得たスコアを比較します。**
+
+評価者は 2 つの Terminal-Bench 4.0 チャートを共有し、実行時に GLM-5.4 のスコアが GLM-5.3 よりも高かったと報告しています。構成はモデルによって異なります。コスト表については、評価者は以前の GLM バージョンの価格を見積もりとして使用しました。
+
+<table>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-78-01-85bbd5ef21a3.jpg" width="520" alt="ソース画像 1 · Terminal-Bench 4.0 モデル比較"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-78-02-45920d7a004c.jpg" width="520" alt="ソース画像 2 · Terminal-Bench 4.0 モデル比較"></td></tr>
+</table>
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-79"></a>
+### 事例 79: [3 つのタスクにわたる KernelBench-CUDA の最適化](https://x.com/elliotarledge/status/2126014403237830883) (作者 [@elliotarledge](https://x.com/elliotarledge))
+
+**正確さと、最適化が時間の経過とともにどのように進行するかを比較します。**
+
+著者によると、RTX PRO 6000 で GLM-5.4 は 3 つの CUDA タスクをすべてクリアし、GLM-5.3 は 1 つだけクリアしました。図では、デコード、fused MoE、sparse attention の進捗を他のモデルと比較しています。
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-79-01-f8758415bb2f.jpg" width="520" alt="ソース画像 1 · 3 つのタスクにわたる KernelBench-CUDA の最適化">
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-80"></a>
+### 事例 80: [KernelBench-Mega最適化の軌跡](https://x.com/elliotarledge/status/2126014667281793521) (作者 [@elliotarledge](https://x.com/elliotarledge))
+
+**初回のスコア計測までの時間と、最終的な高速化倍率を比較します。**
+
+著者の報告によると、GLM-5.4 はスコアを付ける前にプロトタイピングに 5 時間以上費やし、約 14 時間後には 24.5 倍の高速化に達しました。グラフは、その実行を他の 3 つのモデルと比較しています。
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="ソース画像 1 · KernelBench-Mega最適化の軌跡">
+
+Type: Benchmark | Date: 2026-11-26
+
+---
+
 <a id="related-repositories"></a>
 ## 関連リポジトリ
 
@@ -1196,6 +1254,6 @@ Type: Evaluation | Date: 2026-11-23
 
 ここに集められた実験を公開したクリエイターとコミュニティに感謝します。
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge)
 
 出典の訂正や掲載の取り下げをご希望の場合は、元の投稿へのリンクを添えて Issue を作成してください。

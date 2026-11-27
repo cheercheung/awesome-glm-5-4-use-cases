@@ -694,6 +694,30 @@
       ]
     },
     {
+      "public_case_number": 77,
+      "category": "three",
+      "date": "2026-11-26",
+      "takeaway": "Prototype an interactive ascent from a single prompt.",
+      "source_url": "https://x.com/ItsmeAjayKV/status/2125926039800943087",
+      "kind": "usecase",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "title": "Mountain shrine with red torii gates",
+      "author_handle": "ItsmeAjayKV",
+      "body_notes": "The author reports a one-shot GLM-5.4 scene without vision, an agent harness, or tool calls. The recording shows red torii gates climbing a mountain to a shrine. The author also reports a climbing animation and sound effects.",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2125926039800943087",
+      "other_sources": [],
+      "type": "Demo",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2125926039800943087",
+          "source_media_url": "https://video.twimg.com/amplify_video/2125910953594400769/vid/avc1/640x360/LXH8o-pty_M1EYnM.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"
+        }
+      ]
+    },
+    {
       "source_url": "https://x.com/kiteciyuan48037/status/2125475044331839732",
       "author_handle": "kiteciyuan48037",
       "author_url": "https://x.com/kiteciyuan48037",
@@ -2132,6 +2156,81 @@
           "source_media_url": "https://video.twimg.com/amplify_video/2124791950310039552/vid/avc1/640x360/-no664jBSVNB9zYX.mp4",
           "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-76-01-ec6ec059a9f3.webp",
           "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-76-01-ec6ec059a9f3.mp4"
+        }
+      ]
+    },
+    {
+      "public_case_number": 78,
+      "category": "model-comparison",
+      "date": "2026-11-26",
+      "takeaway": "Compare terminal task scores across model generations.",
+      "source_url": "https://x.com/gosrum/status/2125929544439713793",
+      "kind": "comparison",
+      "author_url": "https://x.com/gosrum",
+      "title": "Terminal-Bench 4.0 model comparison",
+      "author_handle": "gosrum",
+      "body_notes": "The evaluator shares two Terminal-Bench 4.0 charts and reports that GLM-5.4 scored higher than GLM-5.3 in their run. Configurations differ across models. For the cost chart, the evaluator used the earlier GLM version’s prices as an estimate.",
+      "dedup_key": "https://x.com/gosrum/status/2125929544439713793",
+      "other_sources": [],
+      "type": "Benchmark",
+      "media": [
+        {
+          "kind": "image",
+          "source_url": "https://x.com/gosrum/status/2125929544439713793",
+          "source_media_url": "https://pbs.twimg.com/media/HYDOugqaIAAgIOQ.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-78-01-85bbd5ef21a3.jpg"
+        },
+        {
+          "kind": "image",
+          "source_url": "https://x.com/gosrum/status/2125929544439713793",
+          "source_media_url": "https://pbs.twimg.com/media/HYDOvjUbkAIbsWI.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-78-02-45920d7a004c.jpg"
+        }
+      ]
+    },
+    {
+      "public_case_number": 79,
+      "category": "model-comparison",
+      "date": "2026-11-26",
+      "takeaway": "Compare correctness and how optimization progresses over time.",
+      "source_url": "https://x.com/elliotarledge/status/2126014403237830883",
+      "kind": "comparison",
+      "author_url": "https://x.com/elliotarledge",
+      "title": "KernelBench-CUDA optimization across three tasks",
+      "author_handle": "elliotarledge",
+      "body_notes": "The author reports that GLM-5.4 passed all three CUDA tasks on an RTX PRO 6000, versus one for GLM-5.3. The charts track results for decoding, fused MoE, and sparse attention and compare trajectories against other models.",
+      "dedup_key": "https://x.com/elliotarledge/status/2126014403237830883",
+      "other_sources": [],
+      "type": "Benchmark",
+      "media": [
+        {
+          "kind": "image",
+          "source_url": "https://x.com/elliotarledge/status/2126014403237830883",
+          "source_media_url": "https://pbs.twimg.com/media/HYEe1Uzb0AA99N5.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-79-01-f8758415bb2f.jpg"
+        }
+      ]
+    },
+    {
+      "public_case_number": 80,
+      "category": "model-comparison",
+      "date": "2026-11-26",
+      "takeaway": "Compare time to the first scored kernel and eventual speedup.",
+      "source_url": "https://x.com/elliotarledge/status/2126014667281793521",
+      "kind": "comparison",
+      "author_url": "https://x.com/elliotarledge",
+      "title": "KernelBench-Mega optimization trajectory",
+      "author_handle": "elliotarledge",
+      "body_notes": "The author reports that GLM-5.4 spent more than five hours prototyping before a scored run and reached a 24.5× speedup after about 14 hours. The chart compares that run with three other models.",
+      "dedup_key": "https://x.com/elliotarledge/status/2126014667281793521",
+      "other_sources": [],
+      "type": "Benchmark",
+      "media": [
+        {
+          "kind": "image",
+          "source_url": "https://x.com/elliotarledge/status/2126014667281793521",
+          "source_media_url": "https://pbs.twimg.com/media/HYEfEsQaYAA7hYe.jpg",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg"
         }
       ]
     }

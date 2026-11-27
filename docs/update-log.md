@@ -1,5 +1,10 @@
 # Updates
 
+## 2026-11-27
+
+- Added Cases 77–80, covering a torii-gate scene, Terminal-Bench 4.0 and two KernelBench evaluations.
+- Synchronized 80 cases across all 11 language editions.
+
 ## 2026-11-26
 
 - First edition with 76 source-backed cases, including 41 model comparisons.

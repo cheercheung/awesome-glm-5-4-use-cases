@@ -15,7 +15,7 @@
       "README_ru.md": "Пример"
     },
     "anchor_prefix": "case",
-    "numbering_order": "document",
+    "numbering_order": "set-contiguous",
     "menu_policy": "per-case",
     "category_anchors": [
       "three",

@@ -80,3 +80,7 @@ The source post identifies the evidence for each case. Related posts and individ
 | [Case 74](../README.md#case-74) | [Glowing mushrooms at night](https://x.com/filicroval/status/2125346218565914723) | [@filicroval](https://x.com/filicroval) | 2026-11-24 |
 | [Case 75](../README.md#case-75) | [Three-model scene with a failed baseline](https://x.com/loktar00/status/2124968349020930400) | [@loktar00](https://x.com/loktar00) | 2026-11-23 |
 | [Case 76](../README.md#case-76) | [Seaplane rendering comparison](https://x.com/Mr_Salio/status/2124792127422959781) | [@Mr_Salio](https://x.com/Mr_Salio) | 2026-11-23 |
+| [Case 77](../README.md#case-77) | [Mountain shrine with red torii gates](https://x.com/ItsmeAjayKV/status/2125926039800943087) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-11-26 |
+| [Case 78](../README.md#case-78) | [Terminal-Bench 4.0 model comparison](https://x.com/gosrum/status/2125929544439713793) | [@gosrum](https://x.com/gosrum) | 2026-11-26 |
+| [Case 79](../README.md#case-79) | [KernelBench-CUDA optimization across three tasks](https://x.com/elliotarledge/status/2126014403237830883) | [@elliotarledge](https://x.com/elliotarledge) | 2026-11-26 |
+| [Case 80](../README.md#case-80) | [KernelBench-Mega optimization trajectory](https://x.com/elliotarledge/status/2126014667281793521) | [@elliotarledge](https://x.com/elliotarledge) | 2026-11-26 |
