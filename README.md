@@ -16,7 +16,7 @@ Browse the projects by task, follow the original posts for context, and use the 
 
 ## 📊 Overview
 
-- **80 selected GLM-5.4 cases** · including 44 model comparisons and coverage of 3D scenes, animation, game prototypes, cycling challenges and research.
+- **82 selected GLM-5.4 cases** · including 45 model comparisons and coverage of 3D scenes, animation, game prototypes, cycling challenges and research.
 - Each entry includes a source post, posting account, date, one practical takeaway and visual evidence.
 
 > [!NOTE]
@@ -56,6 +56,7 @@ Browse the projects by task, follow the original posts for context, and use the 
 | [Hello Hello musical animation](#case-23) | 3D, Animation and Video | Orchestrate visuals and music as separate parts of a video workflow. | Demo |
 | [Snow scene generation failure](#case-24) | 3D, Animation and Video | Check whether additional turns recover from an initial error. | Limit |
 | [Mountain shrine with red torii gates](#case-77) | 3D, Animation and Video | Prototype an interactive ascent from a single prompt. | Demo |
+| [Glass keyboard project with Blender](#case-82) | 3D, Animation and Video | Plan a complex 3D build with a team of model agents. | Demo |
 | [A quick pelican cycling test](#case-25) | Cycling Tests | Use a small visual task to inspect the first result. | Demo |
 | [Backward pedaling in a pelican animation](#case-26) | Cycling Tests | Inspect the direction of cyclic motion in an animation. | Limit |
 | [Cycling pelican after four iterations](#case-27) | Cycling Tests | Track how repeated generation affects time to delivery. | Demo |
@@ -111,6 +112,7 @@ Browse the projects by task, follow the original posts for context, and use the 
 | [Terminal-Bench 4.0 model comparison](#case-78) | Model Comparison | Compare terminal task scores across model generations. | Benchmark |
 | [KernelBench-CUDA optimization across three tasks](#case-79) | Model Comparison | Compare correctness and how optimization progresses over time. | Benchmark |
 | [KernelBench-Mega optimization trajectory](#case-80) | Model Comparison | Compare time to the first scored kernel and eventual speedup. | Benchmark |
+| [Snowy greenhouse diorama comparison](#case-81) | Model Comparison | Compare scene details and output tokens on one 3D task. | Evaluation |
 
 | Section | Purpose |
 | --- | --- |
@@ -464,6 +466,19 @@ The author reports a one-shot GLM-5.4 scene without vision, an agent harness, or
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="Video 1 · Mountain shrine with red torii gates"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">Play video</a>
 
 Type: Demo | Date: 2026-11-26
+
+---
+
+<a id="case-82"></a>
+### Case 82: [Glass keyboard project with Blender](https://x.com/dragono64v/status/2126722064455451050) (by [@dragono64v](https://x.com/dragono64v))
+
+**Plan a complex 3D build with a team of model agents.**
+
+The creator reports that GLM-5.4 planned the project, delegated to other GLM-5.4 agents, and used Blender for part of the keyboard model. According to the creator, the run took 18 hours and 31 minutes including rendering and used 530 million tokens.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="Video 1 · Glass keyboard project with Blender"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">Play video</a>
+
+Type: Demo | Date: 2026-11-28
 
 ---
 
@@ -1241,6 +1256,19 @@ The author reports that GLM-5.4 spent more than five hours prototyping before a 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="Source image 1 · KernelBench-Mega optimization trajectory">
 
 Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-81"></a>
+### Case 81: [Snowy greenhouse diorama comparison](https://x.com/ItsmeAjayKV/status/2126653175168176234) (by [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Compare scene details and output tokens on one 3D task.**
+
+The creator asked GLM-5.4 and DeepSeek V4.1 Flash 1017 to build a potting shed and a glass greenhouse without vision input. They preferred DeepSeek’s snow and greenhouse in this run and reported 81,945 output tokens for GLM-5.4 and 184,139 for DeepSeek.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="Video 1 · Snowy greenhouse diorama comparison"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">Play video</a>
+
+Type: Evaluation | Date: 2026-11-28
 
 ---
 

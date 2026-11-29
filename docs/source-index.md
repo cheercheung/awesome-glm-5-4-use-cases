@@ -84,3 +84,5 @@ The source post identifies the evidence for each case. Related posts and individ
 | [Case 78](../README.md#case-78) | [Terminal-Bench 4.0 model comparison](https://x.com/gosrum/status/2125929544439713793) | [@gosrum](https://x.com/gosrum) | 2026-11-26 |
 | [Case 79](../README.md#case-79) | [KernelBench-CUDA optimization across three tasks](https://x.com/elliotarledge/status/2126014403237830883) | [@elliotarledge](https://x.com/elliotarledge) | 2026-11-26 |
 | [Case 80](../README.md#case-80) | [KernelBench-Mega optimization trajectory](https://x.com/elliotarledge/status/2126014667281793521) | [@elliotarledge](https://x.com/elliotarledge) | 2026-11-26 |
+| [Case 81](../README.md#case-81) | [Snowy greenhouse diorama comparison](https://x.com/ItsmeAjayKV/status/2126653175168176234) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-11-28 |
+| [Case 82](../README.md#case-82) | [Glass keyboard project with Blender](https://x.com/dragono64v/status/2126722064455451050) | [@dragono64v](https://x.com/dragono64v) | 2026-11-28 |

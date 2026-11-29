@@ -16,7 +16,7 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 
 ## 📊 Genel Bakış
 
-- **80 seçilmiş GLM-5.4 vakası** · 44 model karşılaştırması ve 3 boyutlu sahnelerin kapsamı, animasyon, oyun prototipleri, bisiklet mücadeleleri ve araştırmalar dahil.
+- **82 seçilmiş GLM-5.4 vakası** · 45 model karşılaştırması ve 3 boyutlu sahnelerin kapsamı, animasyon, oyun prototipleri, bisiklet mücadeleleri ve araştırmalar dahil.
 - Her giriş bir kaynak gönderi, gönderi hesabı, tarih, pratik bir çıkarım ve görsel kanıt içerir.
 
 > [!NOTE]
@@ -56,6 +56,7 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 | [Hello! Hello! için müzik videosu animasyonu](#case-23) | 3B, Animasyon ve Video | Görselleri ve müziği bir video iş akışının ayrı parçaları olarak düzenleyin. | Demo |
 | [Kar sahnesi oluşturma hatası](#case-24) | 3B, Animasyon ve Video | Takip mesajları göndermenin modelin ilk denemesinde hatayı çözüp çözmediğini kontrol edin. | Limit |
 | [Kırmızı torii kapılarının sıralandığı dağ tapınağı](#case-77) | 3B, Animasyon ve Video | Tek bir komutla etkileşimli bir tırmanışın prototipini yapın. | Demo |
+| [Blender ile cam klavye projesi](#case-82) | 3B, Animasyon ve Video | Karmaşık bir 3B projeyi modeli kullanan bir ajan ekibiyle planla. | Demo |
 | [Hızlı bir pelikan bisiklet testi](#case-25) | Bisiklet Testleri | İlk sonucu incelemek için küçük bir görsel görev kullanın. | Demo |
 | [Pelikan animasyonunda geriye doğru pedal çevirmek](#case-26) | Bisiklet Testleri | Bir animasyonda döngüsel hareketin yönünü inceleyin. | Limit |
 | [Pelikan dört tekrardan sonra bisiklete biniyor](#case-27) | Bisiklet Testleri | Tekrarlanan üretimin teslimat süresini nasıl etkilediğini izleyin. | Demo |
@@ -111,6 +112,7 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 | [Terminal-Bench 4.0 model karşılaştırması](#case-78) | Model Karşılaştırması | Farklı model nesillerinin terminal görevlerinde aldığı puanları karşılaştırın. | Benchmark |
 | [Üç görevde KernelBench-CUDA optimizasyonu](#case-79) | Model Karşılaştırması | Doğruluğu ve optimizasyonun zaman içinde nasıl ilerlediğini karşılaştırın. | Benchmark |
 | [KernelBench-Mega optimizasyon yörüngesi](#case-80) | Model Karşılaştırması | İlk puanlı sonuca kadar geçen süreyi ve nihai hızlanmayı karşılaştırın. | Benchmark |
+| [Karlı sera dioramalarının karşılaştırması](#case-81) | Model Karşılaştırması | Aynı 3B görevde sahne ayrıntılarını ve çıktı token sayılarını karşılaştır. | Evaluation |
 
 | Bölüm | Amaç |
 | --- | --- |
@@ -464,6 +466,19 @@ Yazar, GLM-5.4 modelinin sahneyi tek bir istemle, görsel girdi, ajan çalışma
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="video 1 · Kırmızı torii kapılarının sıralandığı dağ tapınağı"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-26
+
+---
+
+<a id="case-82"></a>
+### Örnek 82: [Blender ile cam klavye projesi](https://x.com/dragono64v/status/2126722064455451050) (yazan [@dragono64v](https://x.com/dragono64v))
+
+**Karmaşık bir 3B projeyi modeli kullanan bir ajan ekibiyle planla.**
+
+İçerik üreticisine göre GLM-5.4 projeyi planladı, işleri diğer GLM-5.4 ajanlarına dağıttı ve klavyenin bir bölümünü Blender’da modelledi. Üretici, video render süresi dahil sürecin 18 saat 31 dakika sürdüğünü ve 530 milyon token kullanıldığını belirtti.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="video 1 · Blender ile cam klavye projesi"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">Videoyu oynat</a>
+
+Type: Demo | Date: 2026-11-28
 
 ---
 
@@ -1241,6 +1256,19 @@ Yazar, GLM-5.4'in puanlı bir çalışmadan önce prototip oluşturmak için be�
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="Kaynak resim 1 · KernelBench-Mega optimizasyon yörüngesi">
 
 Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-81"></a>
+### Örnek 81: [Karlı sera dioramalarının karşılaştırması](https://x.com/ItsmeAjayKV/status/2126653175168176234) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Aynı 3B görevde sahne ayrıntılarını ve çıktı token sayılarını karşılaştır.**
+
+İçerik üreticisi, GLM-5.4 ve DeepSeek V4.1 Flash 1017’den görsel girdi olmadan bir bahçe kulübesi ve cam sera oluşturmalarını istedi. Bu denemede DeepSeek’in kar ve sera görünümünü daha başarılı bulduğunu, GLM-5.4’ün 81.945 ve DeepSeek’in 184.139 çıktı tokenı ürettiğini belirtti.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="video 1 · Karlı sera dioramalarının karşılaştırması"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-11-28
 
 ---
 

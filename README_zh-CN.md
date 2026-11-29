@@ -16,7 +16,7 @@
 
 ## 📊 概述
 
-- **80 精选 GLM-5.4 案例** · 包括 44 个模型比较以及 3D 场景、动画、游戏原型、骑行挑战和研究的覆盖范围。
+- **82 精选 GLM-5.4 案例** · 包括 45 个模型比较以及 3D 场景、动画、游戏原型、骑行挑战和研究的覆盖范围。
 - 每个条目都包含来源帖子、发布帐户、日期、一个实用要点和视觉证据。
 
 > [!NOTE]
@@ -56,6 +56,7 @@
 | [音乐动画《Hello! Hello!》](#case-23) | 3D、动画与视频 | 在视频工作流里分别组织视觉和音乐。 | Demo |
 | [雪景首次生成报错](#case-24) | 3D、动画与视频 | 检查后续对话能否修复首次生成的错误。 | Limit |
 | [赤色鸟居通往山顶神社](#case-77) | 3D、动画与视频 | 用一条提示词构建可交互的登山场景。 | Demo |
+| [借助 Blender 制作玻璃键盘](#case-82) | 3D、动画与视频 | 组织多个模型智能体，规划复杂的 3D 制作。 | Demo |
 | [鹈鹕骑车快速测试](#case-25) | 自行车测试 | 用一个小型视觉任务检查初次输出。 | Demo |
 | [骑车鹈鹕反向踩踏](#case-26) | 自行车测试 | 检查动画里循环动作的方向。 | Limit |
 | [四轮迭代的鹈鹕骑车动画](#case-27) | 自行车测试 | 记录多轮生成对交付耗时的影响。 | Demo |
@@ -111,6 +112,7 @@
 | [Terminal-Bench 4.0 模型对比](#case-78) | 模型对比 | 对照不同代模型在终端任务中的得分。 | Benchmark |
 | [KernelBench-CUDA 三项优化测试](#case-79) | 模型对比 | 同时检查结果正确性和优化随时间的变化。 | Benchmark |
 | [KernelBench-Mega 优化轨迹](#case-80) | 模型对比 | 记录首次得分耗时和最终加速比。 | Benchmark |
+| [雪景温室微缩场景对比](#case-81) | 模型对比 | 在同一个 3D 任务中比较场景细节和输出 token 数。 | Evaluation |
 
 | 章节 | 用途 |
 | --- | --- |
@@ -464,6 +466,19 @@ Type: Limit | Date: 2026-11-23
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="视频 1 · 赤色鸟居通往山顶神社"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">播放视频</a>
 
 Type: Demo | Date: 2026-11-26
+
+---
+
+<a id="case-82"></a>
+### 案例 82: [借助 Blender 制作玻璃键盘](https://x.com/dragono64v/status/2126722064455451050) (作者 [@dragono64v](https://x.com/dragono64v))
+
+**组织多个模型智能体，规划复杂的 3D 制作。**
+
+作者称 GLM-5.4 制订了项目方案，把任务分给其他 GLM-5.4 智能体，并用 Blender 为键盘的部分结构建模。据作者记录，全程耗时 18 小时 31 分钟，含渲染，共消耗 5.3 亿 token。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="视频 1 · 借助 Blender 制作玻璃键盘"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">播放视频</a>
+
+Type: Demo | Date: 2026-11-28
 
 ---
 
@@ -1241,6 +1256,19 @@ Type: Benchmark | Date: 2026-11-26
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="源图片 1 · KernelBench-Mega 优化轨迹">
 
 Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-81"></a>
+### 案例 81: [雪景温室微缩场景对比](https://x.com/ItsmeAjayKV/status/2126653175168176234) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**在同一个 3D 任务中比较场景细节和输出 token 数。**
+
+作者让 GLM-5.4 和 DeepSeek V4.1 Flash 1017 在没有视觉输入的情况下建造园艺小屋和玻璃温室。作者更喜欢这次 DeepSeek 的积雪和温室效果，并报告 GLM-5.4 输出 81,945 个 token，DeepSeek 输出 184,139 个。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="视频 1 · 雪景温室微缩场景对比"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-11-28
 
 ---
 

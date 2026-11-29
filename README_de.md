@@ -16,7 +16,7 @@ Durchsuchen Sie die Projekte nach Aufgabe, folgen Sie den Originalbeiträgen fü
 
 ## 📊 Übersicht
 
-- **80 ausgewählte GLM-5.4-Anwendungsfälle** · darunter 44 Modellvergleiche und Berichterstattung über 3D-Szenen, Animationen, Spielprototypen, Fahrradherausforderungen und Forschung.
+- **82 ausgewählte GLM-5.4-Anwendungsfälle** · darunter 45 Modellvergleiche und Berichterstattung über 3D-Szenen, Animationen, Spielprototypen, Fahrradherausforderungen und Forschung.
 - Jeder Eintrag enthält einen Quellbeitrag, ein Buchungskonto, ein Datum, eine praktische Erkenntnis und einen visuellen Beweis.
 
 > [!NOTE]
@@ -56,6 +56,7 @@ Durchsuchen Sie die Projekte nach Aufgabe, folgen Sie den Originalbeiträgen fü
 | [Musikvideoanimation für Hello! Hello!](#case-23) | 3D, Animation und Video | Orchestrieren Sie Bildmaterial und Musik als separate Teile eines Video-Workflows. | Demo |
 | [Fehler bei der Generierung der Schneeszene](#case-24) | 3D, Animation und Video | Überprüfen Sie, ob das Senden von Folgenachrichten einen Fehler im ersten Versuch des Modells behebt. | Limit |
 | [Bergschrein mit roten Torii](#case-77) | 3D, Animation und Video | Erstellen Sie einen Prototyp eines interaktiven Aufstiegs mit einer einzigen Eingabeaufforderung. | Demo |
+| [Glastastatur-Projekt mit Blender](#case-82) | 3D, Animation und Video | Plane ein komplexes 3D-Projekt mit mehreren Modellagenten. | Demo |
 | [Ein kurzer Pelikan-Fahrradtest](#case-25) | Fahrradtests | Verwenden Sie eine kleine visuelle Aufgabe, um das erste Ergebnis zu überprüfen. | Demo |
 | [Rückwärtstreten in einer Pelikan-Animation](#case-26) | Fahrradtests | Überprüfen Sie die Richtung der zyklischen Bewegung in einer Animation. | Limit |
 | [Pelikan beim Fahrradfahren nach vier Iterationen](#case-27) | Fahrradtests | Verfolgen Sie, wie sich die wiederholte Generierung auf die Zeit bis zur Lieferung auswirkt. | Demo |
@@ -111,6 +112,7 @@ Durchsuchen Sie die Projekte nach Aufgabe, folgen Sie den Originalbeiträgen fü
 | [Terminal-Bench 4.0-Modellvergleich](#case-78) | Modellvergleich | Vergleichen Sie, wie verschiedene Modellgenerationen bei Aufgaben im Terminal abschneiden. | Benchmark |
 | [KernelBench-CUDA-Optimierung über drei Aufgaben hinweg](#case-79) | Modellvergleich | Vergleichen Sie die Korrektheit und den Fortschritt der Optimierung im Laufe der Zeit. | Benchmark |
 | [KernelBench-Mega-Optimierungstrajektorie](#case-80) | Modellvergleich | Vergleichen Sie die Zeit bis zum ersten gewerteten Lauf und die schließlich erreichte Beschleunigung. | Benchmark |
+| [Vergleich zweier Dioramen mit verschneitem Gewächshaus](#case-81) | Modellvergleich | Vergleiche Szenendetails und Ausgabetokens bei derselben 3D-Aufgabe. | Evaluation |
 
 | Abschnitt | Zweck |
 | --- | --- |
@@ -464,6 +466,19 @@ Der Autor berichtet, dass GLM-5.4 die Szene aus einer einzigen Eingabe erzeugte,
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="Video 1 · Bergschrein mit roten Torii"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">Video abspielen</a>
 
 Type: Demo | Date: 2026-11-26
+
+---
+
+<a id="case-82"></a>
+### Fall 82: [Glastastatur-Projekt mit Blender](https://x.com/dragono64v/status/2126722064455451050) (von [@dragono64v](https://x.com/dragono64v))
+
+**Plane ein komplexes 3D-Projekt mit mehreren Modellagenten.**
+
+Laut dem Ersteller plante GLM-5.4 das Projekt, delegierte Aufgaben an weitere GLM-5.4-Agenten und modellierte einen Teil der Tastatur in Blender. Der Ersteller gibt an, dass der Durchlauf inklusive Rendering 18 Stunden und 31 Minuten dauerte und 530 Millionen Tokens verbrauchte.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="Video 1 · Glastastatur-Projekt mit Blender"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">Video abspielen</a>
+
+Type: Demo | Date: 2026-11-28
 
 ---
 
@@ -1241,6 +1256,19 @@ Der Autor berichtet, dass GLM-5.4 vor einem gewerteten Lauf mehr als fünf Stund
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="Quellbild 1 · KernelBench-Mega-Optimierungstrajektorie">
 
 Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-81"></a>
+### Fall 81: [Vergleich zweier Dioramen mit verschneitem Gewächshaus](https://x.com/ItsmeAjayKV/status/2126653175168176234) (von [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Vergleiche Szenendetails und Ausgabetokens bei derselben 3D-Aufgabe.**
+
+Der Ersteller bat GLM-5.4 und DeepSeek V4.1 Flash 1017, ohne visuelle Eingabe einen Geräteschuppen für die Gartenarbeit und ein Glasgewächshaus zu bauen. In diesem Versuch gefielen ihm Schnee und Gewächshaus von DeepSeek besser. Er meldete 81.945 Ausgabetokens für GLM-5.4 und 184.139 für DeepSeek.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="Video 1 · Vergleich zweier Dioramen mit verschneitem Gewächshaus"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">Video abspielen</a>
+
+Type: Evaluation | Date: 2026-11-28
 
 ---
 

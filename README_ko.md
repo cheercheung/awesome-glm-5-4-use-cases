@@ -16,7 +16,7 @@
 
 ## 📊 개요
 
-- **선택된 GLM-5.4 케이스 80개** · 44가지 모델 비교와 3D 장면, 애니메이션, 게임 프로토타입, 사이클링 챌린지 및 연구에 대한 내용을 포함합니다.
+- **선택된 GLM-5.4 케이스 82개** · 45가지 모델 비교와 3D 장면, 애니메이션, 게임 프로토타입, 사이클링 챌린지 및 연구에 대한 내용을 포함합니다.
 - 각 항목에는 원본 게시물, 게시 계정, 날짜, 실용적인 내용 및 시각적 증거가 포함됩니다.
 
 > [!NOTE]
@@ -56,6 +56,7 @@
 | [Hello! Hello!의 뮤직 비디오 애니메이션](#case-23) | 3D, 애니메이션 및 영상 | 비디오 워크플로의 별도 부분으로 영상과 음악을 조율합니다. | Demo |
 | [설경 생성 실패](#case-24) | 3D, 애니메이션 및 영상 | 후속 메시지를 보내면 모델의 첫 번째 시도에서 오류가 해결되는지 확인합니다. | Limit |
 | [붉은 도리이가 이어지는 산 정상의 신사](#case-77) | 3D, 애니메이션 및 영상 | 단일 프롬프트에서 대화형 상승을 프로토타입합니다. | Demo |
+| [Blender를 활용한 유리 키보드 프로젝트](#case-82) | 3D, 애니메이션 및 영상 | 여러 모델 에이전트와 함께 복잡한 3D 작업을 계획한다. | Demo |
 | [빠른 펠리칸 사이클링 테스트](#case-25) | 자전거 테스트 | 작은 시각적 작업을 사용하여 첫 번째 결과를 검사합니다. | Demo |
 | [펠리칸 애니메이션의 뒤로 페달링](#case-26) | 자전거 테스트 | 애니메이션에서 순환 동작의 방향을 검사합니다. | Limit |
 | [4번의 반복 후 자전거를 타는 펠리컨](#case-27) | 자전거 테스트 | 반복되는 생성이 배송 시간에 어떤 영향을 미치는지 추적합니다. | Demo |
@@ -111,6 +112,7 @@
 | [Terminal-Bench 4.0 모델 비교](#case-78) | 모델 비교 | 서로 다른 세대의 모델이 터미널 작업에서 얻은 점수를 비교합니다. | Benchmark |
 | [세 가지 작업에 걸친 KernelBench-CUDA 최적화](#case-79) | 모델 비교 | 정확성과 시간 경과에 따른 최적화 진행 방식을 비교하세요. | Benchmark |
 | [KernelBench-Mega 최적화 궤적](#case-80) | 모델 비교 | 첫 점수가 나오기까지 걸린 시간과 최종 속도 향상 배율을 비교합니다. | Benchmark |
+| [눈 덮인 온실 디오라마 비교](#case-81) | 모델 비교 | 같은 3D 과제에서 장면의 세부 표현과 출력 토큰 수를 비교한다. | Evaluation |
 
 | 섹션 | 용도 |
 | --- | --- |
@@ -464,6 +466,19 @@ Type: Limit | Date: 2026-11-23
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="비디오 1 · 붉은 도리이가 이어지는 산 정상의 신사"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">비디오 재생</a>
 
 Type: Demo | Date: 2026-11-26
+
+---
+
+<a id="case-82"></a>
+### 사례 82: [Blender를 활용한 유리 키보드 프로젝트](https://x.com/dragono64v/status/2126722064455451050) (제작자 [@dragono64v](https://x.com/dragono64v))
+
+**여러 모델 에이전트와 함께 복잡한 3D 작업을 계획한다.**
+
+제작자에 따르면 GLM-5.4가 프로젝트를 계획하고 다른 GLM-5.4 에이전트에 작업을 나눠 맡겼으며, 키보드의 일부를 Blender로 모델링했다. 제작자는 렌더링을 포함해 18시간 31분이 걸렸고 토큰 5억 3,000만 개를 사용했다고 밝혔다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="비디오 1 · Blender를 활용한 유리 키보드 프로젝트"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">비디오 재생</a>
+
+Type: Demo | Date: 2026-11-28
 
 ---
 
@@ -1241,6 +1256,19 @@ Type: Benchmark | Date: 2026-11-26
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="소스 이미지 1 · KernelBench-Mega 최적화 궤적">
 
 Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-81"></a>
+### 사례 81: [눈 덮인 온실 디오라마 비교](https://x.com/ItsmeAjayKV/status/2126653175168176234) (제작자 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**같은 3D 과제에서 장면의 세부 표현과 출력 토큰 수를 비교한다.**
+
+제작자는 시각 입력 없이 GLM-5.4와 DeepSeek V4.1 Flash 1017에 원예용 작업 오두막과 유리 온실을 만들도록 요청했다. 이번 작업에서는 DeepSeek의 눈과 온실 표현을 더 높게 평가했으며, 출력 토큰은 GLM-5.4가 81,945개, DeepSeek가 184,139개였다고 밝혔다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="비디오 1 · 눈 덮인 온실 디오라마 비교"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-11-28
 
 ---
 

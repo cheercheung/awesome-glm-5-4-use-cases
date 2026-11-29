@@ -16,7 +16,7 @@ Parcourez les projets par tâche, suivez les publications originales pour conna�
 
 ## 📊 Aperçu
 
-- **80 cas GLM-5.4 sélectionnés** · comprenant 44 comparaisons de modèles et couverture de scènes 3D, d'animations, de prototypes de jeux, de défis cyclistes et de recherches.
+- **82 cas GLM-5.4 sélectionnés** · comprenant 45 comparaisons de modèles et couverture de scènes 3D, d'animations, de prototypes de jeux, de défis cyclistes et de recherches.
 - Chaque entrée comprend une publication source, un compte de publication, une date, un point pratique et des preuves visuelles.
 
 > [!NOTE]
@@ -56,6 +56,7 @@ Parcourez les projets par tâche, suivez les publications originales pour conna�
 | [Animation vidéo musicale pour Hello! Hello!](#case-23) | 3D, animation et vidéo | Orchestrez les visuels et la musique en tant que parties distinctes d’un flux de travail vidéo. | Demo |
 | [Échec de la génération de scènes de neige](#case-24) | 3D, animation et vidéo | Vérifiez si l’envoi de messages de suivi résout une erreur dès la première tentative du modèle. | Limit |
 | [Sanctuaire de montagne aux torii rouges](#case-77) | 3D, animation et vidéo | Prototypez une ascension interactive à partir d’une seule invite. | Demo |
+| [Projet de clavier en verre avec Blender](#case-82) | 3D, animation et vidéo | Planifier un projet 3D complexe avec une équipe d’agents utilisant le modèle. | Demo |
 | [Un test rapide de cyclisme pélican](#case-25) | Tests de cyclisme | Utilisez une petite tâche visuelle pour inspecter le premier résultat. | Demo |
 | [Pédaler en arrière dans une animation de pélican](#case-26) | Tests de cyclisme | Inspectez la direction du mouvement cyclique dans une animation. | Limit |
 | [Pelican faisant du vélo après quatre itérations](#case-27) | Tests de cyclisme | Suivez l’impact de la génération répétée sur le délai de livraison. | Demo |
@@ -111,6 +112,7 @@ Parcourez les projets par tâche, suivez les publications originales pour conna�
 | [Comparaison des modèles Terminal-Bench 4.0](#case-78) | Comparaison de modèles | Comparez les scores de plusieurs générations de modèles sur des tâches en ligne de commande. | Benchmark |
 | [Optimisation KernelBench-CUDA sur trois tâches](#case-79) | Comparaison de modèles | Comparez l'exactitude et la façon dont l'optimisation progresse au fil du temps. | Benchmark |
 | [Trajectoire d'optimisation KernelBench-Mega](#case-80) | Comparaison de modèles | Comparez le délai avant le premier résultat mesuré et le gain de vitesse final. | Benchmark |
+| [Comparaison de dioramas avec une serre enneigée](#case-81) | Comparaison de modèles | Comparer les détails de la scène et les jetons de sortie pour une même tâche 3D. | Evaluation |
 
 | Section | Objectif |
 | --- | --- |
@@ -464,6 +466,19 @@ L’auteur indique que GLM-5.4 a généré la scène à partir d’une seule con
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="Vidéo 1 · Sanctuaire de montagne aux torii rouges"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">Lire la vidéo</a>
 
 Type: Demo | Date: 2026-11-26
+
+---
+
+<a id="case-82"></a>
+### Cas 82: [Projet de clavier en verre avec Blender](https://x.com/dragono64v/status/2126722064455451050) (par [@dragono64v](https://x.com/dragono64v))
+
+**Planifier un projet 3D complexe avec une équipe d’agents utilisant le modèle.**
+
+La personne qui a réalisé le projet rapporte que GLM-5.4 a établi le plan, réparti les tâches entre d’autres agents GLM-5.4 et utilisé Blender pour modéliser une partie du clavier. D’après elle, le projet a pris 18 heures et 31 minutes, rendu compris, et a consommé 530 millions de jetons.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="Vidéo 1 · Projet de clavier en verre avec Blender"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">Lire la vidéo</a>
+
+Type: Demo | Date: 2026-11-28
 
 ---
 
@@ -1241,6 +1256,19 @@ L'auteur rapporte que GLM-5.4 a passé plus de cinq heures à prototyper avant u
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="Image source 1 · Trajectoire d&#x27;optimisation KernelBench-Mega">
 
 Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-81"></a>
+### Cas 81: [Comparaison de dioramas avec une serre enneigée](https://x.com/ItsmeAjayKV/status/2126653175168176234) (par [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Comparer les détails de la scène et les jetons de sortie pour une même tâche 3D.**
+
+La personne à l’origine du test a demandé à GLM-5.4 et à DeepSeek V4.1 Flash 1017 de créer un abri de jardinage et une serre en verre sans entrée visuelle. Elle a préféré le rendu de la neige et de la serre par DeepSeek et indique que GLM-5.4 a produit 81 945 jetons de sortie et DeepSeek, 184 139.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="Vidéo 1 · Comparaison de dioramas avec une serre enneigée"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">Lire la vidéo</a>
+
+Type: Evaluation | Date: 2026-11-28
 
 ---
 

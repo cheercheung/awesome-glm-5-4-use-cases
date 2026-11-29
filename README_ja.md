@@ -16,7 +16,7 @@
 
 ## 📊 概要
 
-- **GLM-5.4ケース厳選80選** · 44 のモデルの比較と、3D シーン、アニメーション、ゲームのプロトタイプ、サイクリングの課題と研究のカバレッジが含まれます。
+- **GLM-5.4ケース厳選82選** · 45 のモデルの比較と、3D シーン、アニメーション、ゲームのプロトタイプ、サイクリングの課題と研究のカバレッジが含まれます。
 - 各エントリには、ソース投稿、投稿アカウント、日付、実用的なポイント、および視覚的証拠が含まれます。
 
 > [!NOTE]
@@ -56,6 +56,7 @@
 | [Hello! Hello! ミュージックビデオアニメーション](#case-23) | 3D・アニメーション・動画 | ビジュアルと音楽をビデオ ワークフローの別個の部分として調整します。 | Demo |
 | [雪景色の生成に失敗しました](#case-24) | 3D・アニメーション・動画 | フォローアップ メッセージを送信すると、モデルの最初の試行でエラーが解決されるかどうかを確認します。 | Limit |
 | [赤い鳥居が連なる山頂の神社](#case-77) | 3D・アニメーション・動画 | 単一のプロンプトからインタラクティブな上昇のプロトタイプを作成します。 | Demo |
+| [Blenderを使ったガラス製キーボードの制作](#case-82) | 3D・アニメーション・動画 | 複雑な3D制作を複数のモデルエージェントで計画する。 | Demo |
 | [ペリカンの簡単なサイクリングテスト](#case-25) | 自転車の描画テスト | 小さな視覚的なタスクを使用して、最初の結果を検査します。 | Demo |
 | [ペリカンのアニメーションで後ろ向きにペダリングする](#case-26) | 自転車の描画テスト | アニメーション内の周期的な動きの方向を検査します。 | Limit |
 | [4 回の反復を経て自転車に乗るペリカン](#case-27) | 自転車の描画テスト | 繰り返し生成が配信までの時間にどのような影響を与えるかを追跡します。 | Demo |
@@ -111,6 +112,7 @@
 | [Terminal-Bench 4.0 モデル比較](#case-78) | モデル比較 | 世代の異なるモデルがターミナル上の課題で得たスコアを比較します。 | Benchmark |
 | [3 つのタスクにわたる KernelBench-CUDA の最適化](#case-79) | モデル比較 | 正確さと、最適化が時間の経過とともにどのように進行するかを比較します。 | Benchmark |
 | [KernelBench-Mega最適化の軌跡](#case-80) | モデル比較 | 初回のスコア計測までの時間と、最終的な高速化倍率を比較します。 | Benchmark |
+| [雪の温室を描くジオラマの比較](#case-81) | モデル比較 | 同じ3D課題で、シーンの細部と出力トークン数を比べる。 | Evaluation |
 
 | 項目 | 内容 |
 | --- | --- |
@@ -464,6 +466,19 @@ Type: Limit | Date: 2026-11-23
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.jpg" width="520" alt="ビデオ 1 · 赤い鳥居が連なる山頂の神社"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-77-01-6b0d4ad6be86.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-26
+
+---
+
+<a id="case-82"></a>
+### 事例 82: [Blenderを使ったガラス製キーボードの制作](https://x.com/dragono64v/status/2126722064455451050) (作者 [@dragono64v](https://x.com/dragono64v))
+
+**複雑な3D制作を複数のモデルエージェントで計画する。**
+
+制作者によると、GLM-5.4が制作計画を立て、ほかのGLM-5.4エージェントに作業を割り振り、キーボードの一部をBlenderでモデリングした。レンダリングを含めて18時間31分かかり、5億3,000万トークンを使用したという。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="ビデオ 1 · Blenderを使ったガラス製キーボードの制作"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">ビデオを再生する</a>
+
+Type: Demo | Date: 2026-11-28
 
 ---
 
@@ -1241,6 +1256,19 @@ Type: Benchmark | Date: 2026-11-26
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-80-01-33e87e439438.jpg" width="520" alt="ソース画像 1 · KernelBench-Mega最適化の軌跡">
 
 Type: Benchmark | Date: 2026-11-26
+
+---
+
+<a id="case-81"></a>
+### 事例 81: [雪の温室を描くジオラマの比較](https://x.com/ItsmeAjayKV/status/2126653175168176234) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**同じ3D課題で、シーンの細部と出力トークン数を比べる。**
+
+制作者はGLM-5.4とDeepSeek V4.1 Flash 1017に、画像入力なしで園芸用の作業小屋とガラス温室を作らせた。今回の雪と温室はDeepSeekのほうが好みだったと述べ、出力トークン数はGLM-5.4が81,945、DeepSeekが184,139だったと報告した。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="ビデオ 1 · 雪の温室を描くジオラマの比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-11-28
 
 ---
 
