@@ -86,3 +86,5 @@ The source post identifies the evidence for each case. Related posts and individ
 | [Case 80](../README.md#case-80) | [KernelBench-Mega optimization trajectory](https://x.com/elliotarledge/status/2126014667281793521) | [@elliotarledge](https://x.com/elliotarledge) | 2026-11-26 |
 | [Case 81](../README.md#case-81) | [Snowy greenhouse diorama comparison](https://x.com/ItsmeAjayKV/status/2126653175168176234) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-11-28 |
 | [Case 82](../README.md#case-82) | [Glass keyboard project with Blender](https://x.com/dragono64v/status/2126722064455451050) | [@dragono64v](https://x.com/dragono64v) | 2026-11-28 |
+| [Case 83](../README.md#case-83) | [Pixel-art diorama on two models](https://x.com/ItsmeAjayKV/status/2126896181951291868) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-11-29 |
+| [Case 84](../README.md#case-84) | [Four-model factory simulation benchmark](https://x.com/AlicanKiraz0/status/2127096004721696994) | [@AlicanKiraz0](https://x.com/AlicanKiraz0) | 2026-11-29 |

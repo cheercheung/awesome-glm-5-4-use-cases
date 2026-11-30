@@ -16,7 +16,7 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 
 ## 📊 Genel Bakış
 
-- **82 seçilmiş GLM-5.4 vakası** · 45 model karşılaştırması ve 3 boyutlu sahnelerin kapsamı, animasyon, oyun prototipleri, bisiklet mücadeleleri ve araştırmalar dahil.
+- **84 seçilmiş GLM-5.4 vakası** · 47 model karşılaştırması ve 3 boyutlu sahnelerin kapsamı, animasyon, oyun prototipleri, bisiklet mücadeleleri ve araştırmalar dahil.
 - Her giriş bir kaynak gönderi, gönderi hesabı, tarih, pratik bir çıkarım ve görsel kanıt içerir.
 
 > [!NOTE]
@@ -113,6 +113,8 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 | [Üç görevde KernelBench-CUDA optimizasyonu](#case-79) | Model Karşılaştırması | Doğruluğu ve optimizasyonun zaman içinde nasıl ilerlediğini karşılaştırın. | Benchmark |
 | [KernelBench-Mega optimizasyon yörüngesi](#case-80) | Model Karşılaştırması | İlk puanlı sonuca kadar geçen süreyi ve nihai hızlanmayı karşılaştırın. | Benchmark |
 | [Karlı sera dioramalarının karşılaştırması](#case-81) | Model Karşılaştırması | Aynı 3B görevde sahne ayrıntılarını ve çıktı token sayılarını karşılaştır. | Evaluation |
+| [İki modelle piksel sanatı dioraması](#case-83) | Model Karşılaştırması | Aynı 3B görevde sahne düzenini ve kontrolleri karşılaştır. | Evaluation |
+| [Dört modelle fabrika simülasyonu testi](#case-84) | Model Karşılaştırması | Çevrimdışı bir HTML simülasyonunda iş çizelgelemesini ve robot koordinasyonunu değerlendir. | Benchmark |
 
 | Bölüm | Amaç |
 | --- | --- |
@@ -1269,6 +1271,32 @@ Type: Benchmark | Date: 2026-11-26
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="video 1 · Karlı sera dioramalarının karşılaştırması"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">Videoyu oynat</a>
 
 Type: Evaluation | Date: 2026-11-28
+
+---
+
+<a id="case-83"></a>
+### Örnek 83: [İki modelle piksel sanatı dioraması](https://x.com/ItsmeAjayKV/status/2126896181951291868) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Aynı 3B görevde sahne düzenini ve kontrolleri karşılaştır.**
+
+İçerik üreticisi, 3B bir piksel sanatı dioramasında GLM-5.4 ile DeepSeek V4.1 Flash 1017’yi karşılaştırdı. Görsel girdi, ajan çalıştırma altyapısı veya araç çağrısı kullanmadı ve çalışma zamanı hatalarını düzeltmek için bir kez daha denemeye izin verdi. Token kullanımının benzer olduğunu bildirdi ve GLM-5.4’ün mekânsal düzenini, sahne ayrıntılarını ve kontrollerini daha başarılı buldu.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.jpg" width="520" alt="video 1 · İki modelle piksel sanatı dioraması"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-11-29
+
+---
+
+<a id="case-84"></a>
+### Örnek 84: [Dört modelle fabrika simülasyonu testi](https://x.com/AlicanKiraz0/status/2127096004721696994) (yazan [@AlicanKiraz0](https://x.com/AlicanKiraz0))
+
+**Çevrimdışı bir HTML simülasyonunda iş çizelgelemesini ve robot koordinasyonunu değerlendir.**
+
+Yazar dört modelden, altı makine, iki otonom taşıma robotu ve 24 iş içeren 60 saniyelik bir fabrika simülasyonunu tek bir çevrimdışı HTML dosyasında hazırlamalarını istedi. Yazarın puanlamasında GLM-5.4 86/100, Gemini 4 Neon 92, GPT-6.2 Sol 90 ve DeepSeek V4.1 Flash 1017 85 puan aldı.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.jpg" width="520" alt="video 1 · Dört modelle fabrika simülasyonu testi"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4">Videoyu oynat</a>
+
+Type: Benchmark | Date: 2026-11-29
 
 ---
 

@@ -2281,6 +2281,54 @@
           "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"
         }
       ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2126896181951291868",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2126896181951291868",
+      "public_case_number": 83,
+      "title": "Pixel-art diorama on two models",
+      "takeaway": "Compare scene layout and controls on the same 3D task.",
+      "type": "Evaluation",
+      "date": "2026-11-29",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator compared GLM-5.4 with DeepSeek V4.1 Flash 1017 on a pixel-art 3D diorama. They used no vision input, agent harness or tool calls, and allowed a retry to fix runtime errors. The creator reported similar token use and preferred GLM-5.4’s spatial layout, scene detail and controls.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2126896181951291868",
+          "source_media_url": "https://video.twimg.com/amplify_video/2126880434336468992/vid/avc1/1280x720/p2mouWNVxrj0ZXwF.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/AlicanKiraz0/status/2127096004721696994",
+      "author_handle": "AlicanKiraz0",
+      "author_url": "https://x.com/AlicanKiraz0",
+      "dedup_key": "https://x.com/AlicanKiraz0/status/2127096004721696994",
+      "public_case_number": 84,
+      "title": "Four-model factory simulation benchmark",
+      "takeaway": "Evaluate scheduling and robot coordination in an offline HTML simulation.",
+      "type": "Benchmark",
+      "date": "2026-11-29",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The author asked four models to build a 60-second factory simulation in one offline HTML file, with six machines, two autonomous transport robots and 24 jobs. In the author’s scoring, GLM-5.4 received 86/100, versus Gemini 4 Neon’s 92, GPT-6.2 Sol’s 90 and DeepSeek V4.1 Flash 1017’s 85.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/AlicanKiraz0/status/2127096004721696994",
+          "source_media_url": "https://video.twimg.com/amplify_video/2127093737276764160/vid/avc1/1294x720/jwzgZFLcyw7fiVye.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4"
+        }
+      ]
     }
   ]
 }

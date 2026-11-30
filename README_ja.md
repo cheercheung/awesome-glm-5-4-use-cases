@@ -16,7 +16,7 @@
 
 ## 📊 概要
 
-- **GLM-5.4ケース厳選82選** · 45 のモデルの比較と、3D シーン、アニメーション、ゲームのプロトタイプ、サイクリングの課題と研究のカバレッジが含まれます。
+- **GLM-5.4ケース厳選84選** · 47 のモデルの比較と、3D シーン、アニメーション、ゲームのプロトタイプ、サイクリングの課題と研究のカバレッジが含まれます。
 - 各エントリには、ソース投稿、投稿アカウント、日付、実用的なポイント、および視覚的証拠が含まれます。
 
 > [!NOTE]
@@ -113,6 +113,8 @@
 | [3 つのタスクにわたる KernelBench-CUDA の最適化](#case-79) | モデル比較 | 正確さと、最適化が時間の経過とともにどのように進行するかを比較します。 | Benchmark |
 | [KernelBench-Mega最適化の軌跡](#case-80) | モデル比較 | 初回のスコア計測までの時間と、最終的な高速化倍率を比較します。 | Benchmark |
 | [雪の温室を描くジオラマの比較](#case-81) | モデル比較 | 同じ3D課題で、シーンの細部と出力トークン数を比べる。 | Evaluation |
+| [2モデルで作ったピクセルアートのジオラマ](#case-83) | モデル比較 | 同じ3D課題で、シーンの配置と操作性を比べる。 | Evaluation |
+| [4モデルによる工場シミュレーションのベンチマーク](#case-84) | モデル比較 | オフラインのHTMLシミュレーションで、作業の割り当てとロボット同士の連携を評価する。 | Benchmark |
 
 | 項目 | 内容 |
 | --- | --- |
@@ -1269,6 +1271,32 @@ Type: Benchmark | Date: 2026-11-26
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="ビデオ 1 · 雪の温室を描くジオラマの比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">ビデオを再生する</a>
 
 Type: Evaluation | Date: 2026-11-28
+
+---
+
+<a id="case-83"></a>
+### 事例 83: [2モデルで作ったピクセルアートのジオラマ](https://x.com/ItsmeAjayKV/status/2126896181951291868) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**同じ3D課題で、シーンの配置と操作性を比べる。**
+
+制作者は、ピクセルアート風の3DジオラマでGLM-5.4とDeepSeek V4.1 Flash 1017を比較した。画像入力、エージェント用の実行基盤、ツール呼び出しは使わず、実行時エラーの修正には再試行を認めた。消費トークン数は同程度だったと報告し、空間配置、細部、操作性ではGLM-5.4を好んだ。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.jpg" width="520" alt="ビデオ 1 · 2モデルで作ったピクセルアートのジオラマ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-11-29
+
+---
+
+<a id="case-84"></a>
+### 事例 84: [4モデルによる工場シミュレーションのベンチマーク](https://x.com/AlicanKiraz0/status/2127096004721696994) (作者 [@AlicanKiraz0](https://x.com/AlicanKiraz0))
+
+**オフラインのHTMLシミュレーションで、作業の割り当てとロボット同士の連携を評価する。**
+
+投稿者は4モデルに、機械6台、自律搬送ロボット2台、作業24件を備えた60秒の工場シミュレーションを、オフラインで動く単一のHTMLファイルに実装させた。投稿者の採点では、GLM-5.4が86/100、Gemini 4 Neonが92、GPT-6.2 Solが90、DeepSeek V4.1 Flash 1017が85だった。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.jpg" width="520" alt="ビデオ 1 · 4モデルによる工場シミュレーションのベンチマーク"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4">ビデオを再生する</a>
+
+Type: Benchmark | Date: 2026-11-29
 
 ---
 

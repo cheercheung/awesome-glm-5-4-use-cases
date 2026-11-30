@@ -16,7 +16,7 @@ Navegue pelos projetos por tarefa, siga as postagens originais para contextualiz
 
 ## 📊 Visão geral
 
-- **82 casos GLM-5.4 selecionados** · incluindo 45 comparações de modelos e cobertura de cenas 3D, animação, protótipos de jogos, desafios de ciclismo e pesquisas.
+- **84 casos GLM-5.4 selecionados** · incluindo 47 comparações de modelos e cobertura de cenas 3D, animação, protótipos de jogos, desafios de ciclismo e pesquisas.
 - Cada entrada inclui uma postagem de origem, conta de postagem, data, uma lição prática e evidência visual.
 
 > [!NOTE]
@@ -113,6 +113,8 @@ Navegue pelos projetos por tarefa, siga as postagens originais para contextualiz
 | [Otimização KernelBench-CUDA em três tarefas](#case-79) | Comparação de modelos | Compare a correção e como a otimização progride ao longo do tempo. | Benchmark |
 | [Trajetória de otimização KernelBench-Mega](#case-80) | Comparação de modelos | Compare o tempo até o primeiro resultado pontuado e o ganho final de velocidade. | Benchmark |
 | [Comparação de dioramas com estufa na neve](#case-81) | Comparação de modelos | Compare detalhes da cena e tokens de saída na mesma tarefa 3D. | Evaluation |
+| [Diorama em pixel art com dois modelos](#case-83) | Comparação de modelos | Compare a organização da cena e os controles na mesma tarefa 3D. | Evaluation |
+| [Benchmark de simulação de fábrica com quatro modelos](#case-84) | Comparação de modelos | Avalie o agendamento e a coordenação de robôs em uma simulação HTML offline. | Benchmark |
 
 | Seção | Finalidade |
 | --- | --- |
@@ -1269,6 +1271,32 @@ O criador pediu ao GLM-5.4 e ao DeepSeek V4.1 Flash 1017 que construíssem um ga
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="Vídeo 1 · Comparação de dioramas com estufa na neve"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">Reproduzir vídeo</a>
 
 Type: Evaluation | Date: 2026-11-28
+
+---
+
+<a id="case-83"></a>
+### Caso 83: [Diorama em pixel art com dois modelos](https://x.com/ItsmeAjayKV/status/2126896181951291868) (por [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Compare a organização da cena e os controles na mesma tarefa 3D.**
+
+O criador comparou o GLM-5.4 ao DeepSeek V4.1 Flash 1017 na criação de um diorama 3D em pixel art. Não usou entrada visual, infraestrutura de agentes nem chamadas de ferramentas e permitiu uma nova tentativa para corrigir erros de execução. O criador relatou uso semelhante de tokens e preferiu a organização espacial, os detalhes da cena e os controles do GLM-5.4.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.jpg" width="520" alt="Vídeo 1 · Diorama em pixel art com dois modelos"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4">Reproduzir vídeo</a>
+
+Type: Evaluation | Date: 2026-11-29
+
+---
+
+<a id="case-84"></a>
+### Caso 84: [Benchmark de simulação de fábrica com quatro modelos](https://x.com/AlicanKiraz0/status/2127096004721696994) (por [@AlicanKiraz0](https://x.com/AlicanKiraz0))
+
+**Avalie o agendamento e a coordenação de robôs em uma simulação HTML offline.**
+
+O autor pediu a quatro modelos que criassem uma simulação de fábrica de 60 segundos em um único arquivo HTML offline, com seis máquinas, dois robôs autônomos de transporte e 24 trabalhos. Na avaliação do autor, o GLM-5.4 obteve 86/100. O Gemini 4 Neon obteve 92, o GPT-6.2 Sol, 90, e o DeepSeek V4.1 Flash 1017, 85.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.jpg" width="520" alt="Vídeo 1 · Benchmark de simulação de fábrica com quatro modelos"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4">Reproduzir vídeo</a>
+
+Type: Benchmark | Date: 2026-11-29
 
 ---
 

@@ -16,7 +16,7 @@
 
 ## 📊 概述
 
-- **82 精選 GLM-5.4 案例** · 包括 45 個模型比較以及 3D 場景、動畫、遊戲原型、騎行挑戰和研究的覆蓋範圍。
+- **84 精選 GLM-5.4 案例** · 包括 47 個模型比較以及 3D 場景、動畫、遊戲原型、騎行挑戰和研究的覆蓋範圍。
 - 每個條目都包含來源貼文、發布帳戶、日期、一個實用要點和視覺證據。
 
 > [!NOTE]
@@ -113,6 +113,8 @@
 | [KernelBench-CUDA 三項最佳化測試](#case-79) | 模型比較 | 同時檢查結果正確性和最佳化隨時間的變化。 | Benchmark |
 | [KernelBench-Mega 最佳化軌跡](#case-80) | 模型比較 | 記錄首次得分耗時和最終加速比。 | Benchmark |
 | [雪景溫室微縮場景比較](#case-81) | 模型比較 | 在同一個 3D 任務中比較場景細節和輸出 token 數量。 | Evaluation |
+| [兩款模型的像素風微縮場景比較](#case-83) | 模型比較 | 在同一個 3D 任務中比較場景配置與操作方式。 | Evaluation |
+| [四款模型的工廠模擬評測](#case-84) | 模型比較 | 用離線 HTML 模擬評估工作排程與機器人協作。 | Benchmark |
 
 | 章節 | 用途 |
 | --- | --- |
@@ -1269,6 +1271,32 @@ Type: Benchmark | Date: 2026-11-26
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="影片 1 · 雪景溫室微縮場景比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">播放影片</a>
 
 Type: Evaluation | Date: 2026-11-28
+
+---
+
+<a id="case-83"></a>
+### 案例 83: [兩款模型的像素風微縮場景比較](https://x.com/ItsmeAjayKV/status/2126896181951291868) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**在同一個 3D 任務中比較場景配置與操作方式。**
+
+作者比較了 GLM-5.4 與 DeepSeek V4.1 Flash 1017 製作 3D 像素風微縮場景的結果。測試未使用視覺輸入、代理執行框架或工具呼叫，允許重試以修正執行階段錯誤。作者回報兩者的 token 用量相近，較喜歡 GLM-5.4 的空間配置、場景細節和操作設計。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.jpg" width="520" alt="影片 1 · 兩款模型的像素風微縮場景比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4">播放影片</a>
+
+Type: Evaluation | Date: 2026-11-29
+
+---
+
+<a id="case-84"></a>
+### 案例 84: [四款模型的工廠模擬評測](https://x.com/AlicanKiraz0/status/2127096004721696994) (作者 [@AlicanKiraz0](https://x.com/AlicanKiraz0))
+
+**用離線 HTML 模擬評估工作排程與機器人協作。**
+
+作者要求四款模型在單一離線 HTML 檔案中實作 60 秒的工廠模擬，包含 6 台機器、2 台自主搬運機器人及 24 個工作。依作者的評分，GLM-5.4 得 86/100，Gemini 4 Neon 得 92 分，GPT-6.2 Sol 得 90 分，DeepSeek V4.1 Flash 1017 得 85 分。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.jpg" width="520" alt="影片 1 · 四款模型的工廠模擬評測"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4">播放影片</a>
+
+Type: Benchmark | Date: 2026-11-29
 
 ---
 

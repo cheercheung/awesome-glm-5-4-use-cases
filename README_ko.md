@@ -16,7 +16,7 @@
 
 ## 📊 개요
 
-- **선택된 GLM-5.4 케이스 82개** · 45가지 모델 비교와 3D 장면, 애니메이션, 게임 프로토타입, 사이클링 챌린지 및 연구에 대한 내용을 포함합니다.
+- **선택된 GLM-5.4 케이스 84개** · 47가지 모델 비교와 3D 장면, 애니메이션, 게임 프로토타입, 사이클링 챌린지 및 연구에 대한 내용을 포함합니다.
 - 각 항목에는 원본 게시물, 게시 계정, 날짜, 실용적인 내용 및 시각적 증거가 포함됩니다.
 
 > [!NOTE]
@@ -113,6 +113,8 @@
 | [세 가지 작업에 걸친 KernelBench-CUDA 최적화](#case-79) | 모델 비교 | 정확성과 시간 경과에 따른 최적화 진행 방식을 비교하세요. | Benchmark |
 | [KernelBench-Mega 최적화 궤적](#case-80) | 모델 비교 | 첫 점수가 나오기까지 걸린 시간과 최종 속도 향상 배율을 비교합니다. | Benchmark |
 | [눈 덮인 온실 디오라마 비교](#case-81) | 모델 비교 | 같은 3D 과제에서 장면의 세부 표현과 출력 토큰 수를 비교한다. | Evaluation |
+| [두 모델로 만든 픽셀 아트 디오라마](#case-83) | 모델 비교 | 같은 3D 과제에서 장면 배치와 조작 방식을 비교한다. | Evaluation |
+| [네 모델의 공장 시뮬레이션 벤치마크](#case-84) | 모델 비교 | 오프라인 HTML 시뮬레이션에서 작업 스케줄링과 로봇 간 협업을 평가한다. | Benchmark |
 
 | 섹션 | 용도 |
 | --- | --- |
@@ -1269,6 +1271,32 @@ Type: Benchmark | Date: 2026-11-26
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.jpg" width="520" alt="비디오 1 · 눈 덮인 온실 디오라마 비교"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-81-01-82615858496d.mp4">비디오 재생</a>
 
 Type: Evaluation | Date: 2026-11-28
+
+---
+
+<a id="case-83"></a>
+### 사례 83: [두 모델로 만든 픽셀 아트 디오라마](https://x.com/ItsmeAjayKV/status/2126896181951291868) (제작자 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**같은 3D 과제에서 장면 배치와 조작 방식을 비교한다.**
+
+제작자는 3D 픽셀 아트 디오라마를 만들며 GLM-5.4와 DeepSeek V4.1 Flash 1017을 비교했다. 시각 입력, 에이전트 실행 프레임워크, 도구 호출 없이 진행했으며 실행 오류를 수정할 수 있도록 재시도를 허용했다. 제작자는 토큰 사용량이 비슷했고 공간 배치, 장면의 세부 요소, 조작 방식은 GLM-5.4 쪽이 더 좋았다고 밝혔다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.jpg" width="520" alt="비디오 1 · 두 모델로 만든 픽셀 아트 디오라마"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-83-01-4b4dd4a75a5d.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-11-29
+
+---
+
+<a id="case-84"></a>
+### 사례 84: [네 모델의 공장 시뮬레이션 벤치마크](https://x.com/AlicanKiraz0/status/2127096004721696994) (제작자 [@AlicanKiraz0](https://x.com/AlicanKiraz0))
+
+**오프라인 HTML 시뮬레이션에서 작업 스케줄링과 로봇 간 협업을 평가한다.**
+
+작성자는 네 모델에 기계 6대, 자율 운반 로봇 2대, 작업 24개를 갖춘 60초짜리 공장 시뮬레이션을 오프라인에서 실행되는 단일 HTML 파일로 만들도록 했다. 작성자의 채점에서 GLM-5.4는 86/100, Gemini 4 Neon은 92, GPT-6.2 Sol은 90, DeepSeek V4.1 Flash 1017은 85를 받았다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.jpg" width="520" alt="비디오 1 · 네 모델의 공장 시뮬레이션 벤치마크"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-84-01-7e69cdf4b3c4.mp4">비디오 재생</a>
+
+Type: Benchmark | Date: 2026-11-29
 
 ---
 

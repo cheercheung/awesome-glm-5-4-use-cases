@@ -1,5 +1,10 @@
 # Updates
 
+## 2026-11-30
+
+- Added Cases 83–84, covering a pixel-art diorama comparison and a four-model factory simulation benchmark.
+- Synchronized 84 cases across all 11 language editions.
+
 ## 2026-11-29
 
 - Added Cases 81–82, covering a greenhouse diorama comparison and a glass keyboard project with Blender.
