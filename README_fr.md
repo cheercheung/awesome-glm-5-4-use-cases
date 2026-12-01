@@ -16,7 +16,7 @@ Parcourez les projets par tâche, suivez les publications originales pour conna�
 
 ## 📊 Aperçu
 
-- **84 cas GLM-5.4 sélectionnés** · comprenant 47 comparaisons de modèles et couverture de scènes 3D, d'animations, de prototypes de jeux, de défis cyclistes et de recherches.
+- **86 cas GLM-5.4 sélectionnés** · comprenant 49 comparaisons de modèles et couverture de scènes 3D, d'animations, de prototypes de jeux, de défis cyclistes et de recherches.
 - Chaque entrée comprend une publication source, un compte de publication, une date, un point pratique et des preuves visuelles.
 
 > [!NOTE]
@@ -115,6 +115,8 @@ Parcourez les projets par tâche, suivez les publications originales pour conna�
 | [Comparaison de dioramas avec une serre enneigée](#case-81) | Comparaison de modèles | Comparer les détails de la scène et les jetons de sortie pour une même tâche 3D. | Evaluation |
 | [Diorama en pixel art avec deux modèles](#case-83) | Comparaison de modèles | Comparer l’agencement de la scène et les commandes pour une même tâche 3D. | Evaluation |
 | [Simulation d’usine évaluée sur quatre modèles](#case-84) | Comparaison de modèles | Évaluer l’ordonnancement des tâches et la coordination des robots dans une simulation HTML hors ligne. | Benchmark |
+| [Comparatif d’un sanctuaire à flanc de colline en pixel art](#case-85) | Comparaison de modèles | Comparer les détails du pixel art et l’éclairage nocturne pour une même tâche 3D. | Evaluation |
+| [Évaluation de l’optimisation de l’entraînement sur Ascend 910C](#case-86) | Comparaison de modèles | Mesurer l’accélération et l’utilisation des FLOPs du modèle lorsqu’un agent optimise l’entraînement. | Benchmark |
 
 | Section | Objectif |
 | --- | --- |
@@ -1300,6 +1302,38 @@ Type: Benchmark | Date: 2026-11-29
 
 ---
 
+<a id="case-85"></a>
+### Cas 85: [Comparatif d’un sanctuaire à flanc de colline en pixel art](https://x.com/ItsmeAjayKV/status/2127265388920799315) (par [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Comparer les détails du pixel art et l’éclairage nocturne pour une même tâche 3D.**
+
+La personne à l’origine de l’essai a donné à GLM-5.4 et à DeepSeek V4.1 Flash 1017 la même consigne, qui associait pixel art et diorama 3D. Elle a préféré la scène d’ensemble de GLM-5.4 et l’éclairage nocturne de DeepSeek. Elle indique que GLM-5.4 a utilisé 101 916 jetons et DeepSeek, 206 686.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.jpg" width="520" alt="Vidéo 1 · Comparatif d’un sanctuaire à flanc de colline en pixel art"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4">Lire la vidéo</a>
+
+Type: Evaluation | Date: 2026-11-30
+
+---
+
+<a id="case-86"></a>
+### Cas 86: [Évaluation de l’optimisation de l’entraînement sur Ascend 910C](https://x.com/purshow04/status/2127461327383958006) (par [@purshow04](https://x.com/purshow04))
+
+**Mesurer l’accélération et l’utilisation des FLOPs du modèle lorsqu’un agent optimise l’entraînement.**
+
+L’équipe de ResearchBoost a évalué des agents chargés d’optimiser l’entraînement en BF16 de LLaVA-1.5-7B sur huit accélérateurs Ascend 910C. Sur dix heures, l’utilisation des FLOPs du modèle (MFU) a atteint 51,9 % pour GLM-5.4 et 56,5 % pour Gemini 4 Neon. Dans un essai distinct avec ascend-opt, l’équipe rapporte 59,25 % de MFU et une accélération de 6,84× par rapport à sa référence pour GLM-5.4.
+
+Articles sources associés · [@XuHuang1031](https://x.com/XuHuang1031/status/2127410116060402098)
+
+<table>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-01-e1f86fd40d9a.jpg" width="520" alt="Image source 1 · Évaluation de l’optimisation de l’entraînement sur Ascend 910C"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-02-36aa506b0542.jpg" width="520" alt="Image source 2 · Évaluation de l’optimisation de l’entraînement sur Ascend 910C"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-03-6717ba38d4f9.jpg" width="520" alt="Image source 3 · Évaluation de l’optimisation de l’entraînement sur Ascend 910C"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-04-b0fc64d06a32.jpg" width="520" alt="Image source 4 · Évaluation de l’optimisation de l’entraînement sur Ascend 910C"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-05-acc0cd7415e2.jpg" width="520" alt="Image source 5 · Évaluation de l’optimisation de l’entraînement sur Ascend 910C"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-06-3ab6561f52d0.jpg" width="520" alt="Image source 6 · Évaluation de l’optimisation de l’entraînement sur Ascend 910C"></td></tr>
+</table>
+
+Type: Benchmark | Date: 2026-11-30
+
+---
+
 <a id="related-repositories"></a>
 ## Dépôts associés
 
@@ -1310,6 +1344,6 @@ Type: Benchmark | Date: 2026-11-29
 
 Merci aux créateurs et aux communautés qui ont publié les expériences collectées ici.
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
 
 Si un cas nécessite une correction ou une suppression de crédit, veuillez ouvrir un problème avec son lien source.

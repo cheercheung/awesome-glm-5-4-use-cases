@@ -16,7 +16,7 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 
 ## 📊 Genel Bakış
 
-- **84 seçilmiş GLM-5.4 vakası** · 47 model karşılaştırması ve 3 boyutlu sahnelerin kapsamı, animasyon, oyun prototipleri, bisiklet mücadeleleri ve araştırmalar dahil.
+- **86 seçilmiş GLM-5.4 vakası** · 49 model karşılaştırması ve 3 boyutlu sahnelerin kapsamı, animasyon, oyun prototipleri, bisiklet mücadeleleri ve araştırmalar dahil.
 - Her giriş bir kaynak gönderi, gönderi hesabı, tarih, pratik bir çıkarım ve görsel kanıt içerir.
 
 > [!NOTE]
@@ -115,6 +115,8 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 | [Karlı sera dioramalarının karşılaştırması](#case-81) | Model Karşılaştırması | Aynı 3B görevde sahne ayrıntılarını ve çıktı token sayılarını karşılaştır. | Evaluation |
 | [İki modelle piksel sanatı dioraması](#case-83) | Model Karşılaştırması | Aynı 3B görevde sahne düzenini ve kontrolleri karşılaştır. | Evaluation |
 | [Dört modelle fabrika simülasyonu testi](#case-84) | Model Karşılaştırması | Çevrimdışı bir HTML simülasyonunda iş çizelgelemesini ve robot koordinasyonunu değerlendir. | Benchmark |
+| [Yamaçtaki tapınağın piksel sanatı karşılaştırması](#case-85) | Model Karşılaştırması | Aynı 3B görevde piksel sanatı ayrıntılarını ve gece aydınlatmasını karşılaştır. | Evaluation |
+| [Ascend 910C üzerinde eğitim optimizasyonu testi](#case-86) | Model Karşılaştırması | Bir ajan eğitimi optimize ederken hızlanmayı ve modelin FLOPs kullanımını ölç. | Benchmark |
 
 | Bölüm | Amaç |
 | --- | --- |
@@ -1300,6 +1302,38 @@ Type: Benchmark | Date: 2026-11-29
 
 ---
 
+<a id="case-85"></a>
+### Örnek 85: [Yamaçtaki tapınağın piksel sanatı karşılaştırması](https://x.com/ItsmeAjayKV/status/2127265388920799315) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Aynı 3B görevde piksel sanatı ayrıntılarını ve gece aydınlatmasını karşılaştır.**
+
+İçerik üreticisi, GLM-5.4 ve DeepSeek V4.1 Flash 1017’ye piksel sanatını 3B bir dioramayla birleştiren aynı görevi verdi. Genel sahnede GLM-5.4’ü, gece aydınlatmasında ise DeepSeek’i tercih etti. GLM-5.4 için 101.916, DeepSeek için 206.686 token kullanıldığını bildirdi.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.jpg" width="520" alt="video 1 · Yamaçtaki tapınağın piksel sanatı karşılaştırması"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-11-30
+
+---
+
+<a id="case-86"></a>
+### Örnek 86: [Ascend 910C üzerinde eğitim optimizasyonu testi](https://x.com/purshow04/status/2127461327383958006) (yazan [@purshow04](https://x.com/purshow04))
+
+**Bir ajan eğitimi optimize ederken hızlanmayı ve modelin FLOPs kullanımını ölç.**
+
+ResearchBoost ekibi, sekiz Ascend 910C hızlandırıcı üzerinde LLaVA-1.5-7B’nin BF16 eğitimini optimize eden ajanları test etti. 10 saatlik karşılaştırmada model FLOPs kullanım oranı (MFU) GLM-5.4 için %51,9, Gemini 4 Neon için %56,5 oldu. Ekip, ascend-opt kullanılan ayrı bir denemede GLM-5.4’ün %59,25 MFU’ya ve referansa göre 6,84 kat hızlanmaya ulaştığını bildirdi.
+
+İlgili kaynak gönderileri · [@XuHuang1031](https://x.com/XuHuang1031/status/2127410116060402098)
+
+<table>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-01-e1f86fd40d9a.jpg" width="520" alt="Kaynak resim 1 · Ascend 910C üzerinde eğitim optimizasyonu testi"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-02-36aa506b0542.jpg" width="520" alt="Kaynak resim 2 · Ascend 910C üzerinde eğitim optimizasyonu testi"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-03-6717ba38d4f9.jpg" width="520" alt="Kaynak resim 3 · Ascend 910C üzerinde eğitim optimizasyonu testi"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-04-b0fc64d06a32.jpg" width="520" alt="Kaynak resim 4 · Ascend 910C üzerinde eğitim optimizasyonu testi"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-05-acc0cd7415e2.jpg" width="520" alt="Kaynak resim 5 · Ascend 910C üzerinde eğitim optimizasyonu testi"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-06-3ab6561f52d0.jpg" width="520" alt="Kaynak resim 6 · Ascend 910C üzerinde eğitim optimizasyonu testi"></td></tr>
+</table>
+
+Type: Benchmark | Date: 2026-11-30
+
+---
+
 <a id="related-repositories"></a>
 ## İlgili Depolar
 
@@ -1310,6 +1344,6 @@ Type: Benchmark | Date: 2026-11-29
 
 Burada toplanan deneyleri yayınlayan yaratıcılara ve topluluklara teşekkür ederiz.
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
 
 Bir vakanın kredi düzeltmesi veya kaldırılması gerekiyorsa lütfen kaynak bağlantısıyla bir sorun açın.

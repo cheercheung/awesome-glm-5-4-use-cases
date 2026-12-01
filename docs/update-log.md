@@ -1,5 +1,10 @@
 # Updates
 
+## 2026-12-01
+
+- Added Cases 85–86, covering a pixel-art hillside shrine comparison and an Ascend 910C training optimization benchmark.
+- Synchronized 86 cases across all 11 language editions.
+
 ## 2026-11-30
 
 - Added Cases 83–84, covering a pixel-art diorama comparison and a four-model factory simulation benchmark.

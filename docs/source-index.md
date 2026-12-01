@@ -88,3 +88,5 @@ The source post identifies the evidence for each case. Related posts and individ
 | [Case 82](../README.md#case-82) | [Glass keyboard project with Blender](https://x.com/dragono64v/status/2126722064455451050) | [@dragono64v](https://x.com/dragono64v) | 2026-11-28 |
 | [Case 83](../README.md#case-83) | [Pixel-art diorama on two models](https://x.com/ItsmeAjayKV/status/2126896181951291868) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-11-29 |
 | [Case 84](../README.md#case-84) | [Four-model factory simulation benchmark](https://x.com/AlicanKiraz0/status/2127096004721696994) | [@AlicanKiraz0](https://x.com/AlicanKiraz0) | 2026-11-29 |
+| [Case 85](../README.md#case-85) | [Pixel-art hillside shrine comparison](https://x.com/ItsmeAjayKV/status/2127265388920799315) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-11-30 |
+| [Case 86](../README.md#case-86) | [Training optimization benchmark on Ascend 910C](https://x.com/purshow04/status/2127461327383958006) | [@purshow04](https://x.com/purshow04) | 2026-11-30 |

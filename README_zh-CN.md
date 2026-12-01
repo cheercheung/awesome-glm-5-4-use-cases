@@ -16,7 +16,7 @@
 
 ## 📊 概述
 
-- **84 精选 GLM-5.4 案例** · 包括 47 个模型比较以及 3D 场景、动画、游戏原型、骑行挑战和研究的覆盖范围。
+- **86 精选 GLM-5.4 案例** · 包括 49 个模型比较以及 3D 场景、动画、游戏原型、骑行挑战和研究的覆盖范围。
 - 每个条目都包含来源帖子、发布帐户、日期、一个实用要点和视觉证据。
 
 > [!NOTE]
@@ -115,6 +115,8 @@
 | [雪景温室微缩场景对比](#case-81) | 模型对比 | 在同一个 3D 任务中比较场景细节和输出 token 数。 | Evaluation |
 | [两款模型的像素风微缩场景对比](#case-83) | 模型对比 | 在同一个 3D 任务中比较场景布局和操作体验。 | Evaluation |
 | [四款模型的工厂仿真评测](#case-84) | 模型对比 | 用离线 HTML 仿真评估任务调度和机器人协作。 | Benchmark |
+| [像素风山坡神社对比](#case-85) | 模型对比 | 在同一个 3D 任务中比较像素风细节和夜景照明。 | Evaluation |
+| [昇腾 910C 训练优化评测](#case-86) | 模型对比 | 衡量智能体优化训练时的加速效果和模型 FLOPs 利用率。 | Benchmark |
 
 | 章节 | 用途 |
 | --- | --- |
@@ -1300,6 +1302,38 @@ Type: Benchmark | Date: 2026-11-29
 
 ---
 
+<a id="case-85"></a>
+### 案例 85: [像素风山坡神社对比](https://x.com/ItsmeAjayKV/status/2127265388920799315) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**在同一个 3D 任务中比较像素风细节和夜景照明。**
+
+作者用同一个任务对比 GLM-5.4 和 DeepSeek V4.1 Flash 1017，让两者结合像素艺术和 3D 微缩场景。作者更喜欢 GLM-5.4 的整体场景和 DeepSeek 的夜景照明，并报告 GLM-5.4 用了 101,916 个 token，DeepSeek 用了 206,686 个。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.jpg" width="520" alt="视频 1 · 像素风山坡神社对比"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-11-30
+
+---
+
+<a id="case-86"></a>
+### 案例 86: [昇腾 910C 训练优化评测](https://x.com/purshow04/status/2127461327383958006) (作者 [@purshow04](https://x.com/purshow04))
+
+**衡量智能体优化训练时的加速效果和模型 FLOPs 利用率。**
+
+ResearchBoost 团队测试了智能体在 8 个昇腾 910C 加速器上优化 LLaVA-1.5-7B 的 BF16 训练。10 小时对比中，GLM-5.4 的模型 FLOPs 利用率（MFU）为 51.9%，Gemini 4 Neon 为 56.5%。团队另行使用 ascend-opt 测试，报告 GLM-5.4 达到 59.25% MFU，较基准加速 6.84 倍。
+
+相关来源帖子 · [@XuHuang1031](https://x.com/XuHuang1031/status/2127410116060402098)
+
+<table>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-01-e1f86fd40d9a.jpg" width="520" alt="源图片 1 · 昇腾 910C 训练优化评测"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-02-36aa506b0542.jpg" width="520" alt="源图片 2 · 昇腾 910C 训练优化评测"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-03-6717ba38d4f9.jpg" width="520" alt="源图片 3 · 昇腾 910C 训练优化评测"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-04-b0fc64d06a32.jpg" width="520" alt="源图片 4 · 昇腾 910C 训练优化评测"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-05-acc0cd7415e2.jpg" width="520" alt="源图片 5 · 昇腾 910C 训练优化评测"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-06-3ab6561f52d0.jpg" width="520" alt="源图片 6 · 昇腾 910C 训练优化评测"></td></tr>
+</table>
+
+Type: Benchmark | Date: 2026-11-30
+
+---
+
 <a id="related-repositories"></a>
 ## 相关仓库
 
@@ -1310,6 +1344,6 @@ Type: Benchmark | Date: 2026-11-29
 
 感谢发布此处收集的实验的创作者和社区。
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
 
 如果案例需要信用更正或删除，请使用其源链接打开问题。

@@ -16,7 +16,7 @@
 
 ## 📊 개요
 
-- **선택된 GLM-5.4 케이스 84개** · 47가지 모델 비교와 3D 장면, 애니메이션, 게임 프로토타입, 사이클링 챌린지 및 연구에 대한 내용을 포함합니다.
+- **선택된 GLM-5.4 케이스 86개** · 49가지 모델 비교와 3D 장면, 애니메이션, 게임 프로토타입, 사이클링 챌린지 및 연구에 대한 내용을 포함합니다.
 - 각 항목에는 원본 게시물, 게시 계정, 날짜, 실용적인 내용 및 시각적 증거가 포함됩니다.
 
 > [!NOTE]
@@ -115,6 +115,8 @@
 | [눈 덮인 온실 디오라마 비교](#case-81) | 모델 비교 | 같은 3D 과제에서 장면의 세부 표현과 출력 토큰 수를 비교한다. | Evaluation |
 | [두 모델로 만든 픽셀 아트 디오라마](#case-83) | 모델 비교 | 같은 3D 과제에서 장면 배치와 조작 방식을 비교한다. | Evaluation |
 | [네 모델의 공장 시뮬레이션 벤치마크](#case-84) | 모델 비교 | 오프라인 HTML 시뮬레이션에서 작업 스케줄링과 로봇 간 협업을 평가한다. | Benchmark |
+| [픽셀 아트 언덕 신사 비교](#case-85) | 모델 비교 | 같은 3D 과제에서 픽셀 아트의 세부 표현과 야간 조명을 비교한다. | Evaluation |
+| [Ascend 910C에서의 학습 최적화 벤치마크](#case-86) | 모델 비교 | 에이전트가 학습을 최적화할 때 속도 향상과 모델 FLOPs 활용률을 측정한다. | Benchmark |
 
 | 섹션 | 용도 |
 | --- | --- |
@@ -1300,6 +1302,38 @@ Type: Benchmark | Date: 2026-11-29
 
 ---
 
+<a id="case-85"></a>
+### 사례 85: [픽셀 아트 언덕 신사 비교](https://x.com/ItsmeAjayKV/status/2127265388920799315) (제작자 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**같은 3D 과제에서 픽셀 아트의 세부 표현과 야간 조명을 비교한다.**
+
+제작자는 GLM-5.4와 DeepSeek V4.1 Flash 1017에 픽셀 아트와 3D 디오라마를 결합하는 같은 과제를 줬다. 전체 장면은 GLM-5.4를, 야간 조명은 DeepSeek를 더 높게 평가했다. 토큰 사용량은 GLM-5.4가 101,916개, DeepSeek가 206,686개였다고 밝혔다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.jpg" width="520" alt="비디오 1 · 픽셀 아트 언덕 신사 비교"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-11-30
+
+---
+
+<a id="case-86"></a>
+### 사례 86: [Ascend 910C에서의 학습 최적화 벤치마크](https://x.com/purshow04/status/2127461327383958006) (제작자 [@purshow04](https://x.com/purshow04))
+
+**에이전트가 학습을 최적화할 때 속도 향상과 모델 FLOPs 활용률을 측정한다.**
+
+ResearchBoost 팀은 Ascend 910C 가속기 8대에서 LLaVA-1.5-7B의 BF16 학습을 최적화하는 에이전트를 평가했다. 10시간 비교에서 모델 FLOPs 활용률(MFU)은 GLM-5.4가 51.9%, Gemini 4 Neon이 56.5%였다. 팀은 ascend-opt를 사용한 별도 실험에서 GLM-5.4가 MFU 59.25%와 기준 대비 6.84배의 속도 향상을 달성했다고 보고했다.
+
+관련 소스 게시물 · [@XuHuang1031](https://x.com/XuHuang1031/status/2127410116060402098)
+
+<table>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-01-e1f86fd40d9a.jpg" width="520" alt="소스 이미지 1 · Ascend 910C에서의 학습 최적화 벤치마크"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-02-36aa506b0542.jpg" width="520" alt="소스 이미지 2 · Ascend 910C에서의 학습 최적화 벤치마크"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-03-6717ba38d4f9.jpg" width="520" alt="소스 이미지 3 · Ascend 910C에서의 학습 최적화 벤치마크"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-04-b0fc64d06a32.jpg" width="520" alt="소스 이미지 4 · Ascend 910C에서의 학습 최적화 벤치마크"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-05-acc0cd7415e2.jpg" width="520" alt="소스 이미지 5 · Ascend 910C에서의 학습 최적화 벤치마크"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-06-3ab6561f52d0.jpg" width="520" alt="소스 이미지 6 · Ascend 910C에서의 학습 최적화 벤치마크"></td></tr>
+</table>
+
+Type: Benchmark | Date: 2026-11-30
+
+---
+
 <a id="related-repositories"></a>
 ## 관련 저장소
 
@@ -1310,6 +1344,6 @@ Type: Benchmark | Date: 2026-11-29
 
 여기에 수집된 실험을 게시한 제작자와 커뮤니티에 감사드립니다.
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
 
 사례에 신용 수정 또는 삭제가 필요한 경우 소스 링크를 사용하여 문제를 열어주세요.

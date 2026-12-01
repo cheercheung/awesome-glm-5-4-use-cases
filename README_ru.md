@@ -16,7 +16,7 @@
 
 ## 📊 Обзор
 
-- **84 избранных случаев GLM-5.4** · включая сравнение 47 модели и освещение 3D-сцен, анимации, прототипов игр, велосипедных задач и исследований.
+- **86 избранных случаев GLM-5.4** · включая сравнение 49 модели и освещение 3D-сцен, анимации, прототипов игр, велосипедных задач и исследований.
 - Каждая запись включает в себя исходную публикацию, учетную запись публикации, дату, один практический вывод и наглядные доказательства.
 
 > [!NOTE]
@@ -115,6 +115,8 @@
 | [Сравнение диорам с заснеженной теплицей](#case-81) | Сравнение моделей | Сравните детали сцены и число выходных токенов в одной 3D-задаче. | Evaluation |
 | [Сравнение пиксельных диорам двух моделей](#case-83) | Сравнение моделей | Сравните компоновку сцены и управление в одной 3D-задаче. | Evaluation |
 | [Тест четырёх моделей на симуляции фабрики](#case-84) | Сравнение моделей | Оцените планирование задач и координацию роботов в HTML-симуляции без подключения к сети. | Benchmark |
+| [Сравнение пиксельных диорам святилища на склоне](#case-85) | Сравнение моделей | Сравните детализацию пиксельной графики и ночное освещение в одной 3D-задаче. | Evaluation |
+| [Оценка оптимизации обучения на Ascend 910C](#case-86) | Сравнение моделей | Измерьте ускорение обучения и использование FLOPs модели при оптимизации агентом. | Benchmark |
 
 | Раздел | Назначение |
 | --- | --- |
@@ -1300,6 +1302,38 @@ Type: Benchmark | Date: 2026-11-29
 
 ---
 
+<a id="case-85"></a>
+### Пример 85: [Сравнение пиксельных диорам святилища на склоне](https://x.com/ItsmeAjayKV/status/2127265388920799315) (автор [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Сравните детализацию пиксельной графики и ночное освещение в одной 3D-задаче.**
+
+Автор дал GLM-5.4 и DeepSeek V4.1 Flash 1017 одинаковое задание: сочетать пиксельную графику и трёхмерную диораму. Ему больше понравилась общая сцена от GLM-5.4 и ночное освещение от DeepSeek. По его данным, GLM-5.4 использовал 101 916 токенов, а DeepSeek — 206 686.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.jpg" width="520" alt="Видео 1 · Сравнение пиксельных диорам святилища на склоне"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-85-01-21c038c94a15.mp4">Воспроизвести видео</a>
+
+Type: Evaluation | Date: 2026-11-30
+
+---
+
+<a id="case-86"></a>
+### Пример 86: [Оценка оптимизации обучения на Ascend 910C](https://x.com/purshow04/status/2127461327383958006) (автор [@purshow04](https://x.com/purshow04))
+
+**Измерьте ускорение обучения и использование FLOPs модели при оптимизации агентом.**
+
+Команда ResearchBoost проверила, как агенты оптимизируют обучение LLaVA-1.5-7B в BF16 на восьми ускорителях Ascend 910C. В десятичасовом сравнении утилизация FLOPs модели (MFU) составила 51,9% у GLM-5.4 и 56,5% у Gemini 4 Neon. В отдельном запуске с ascend-opt команда сообщила о 59,25% MFU и ускорении в 6,84 раза относительно базового результата для GLM-5.4.
+
+Связанные исходные сообщения · [@XuHuang1031](https://x.com/XuHuang1031/status/2127410116060402098)
+
+<table>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-01-e1f86fd40d9a.jpg" width="520" alt="Исходное изображение 1 · Оценка оптимизации обучения на Ascend 910C"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-02-36aa506b0542.jpg" width="520" alt="Исходное изображение 2 · Оценка оптимизации обучения на Ascend 910C"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-03-6717ba38d4f9.jpg" width="520" alt="Исходное изображение 3 · Оценка оптимизации обучения на Ascend 910C"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-04-b0fc64d06a32.jpg" width="520" alt="Исходное изображение 4 · Оценка оптимизации обучения на Ascend 910C"></td></tr>
+<tr><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-05-acc0cd7415e2.jpg" width="520" alt="Исходное изображение 5 · Оценка оптимизации обучения на Ascend 910C"></td><td valign="top"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-06-3ab6561f52d0.jpg" width="520" alt="Исходное изображение 6 · Оценка оптимизации обучения на Ascend 910C"></td></tr>
+</table>
+
+Type: Benchmark | Date: 2026-11-30
+
+---
+
 <a id="related-repositories"></a>
 ## Связанные репозитории
 
@@ -1310,6 +1344,6 @@ Type: Benchmark | Date: 2026-11-29
 
 Спасибо создателям и сообществам, опубликовавшим собранные здесь эксперименты.
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
 
 Если дело требует исправления или удаления кредита, откройте проблему, указав ссылку на источник.
