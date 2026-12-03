@@ -1,5 +1,10 @@
 # Updates
 
+## 2026-12-03
+
+- Added 10 cases from the final X review.
+- Synchronized 96 cases across all 11 language editions.
+
 ## 2026-12-01
 
 - Added Cases 85–86, covering a pixel-art hillside shrine comparison and an Ascend 910C training optimization benchmark.

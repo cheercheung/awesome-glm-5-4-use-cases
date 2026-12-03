@@ -16,7 +16,7 @@
 
 ## 📊 概要
 
-- **GLM-5.4ケース厳選86選** · 49 のモデルの比較と、3D シーン、アニメーション、ゲームのプロトタイプ、サイクリングの課題と研究のカバレッジが含まれます。
+- **GLM-5.4ケース厳選96選** · 57 のモデルの比較と、3D シーン、アニメーション、ゲームのプロトタイプ、サイクリングの課題と研究のカバレッジが含まれます。
 - 各エントリには、ソース投稿、投稿アカウント、日付、実用的なポイント、および視覚的証拠が含まれます。
 
 > [!NOTE]
@@ -57,6 +57,8 @@
 | [雪景色の生成に失敗しました](#case-24) | 3D・アニメーション・動画 | フォローアップ メッセージを送信すると、モデルの最初の試行でエラーが解決されるかどうかを確認します。 | Limit |
 | [赤い鳥居が連なる山頂の神社](#case-77) | 3D・アニメーション・動画 | 単一のプロンプトからインタラクティブな上昇のプロトタイプを作成します。 | Demo |
 | [Blenderを使ったガラス製キーボードの制作](#case-82) | 3D・アニメーション・動画 | 複雑な3D制作を複数のモデルエージェントで計画する。 | Demo |
+| [粘土風の海岸ジオラマ](#case-87) | 3D・アニメーション・動画 | ワンショットの3Dシーンにコマ撮り風の質感を加える。 | Demo |
+| [ボクセルで作った塔の庭園](#case-94) | 3D・アニメーション・動画 | 長い生成の後にもシーンの細部を確認する。 | Demo |
 | [ペリカンの簡単なサイクリングテスト](#case-25) | 自転車の描画テスト | 小さな視覚的なタスクを使用して、最初の結果を検査します。 | Demo |
 | [ペリカンのアニメーションで後ろ向きにペダリングする](#case-26) | 自転車の描画テスト | アニメーション内の周期的な動きの方向を検査します。 | Limit |
 | [4 回の反復を経て自転車に乗るペリカン](#case-27) | 自転車の描画テスト | 繰り返し生成が配信までの時間にどのような影響を与えるかを追跡します。 | Demo |
@@ -117,6 +119,14 @@
 | [4モデルによる工場シミュレーションのベンチマーク](#case-84) | モデル比較 | オフラインのHTMLシミュレーションで、作業の割り当てとロボット同士の連携を評価する。 | Benchmark |
 | [ピクセルアートで描いた丘の神社の比較](#case-85) | モデル比較 | 同じ3D課題で、ピクセルアートの細部と夜間照明を比べる。 | Evaluation |
 | [Ascend 910Cでの学習最適化ベンチマーク](#case-86) | モデル比較 | エージェントが学習を最適化する際の高速化率とモデルのFLOPs利用率を計測する。 | Benchmark |
+| [Qoderで山道のドリフトを比較](#case-88) | モデル比較 | 所要時間を測り、車体や地形の細部も確認する。 | Evaluation |
+| [ビー玉とドミノの連鎖反応](#case-89) | モデル比較 | 動きの再現では重力と衝突を確認する。 | Evaluation |
+| [オープンワールドのハンググライダーゲーム](#case-90) | モデル比較 | 両方の飛行操作と名所探索を試す。 | Evaluation |
+| [島のラグーンを再現するジオラマ](#case-91) | モデル比較 | 地形が指示どおりか確認し、出力トークン数を記録する。 | Evaluation |
+| [新旧GLMでスキーゲームを比較](#case-92) | モデル比較 | 人物の描画と標識の向きを確認する。 | Evaluation |
+| [ワンショットで作る3Dチーター](#case-93) | モデル比較 | 動物の動きで各部位がつながっているか確認する。 | Evaluation |
+| [Three.jsで作る川のワニ](#case-95) | モデル比較 | モデルの世代比較では実行環境を記録する。 | Evaluation |
+| [Code Arena WebDevの得点](#case-96) | モデル比較 | 同じ時点のランキングでモデルの世代を比較する。 | Benchmark |
 
 | 項目 | 内容 |
 | --- | --- |
@@ -483,6 +493,32 @@ Type: Demo | Date: 2026-11-26
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="ビデオ 1 · Blenderを使ったガラス製キーボードの制作"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">ビデオを再生する</a>
 
 Type: Demo | Date: 2026-11-28
+
+---
+
+<a id="case-87"></a>
+### 事例 87: [粘土風の海岸ジオラマ](https://x.com/ItsmeAjayKV/status/2127603348488822803) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**ワンショットの3Dシーンにコマ撮り風の質感を加える。**
+
+作者によると、画像入力、ツール呼び出し、エージェント基盤を使わず、GLM-5.4のワンショット生成に87,861トークンを要した。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.jpg" width="520" alt="ビデオ 1 · 粘土風の海岸ジオラマ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4">ビデオを再生する</a>
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-94"></a>
+### 事例 94: [ボクセルで作った塔の庭園](https://x.com/notjazii/status/2128071462351479277) (作者 [@notjazii](https://x.com/notjazii))
+
+**長い生成の後にもシーンの細部を確認する。**
+
+作者によると、GLM-5.4による庭園の生成には約90分かかり、仕上がりは要求に届かなかった。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.jpg" width="520" alt="ビデオ 1 · ボクセルで作った塔の庭園"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4">ビデオを再生する</a>
+
+Type: Demo | Date: 2026-12-02
 
 ---
 
@@ -1334,6 +1370,110 @@ Type: Benchmark | Date: 2026-11-30
 
 ---
 
+<a id="case-88"></a>
+### 事例 88: [Qoderで山道のドリフトを比較](https://x.com/sashikantsingh_/status/2127606233133883691) (作者 [@sashikantsingh_](https://x.com/sashikantsingh_))
+
+**所要時間を測り、車体や地形の細部も確認する。**
+
+作者はQoderで同じ指示を与えた。Step 5は19分、GLM-5.4は28分だった。作者はStep 5の車体を好み、GLM-5.4のタイヤの煙と斜面の質感も評価した。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.jpg" width="520" alt="ビデオ 1 · Qoderで山道のドリフトを比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-89"></a>
+### 事例 89: [ビー玉とドミノの連鎖反応](https://x.com/mikenevermiss/status/2127653511156342824) (作者 [@mikenevermiss](https://x.com/mikenevermiss))
+
+**動きの再現では重力と衝突を確認する。**
+
+作者はStep 5とGLM-5.4に同じ課題を出した。GLM-5.4ではビー玉が坂から浮き、ドミノが滑って互いにめり込んだ。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.jpg" width="520" alt="ビデオ 1 · ビー玉とドミノの連鎖反応"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-90"></a>
+### 事例 90: [オープンワールドのハンググライダーゲーム](https://x.com/Mr_Buzzoni/status/2127722538943840301) (作者 [@Mr_Buzzoni](https://x.com/Mr_Buzzoni))
+
+**両方の飛行操作と名所探索を試す。**
+
+作者は両モデルに同じ単一ファイルのThree.jsゲームを求めた。GLM-5.4は15分、Step 5は19分で、Step 5版は最初の試行で動作したと報告した。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.jpg" width="520" alt="ビデオ 1 · オープンワールドのハンググライダーゲーム"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-91"></a>
+### 事例 91: [島のラグーンを再現するジオラマ](https://x.com/ItsmeAjayKV/status/2127943011049095610) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**地形が指示どおりか確認し、出力トークン数を記録する。**
+
+どちらも画像入力、ツール呼び出し、エージェント基盤なしの一回生成。GLM-5.4は島を岸辺に置き、出力は84,038トークン。Step 5は35,074だった。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.jpg" width="520" alt="ビデオ 1 · 島のラグーンを再現するジオラマ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-92"></a>
+### 事例 92: [新旧GLMでスキーゲームを比較](https://x.com/Intelligence_ai/status/2128012416877199705) (作者 [@Intelligence_ai](https://x.com/Intelligence_ai))
+
+**人物の描画と標識の向きを確認する。**
+
+DesignArenaがGLM-5.4とGLM-5.3に同じ課題を提示した。GLM-5.4はスキー選手の全身を描いたが、標識を逆向きにした。実行時間は1.2倍、費用は1.3倍だった。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.jpg" width="520" alt="ビデオ 1 · 新旧GLMでスキーゲームを比較"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-93"></a>
+### 事例 93: [ワンショットで作る3Dチーター](https://x.com/AIMind_Ai/status/2128012653297651752) (作者 [@AIMind_Ai](https://x.com/AIMind_Ai))
+
+**動物の動きで各部位がつながっているか確認する。**
+
+作者は両モデルに同じ課題を出した。Step 5は約2分で疾走するチーターを作った。GLM-5.4では14分かかり、頭が胴体から離れ、脚が垂れ下がっていた。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.jpg" width="520" alt="ビデオ 1 · ワンショットで作る3Dチーター"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-95"></a>
+### 事例 95: [Three.jsで作る川のワニ](https://x.com/LatentOperatorX/status/2128088963038789942) (作者 [@LatentOperatorX](https://x.com/LatentOperatorX))
+
+**モデルの世代比較では実行環境を記録する。**
+
+作者は同じ課題を高推論設定で実行した。Piで動かしたGLM-5.4は28分17秒で1.64ドル、OpenCodeのGLM-5.3は57分02秒で3.75ドルだった。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.jpg" width="520" alt="ビデオ 1 · Three.jsで作る川のワニ"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4">ビデオを再生する</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-96"></a>
+### 事例 96: [Code Arena WebDevの得点](https://x.com/arena/status/2128166903113978057) (作者 [@arena](https://x.com/arena))
+
+**同じ時点のランキングでモデルの世代を比較する。**
+
+ArenaのWebDevでGLM-5.4（Max）は1,692点、GLM-5.3（Max）は1,623点。課題あたりの費用中央値はいずれも1.41ドルだった。
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-96-01-8a1c8bb69441.png" width="520" alt="ソース画像 1 · Code Arena WebDevの得点">
+
+Type: Benchmark | Date: 2026-12-02
+
+---
+
 <a id="related-repositories"></a>
 ## 関連リポジトリ
 
@@ -1344,6 +1484,6 @@ Type: Benchmark | Date: 2026-11-30
 
 ここに集められた実験を公開したクリエイターとコミュニティに感謝します。
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04), [@sashikantsingh_](https://x.com/sashikantsingh_), [@mikenevermiss](https://x.com/mikenevermiss), [@Mr_Buzzoni](https://x.com/Mr_Buzzoni), [@Intelligence_ai](https://x.com/Intelligence_ai), [@AIMind_Ai](https://x.com/AIMind_Ai), [@arena](https://x.com/arena)
 
 出典の訂正や掲載の取り下げをご希望の場合は、元の投稿へのリンクを添えて Issue を作成してください。

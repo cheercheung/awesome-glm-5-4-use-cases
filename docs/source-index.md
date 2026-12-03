@@ -90,3 +90,13 @@ The source post identifies the evidence for each case. Related posts and individ
 | [Case 84](../README.md#case-84) | [Four-model factory simulation benchmark](https://x.com/AlicanKiraz0/status/2127096004721696994) | [@AlicanKiraz0](https://x.com/AlicanKiraz0) | 2026-11-29 |
 | [Case 85](../README.md#case-85) | [Pixel-art hillside shrine comparison](https://x.com/ItsmeAjayKV/status/2127265388920799315) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-11-30 |
 | [Case 86](../README.md#case-86) | [Training optimization benchmark on Ascend 910C](https://x.com/purshow04/status/2127461327383958006) | [@purshow04](https://x.com/purshow04) | 2026-11-30 |
+| [Case 87](../README.md#case-87) | [Clay-style coastal diorama](https://x.com/ItsmeAjayKV/status/2127603348488822803) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-12-01 |
+| [Case 88](../README.md#case-88) | [Mountain drift scene in Qoder](https://x.com/sashikantsingh_/status/2127606233133883691) | [@sashikantsingh_](https://x.com/sashikantsingh_) | 2026-12-01 |
+| [Case 89](../README.md#case-89) | [Marble and domino chain reaction](https://x.com/mikenevermiss/status/2127653511156342824) | [@mikenevermiss](https://x.com/mikenevermiss) | 2026-12-01 |
+| [Case 90](../README.md#case-90) | [Open-world hang glider game](https://x.com/Mr_Buzzoni/status/2127722538943840301) | [@Mr_Buzzoni](https://x.com/Mr_Buzzoni) | 2026-12-01 |
+| [Case 91](../README.md#case-91) | [Island lagoon diorama comparison](https://x.com/ItsmeAjayKV/status/2127943011049095610) | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) | 2026-12-02 |
+| [Case 92](../README.md#case-92) | [Skiing game across two GLM versions](https://x.com/Intelligence_ai/status/2128012416877199705) | [@Intelligence_ai](https://x.com/Intelligence_ai) | 2026-12-02 |
+| [Case 93](../README.md#case-93) | [One-shot 3D cheetah comparison](https://x.com/AIMind_Ai/status/2128012653297651752) | [@AIMind_Ai](https://x.com/AIMind_Ai) | 2026-12-02 |
+| [Case 94](../README.md#case-94) | [Voxel pagoda garden](https://x.com/notjazii/status/2128071462351479277) | [@notjazii](https://x.com/notjazii) | 2026-12-02 |
+| [Case 95](../README.md#case-95) | [Three.js crocodile river scene](https://x.com/LatentOperatorX/status/2128088963038789942) | [@LatentOperatorX](https://x.com/LatentOperatorX) | 2026-12-02 |
+| [Case 96](../README.md#case-96) | [Code Arena WebDev scores](https://x.com/arena/status/2128166903113978057) | [@arena](https://x.com/arena) | 2026-12-02 |

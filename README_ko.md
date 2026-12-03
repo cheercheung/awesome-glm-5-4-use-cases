@@ -16,7 +16,7 @@
 
 ## 📊 개요
 
-- **선택된 GLM-5.4 케이스 86개** · 49가지 모델 비교와 3D 장면, 애니메이션, 게임 프로토타입, 사이클링 챌린지 및 연구에 대한 내용을 포함합니다.
+- **선택된 GLM-5.4 케이스 96개** · 57가지 모델 비교와 3D 장면, 애니메이션, 게임 프로토타입, 사이클링 챌린지 및 연구에 대한 내용을 포함합니다.
 - 각 항목에는 원본 게시물, 게시 계정, 날짜, 실용적인 내용 및 시각적 증거가 포함됩니다.
 
 > [!NOTE]
@@ -57,6 +57,8 @@
 | [설경 생성 실패](#case-24) | 3D, 애니메이션 및 영상 | 후속 메시지를 보내면 모델의 첫 번째 시도에서 오류가 해결되는지 확인합니다. | Limit |
 | [붉은 도리이가 이어지는 산 정상의 신사](#case-77) | 3D, 애니메이션 및 영상 | 단일 프롬프트에서 대화형 상승을 프로토타입합니다. | Demo |
 | [Blender를 활용한 유리 키보드 프로젝트](#case-82) | 3D, 애니메이션 및 영상 | 여러 모델 에이전트와 함께 복잡한 3D 작업을 계획한다. | Demo |
+| [점토 질감의 해안 디오라마](#case-87) | 3D, 애니메이션 및 영상 | 한 번의 3D 생성으로 스톱 모션 질감을 구현해 본다. | Demo |
+| [복셀 탑 정원](#case-94) | 3D, 애니메이션 및 영상 | 오래 걸린 생성에서도 장면의 세부 표현을 확인한다. | Demo |
 | [빠른 펠리칸 사이클링 테스트](#case-25) | 자전거 테스트 | 작은 시각적 작업을 사용하여 첫 번째 결과를 검사합니다. | Demo |
 | [펠리칸 애니메이션의 뒤로 페달링](#case-26) | 자전거 테스트 | 애니메이션에서 순환 동작의 방향을 검사합니다. | Limit |
 | [4번의 반복 후 자전거를 타는 펠리컨](#case-27) | 자전거 테스트 | 반복되는 생성이 배송 시간에 어떤 영향을 미치는지 추적합니다. | Demo |
@@ -117,6 +119,14 @@
 | [네 모델의 공장 시뮬레이션 벤치마크](#case-84) | 모델 비교 | 오프라인 HTML 시뮬레이션에서 작업 스케줄링과 로봇 간 협업을 평가한다. | Benchmark |
 | [픽셀 아트 언덕 신사 비교](#case-85) | 모델 비교 | 같은 3D 과제에서 픽셀 아트의 세부 표현과 야간 조명을 비교한다. | Evaluation |
 | [Ascend 910C에서의 학습 최적화 벤치마크](#case-86) | 모델 비교 | 에이전트가 학습을 최적화할 때 속도 향상과 모델 FLOPs 활용률을 측정한다. | Benchmark |
+| [Qoder 산길 드리프트 비교](#case-88) | 모델 비교 | 생성 시간과 차량 및 지형의 세부 표현을 살핀다. | Evaluation |
+| [구슬과 도미노 연쇄 반응](#case-89) | 모델 비교 | 움직임을 평가할 때 중력과 충돌을 확인한다. | Evaluation |
+| [오픈 월드 행글라이더 게임](#case-90) | 모델 비교 | 두 결과에서 비행 조작과 랜드마크 탐색을 시험한다. | Evaluation |
+| [섬과 석호 디오라마 비교](#case-91) | 모델 비교 | 요청한 지형과 출력 토큰 수를 확인한다. | Evaluation |
+| [두 GLM 버전으로 스키 게임 비교](#case-92) | 모델 비교 | 캐릭터의 형태와 표지판 방향을 확인한다. | Evaluation |
+| [한 번에 생성한 3D 치타 비교](#case-93) | 모델 비교 | 캐릭터가 움직일 때 신체 부위가 연결돼 있는지 본다. | Evaluation |
+| [Three.js 강물 속 악어 장면](#case-95) | 모델 비교 | 모델 버전을 비교할 때 에이전트 실행 환경을 기록한다. | Evaluation |
+| [Code Arena WebDev 점수](#case-96) | 모델 비교 | 같은 순위표 시점에서 세대별 모델을 비교한다. | Benchmark |
 
 | 섹션 | 용도 |
 | --- | --- |
@@ -483,6 +493,32 @@ Type: Demo | Date: 2026-11-26
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="비디오 1 · Blender를 활용한 유리 키보드 프로젝트"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">비디오 재생</a>
 
 Type: Demo | Date: 2026-11-28
+
+---
+
+<a id="case-87"></a>
+### 사례 87: [점토 질감의 해안 디오라마](https://x.com/ItsmeAjayKV/status/2127603348488822803) (제작자 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**한 번의 3D 생성으로 스톱 모션 질감을 구현해 본다.**
+
+제작자는 시각 입력, 도구 호출, 에이전트 실행 환경 없이 GLM-5.4로 한 번에 생성했으며 87,861토큰을 썼다고 밝혔다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.jpg" width="520" alt="비디오 1 · 점토 질감의 해안 디오라마"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4">비디오 재생</a>
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-94"></a>
+### 사례 94: [복셀 탑 정원](https://x.com/notjazii/status/2128071462351479277) (제작자 [@notjazii](https://x.com/notjazii))
+
+**오래 걸린 생성에서도 장면의 세부 표현을 확인한다.**
+
+제작자는 GLM-5.4로 정원을 만드는 데 약 90분이 걸렸고 결과가 의도에 미치지 못했다고 밝혔다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.jpg" width="520" alt="비디오 1 · 복셀 탑 정원"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4">비디오 재생</a>
+
+Type: Demo | Date: 2026-12-02
 
 ---
 
@@ -1334,6 +1370,110 @@ Type: Benchmark | Date: 2026-11-30
 
 ---
 
+<a id="case-88"></a>
+### 사례 88: [Qoder 산길 드리프트 비교](https://x.com/sashikantsingh_/status/2127606233133883691) (제작자 [@sashikantsingh_](https://x.com/sashikantsingh_))
+
+**생성 시간과 차량 및 지형의 세부 표현을 살핀다.**
+
+제작자는 Qoder에서 같은 프롬프트를 사용했다. Step 5는 19분, GLM-5.4는 28분이 걸렸다. 제작자는 Step 5의 차량 표현을 선호했고 GLM-5.4의 타이어 연기와 산비탈 질감을 언급했다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.jpg" width="520" alt="비디오 1 · Qoder 산길 드리프트 비교"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-89"></a>
+### 사례 89: [구슬과 도미노 연쇄 반응](https://x.com/mikenevermiss/status/2127653511156342824) (제작자 [@mikenevermiss](https://x.com/mikenevermiss))
+
+**움직임을 평가할 때 중력과 충돌을 확인한다.**
+
+제작자는 Step 5와 GLM-5.4에 같은 과제를 줬다. GLM-5.4 결과에서는 구슬이 경사로에서 떠올랐고 도미노가 미끄러지며 서로 겹쳤다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.jpg" width="520" alt="비디오 1 · 구슬과 도미노 연쇄 반응"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-90"></a>
+### 사례 90: [오픈 월드 행글라이더 게임](https://x.com/Mr_Buzzoni/status/2127722538943840301) (제작자 [@Mr_Buzzoni](https://x.com/Mr_Buzzoni))
+
+**두 결과에서 비행 조작과 랜드마크 탐색을 시험한다.**
+
+제작자는 같은 단일 파일 Three.js 게임을 요청했다. GLM-5.4는 15분, Step 5는 19분이 걸렸으며 Step 5 결과는 첫 시도에 작동했다고 보고했다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.jpg" width="520" alt="비디오 1 · 오픈 월드 행글라이더 게임"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-91"></a>
+### 사례 91: [섬과 석호 디오라마 비교](https://x.com/ItsmeAjayKV/status/2127943011049095610) (제작자 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**요청한 지형과 출력 토큰 수를 확인한다.**
+
+제작자는 시각 입력, 도구 호출, 에이전트 실행 환경 없이 한 번씩 생성했다. GLM-5.4는 섬을 해변에 배치했고 84,038토큰, Step 5는 35,074토큰을 출력했다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.jpg" width="520" alt="비디오 1 · 섬과 석호 디오라마 비교"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-92"></a>
+### 사례 92: [두 GLM 버전으로 스키 게임 비교](https://x.com/Intelligence_ai/status/2128012416877199705) (제작자 [@Intelligence_ai](https://x.com/Intelligence_ai))
+
+**캐릭터의 형태와 표지판 방향을 확인한다.**
+
+DesignArena는 GLM-5.4와 GLM-5.3에 같은 과제를 줬다. GLM-5.4는 스키어 전체를 그렸지만 표지 방향을 뒤집었다. 시간은 1.2배, 비용은 1.3배였다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.jpg" width="520" alt="비디오 1 · 두 GLM 버전으로 스키 게임 비교"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-93"></a>
+### 사례 93: [한 번에 생성한 3D 치타 비교](https://x.com/AIMind_Ai/status/2128012653297651752) (제작자 [@AIMind_Ai](https://x.com/AIMind_Ai))
+
+**캐릭터가 움직일 때 신체 부위가 연결돼 있는지 본다.**
+
+같은 과제에서 Step 5는 약 2분 만에 달리는 치타를 만들었다. GLM-5.4는 14분이 걸렸고 치타의 머리가 떨어져 있고 다리가 늘어졌다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.jpg" width="520" alt="비디오 1 · 한 번에 생성한 3D 치타 비교"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-95"></a>
+### 사례 95: [Three.js 강물 속 악어 장면](https://x.com/LatentOperatorX/status/2128088963038789942) (제작자 [@LatentOperatorX](https://x.com/LatentOperatorX))
+
+**모델 버전을 비교할 때 에이전트 실행 환경을 기록한다.**
+
+제작자는 같은 과제를 높은 추론 설정으로 실행했다. Pi에서 GLM-5.4는 28분 17초에 1.64달러, OpenCode에서 GLM-5.3은 57분 02초에 3.75달러가 들었다.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.jpg" width="520" alt="비디오 1 · Three.js 강물 속 악어 장면"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4">비디오 재생</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-96"></a>
+### 사례 96: [Code Arena WebDev 점수](https://x.com/arena/status/2128166903113978057) (제작자 [@arena](https://x.com/arena))
+
+**같은 순위표 시점에서 세대별 모델을 비교한다.**
+
+Arena WebDev에서 GLM-5.4(Max)는 1,692점, GLM-5.3(Max)는 1,623점이었다. 과제당 비용 중앙값은 두 모델 모두 1.41달러였다.
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-96-01-8a1c8bb69441.png" width="520" alt="소스 이미지 1 · Code Arena WebDev 점수">
+
+Type: Benchmark | Date: 2026-12-02
+
+---
+
 <a id="related-repositories"></a>
 ## 관련 저장소
 
@@ -1344,6 +1484,6 @@ Type: Benchmark | Date: 2026-11-30
 
 여기에 수집된 실험을 게시한 제작자와 커뮤니티에 감사드립니다.
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04), [@sashikantsingh_](https://x.com/sashikantsingh_), [@mikenevermiss](https://x.com/mikenevermiss), [@Mr_Buzzoni](https://x.com/Mr_Buzzoni), [@Intelligence_ai](https://x.com/Intelligence_ai), [@AIMind_Ai](https://x.com/AIMind_Ai), [@arena](https://x.com/arena)
 
 사례에 신용 수정 또는 삭제가 필요한 경우 소스 링크를 사용하여 문제를 열어주세요.

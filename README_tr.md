@@ -16,7 +16,7 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 
 ## 📊 Genel Bakış
 
-- **86 seçilmiş GLM-5.4 vakası** · 49 model karşılaştırması ve 3 boyutlu sahnelerin kapsamı, animasyon, oyun prototipleri, bisiklet mücadeleleri ve araştırmalar dahil.
+- **96 seçilmiş GLM-5.4 vakası** · 57 model karşılaştırması ve 3 boyutlu sahnelerin kapsamı, animasyon, oyun prototipleri, bisiklet mücadeleleri ve araştırmalar dahil.
 - Her giriş bir kaynak gönderi, gönderi hesabı, tarih, pratik bir çıkarım ve görsel kanıt içerir.
 
 > [!NOTE]
@@ -57,6 +57,8 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 | [Kar sahnesi oluşturma hatası](#case-24) | 3B, Animasyon ve Video | Takip mesajları göndermenin modelin ilk denemesinde hatayı çözüp çözmediğini kontrol edin. | Limit |
 | [Kırmızı torii kapılarının sıralandığı dağ tapınağı](#case-77) | 3B, Animasyon ve Video | Tek bir komutla etkileşimli bir tırmanışın prototipini yapın. | Demo |
 | [Blender ile cam klavye projesi](#case-82) | 3B, Animasyon ve Video | Karmaşık bir 3B projeyi modeli kullanan bir ajan ekibiyle planla. | Demo |
+| [Kil görünümlü kıyı dioraması](#case-87) | 3B, Animasyon ve Video | Tek seferlik 3B üretimde kare kare animasyon görünümünü deneyin. | Demo |
+| [Voksel pagoda bahçesi](#case-94) | 3B, Animasyon ve Video | Uzun bir üretimden sonra sahnenin ayrıntılarını inceleyin. | Demo |
 | [Hızlı bir pelikan bisiklet testi](#case-25) | Bisiklet Testleri | İlk sonucu incelemek için küçük bir görsel görev kullanın. | Demo |
 | [Pelikan animasyonunda geriye doğru pedal çevirmek](#case-26) | Bisiklet Testleri | Bir animasyonda döngüsel hareketin yönünü inceleyin. | Limit |
 | [Pelikan dört tekrardan sonra bisiklete biniyor](#case-27) | Bisiklet Testleri | Tekrarlanan üretimin teslimat süresini nasıl etkilediğini izleyin. | Demo |
@@ -117,6 +119,14 @@ Projelere göreve göre göz atın, bağlam için orijinal gönderileri takip ed
 | [Dört modelle fabrika simülasyonu testi](#case-84) | Model Karşılaştırması | Çevrimdışı bir HTML simülasyonunda iş çizelgelemesini ve robot koordinasyonunu değerlendir. | Benchmark |
 | [Yamaçtaki tapınağın piksel sanatı karşılaştırması](#case-85) | Model Karşılaştırması | Aynı 3B görevde piksel sanatı ayrıntılarını ve gece aydınlatmasını karşılaştır. | Evaluation |
 | [Ascend 910C üzerinde eğitim optimizasyonu testi](#case-86) | Model Karşılaştırması | Bir ajan eğitimi optimize ederken hızlanmayı ve modelin FLOPs kullanımını ölç. | Benchmark |
+| [Qoder ile dağ yolunda drift](#case-88) | Model Karşılaştırması | Süreyi kaydedin, araç ve arazi ayrıntılarını inceleyin. | Evaluation |
+| [Bilye ve dominoyla zincirleme tepki](#case-89) | Model Karşılaştırması | Hareketi değerlendirirken yer çekimini ve çarpışmaları kontrol edin. | Evaluation |
+| [Açık dünya yelken kanat oyunu](#case-90) | Model Karşılaştırması | Her iki sürümde uçuş denetimlerini ve keşfi deneyin. | Evaluation |
+| [Adalı lagün dioramaları](#case-91) | Model Karşılaştırması | İstenen arazi biçimini ve çıktı token sayısını kontrol edin. | Evaluation |
+| [İki GLM sürümüyle kayak oyunu](#case-92) | Model Karşılaştırması | Karakter çizimini ve tabelaların yönünü kontrol edin. | Evaluation |
+| [Tek denemede 3B çita karşılaştırması](#case-93) | Model Karşılaştırması | Hareket sırasında gövdenin parçalarının bağlantısını kontrol edin. | Evaluation |
+| [Three.js ile nehirde timsah sahnesi](#case-95) | Model Karşılaştırması | Sürüm karşılaştırmalarında ajan ortamını kaydedin. | Evaluation |
+| [Code Arena WebDev puanları](#case-96) | Model Karşılaştırması | Sürümleri aynı sıralama anındaki verilerle karşılaştırın. | Benchmark |
 
 | Bölüm | Amaç |
 | --- | --- |
@@ -483,6 +493,32 @@ Type: Demo | Date: 2026-11-26
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="video 1 · Blender ile cam klavye projesi"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">Videoyu oynat</a>
 
 Type: Demo | Date: 2026-11-28
+
+---
+
+<a id="case-87"></a>
+### Örnek 87: [Kil görünümlü kıyı dioraması](https://x.com/ItsmeAjayKV/status/2127603348488822803) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Tek seferlik 3B üretimde kare kare animasyon görünümünü deneyin.**
+
+Üretici, görsel girdi, araç çağrısı veya ajan ortamı olmadan GLM-5.4 ile 87.861 token kullandığını bildirdi.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.jpg" width="520" alt="video 1 · Kil görünümlü kıyı dioraması"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4">Videoyu oynat</a>
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-94"></a>
+### Örnek 94: [Voksel pagoda bahçesi](https://x.com/notjazii/status/2128071462351479277) (yazan [@notjazii](https://x.com/notjazii))
+
+**Uzun bir üretimden sonra sahnenin ayrıntılarını inceleyin.**
+
+Üretici GLM-5.4 ile bahçenin yaklaşık 90 dakika sürdüğünü ve sonucun istenen tasarıma ulaşmadığını belirtti.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.jpg" width="520" alt="video 1 · Voksel pagoda bahçesi"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4">Videoyu oynat</a>
+
+Type: Demo | Date: 2026-12-02
 
 ---
 
@@ -1334,6 +1370,110 @@ Type: Benchmark | Date: 2026-11-30
 
 ---
 
+<a id="case-88"></a>
+### Örnek 88: [Qoder ile dağ yolunda drift](https://x.com/sashikantsingh_/status/2127606233133883691) (yazan [@sashikantsingh_](https://x.com/sashikantsingh_))
+
+**Süreyi kaydedin, araç ve arazi ayrıntılarını inceleyin.**
+
+Üretici Qoder'da aynı istemi kullandı. Step 5 19 dakika, GLM-5.4 28 dakika sürdü. Step 5'in araç ayrıntılarını tercih etti ve GLM-5.4'ün lastik dumanıyla yamaç dokusuna dikkat çekti.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.jpg" width="520" alt="video 1 · Qoder ile dağ yolunda drift"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-89"></a>
+### Örnek 89: [Bilye ve dominoyla zincirleme tepki](https://x.com/mikenevermiss/status/2127653511156342824) (yazan [@mikenevermiss](https://x.com/mikenevermiss))
+
+**Hareketi değerlendirirken yer çekimini ve çarpışmaları kontrol edin.**
+
+Üretici Step 5 ve GLM-5.4'e aynı görevi verdi. GLM-5.4'ün bilyesi rampadan havalandı, domino taşları kayıp iç içe geçti.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.jpg" width="520" alt="video 1 · Bilye ve dominoyla zincirleme tepki"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-90"></a>
+### Örnek 90: [Açık dünya yelken kanat oyunu](https://x.com/Mr_Buzzoni/status/2127722538943840301) (yazan [@Mr_Buzzoni](https://x.com/Mr_Buzzoni))
+
+**Her iki sürümde uçuş denetimlerini ve keşfi deneyin.**
+
+İki modelden de tek dosyalık aynı Three.js oyunu istendi. Üretici GLM-5.4 için 15, Step 5 için 19 dakika bildirdi. Step 5 sürümü ilk denemede çalıştı.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.jpg" width="520" alt="video 1 · Açık dünya yelken kanat oyunu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-91"></a>
+### Örnek 91: [Adalı lagün dioramaları](https://x.com/ItsmeAjayKV/status/2127943011049095610) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**İstenen arazi biçimini ve çıktı token sayısını kontrol edin.**
+
+Her model görsel girdi, araç çağrısı veya ajan ortamı olmadan bir kez çalıştırıldı. GLM-5.4 adayı kıyıya koyup 84.038 token üretti. Step 5 35.074 token üretti.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.jpg" width="520" alt="video 1 · Adalı lagün dioramaları"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-92"></a>
+### Örnek 92: [İki GLM sürümüyle kayak oyunu](https://x.com/Intelligence_ai/status/2128012416877199705) (yazan [@Intelligence_ai](https://x.com/Intelligence_ai))
+
+**Karakter çizimini ve tabelaların yönünü kontrol edin.**
+
+DesignArena, GLM-5.4 ve GLM-5.3'e aynı görevi verdi. GLM-5.4 kayakçıyı tam çizdi, ancak tabelaları ters çevirdi. GLM-5.3'e göre süre 1,2 kat, maliyet 1,3 kattı.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.jpg" width="520" alt="video 1 · İki GLM sürümüyle kayak oyunu"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-93"></a>
+### Örnek 93: [Tek denemede 3B çita karşılaştırması](https://x.com/AIMind_Ai/status/2128012653297651752) (yazan [@AIMind_Ai](https://x.com/AIMind_Ai))
+
+**Hareket sırasında gövdenin parçalarının bağlantısını kontrol edin.**
+
+Aynı görevde Step 5 yaklaşık 2 dakikada koşan çita üretti. GLM-5.4 14 dakika sürdü ve baş gövdeden ayrılırken bacaklar aşağı sarktı.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.jpg" width="520" alt="video 1 · Tek denemede 3B çita karşılaştırması"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-95"></a>
+### Örnek 95: [Three.js ile nehirde timsah sahnesi](https://x.com/LatentOperatorX/status/2128088963038789942) (yazan [@LatentOperatorX](https://x.com/LatentOperatorX))
+
+**Sürüm karşılaştırmalarında ajan ortamını kaydedin.**
+
+Üretici aynı görevi yüksek çaba ayarında verdi. Pi'deki GLM-5.4 28 dk 17 sn ve 1,64 ABD doları, OpenCode'daki GLM-5.3 57 dk 02 sn ve 3,75 ABD doları gerektirdi.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.jpg" width="520" alt="video 1 · Three.js ile nehirde timsah sahnesi"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4">Videoyu oynat</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-96"></a>
+### Örnek 96: [Code Arena WebDev puanları](https://x.com/arena/status/2128166903113978057) (yazan [@arena](https://x.com/arena))
+
+**Sürümleri aynı sıralama anındaki verilerle karşılaştırın.**
+
+Arena, GLM-5.4 (Max) için 1.692, GLM-5.3 (Max) için 1.623 puan bildirdi. İkisinin de görev başına medyan maliyeti 1,41 ABD dolarıydı.
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-96-01-8a1c8bb69441.png" width="520" alt="Kaynak resim 1 · Code Arena WebDev puanları">
+
+Type: Benchmark | Date: 2026-12-02
+
+---
+
 <a id="related-repositories"></a>
 ## İlgili Depolar
 
@@ -1344,6 +1484,6 @@ Type: Benchmark | Date: 2026-11-30
 
 Burada toplanan deneyleri yayınlayan yaratıcılara ve topluluklara teşekkür ederiz.
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04), [@sashikantsingh_](https://x.com/sashikantsingh_), [@mikenevermiss](https://x.com/mikenevermiss), [@Mr_Buzzoni](https://x.com/Mr_Buzzoni), [@Intelligence_ai](https://x.com/Intelligence_ai), [@AIMind_Ai](https://x.com/AIMind_Ai), [@arena](https://x.com/arena)
 
 Bir vakanın kredi düzeltmesi veya kaldırılması gerekiyorsa lütfen kaynak bağlantısıyla bir sorun açın.

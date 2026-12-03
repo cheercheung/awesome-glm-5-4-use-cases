@@ -16,7 +16,7 @@
 
 ## 📊 概述
 
-- **86 精选 GLM-5.4 案例** · 包括 49 个模型比较以及 3D 场景、动画、游戏原型、骑行挑战和研究的覆盖范围。
+- **96 精选 GLM-5.4 案例** · 包括 57 个模型比较以及 3D 场景、动画、游戏原型、骑行挑战和研究的覆盖范围。
 - 每个条目都包含来源帖子、发布帐户、日期、一个实用要点和视觉证据。
 
 > [!NOTE]
@@ -57,6 +57,8 @@
 | [雪景首次生成报错](#case-24) | 3D、动画与视频 | 检查后续对话能否修复首次生成的错误。 | Limit |
 | [赤色鸟居通往山顶神社](#case-77) | 3D、动画与视频 | 用一条提示词构建可交互的登山场景。 | Demo |
 | [借助 Blender 制作玻璃键盘](#case-82) | 3D、动画与视频 | 组织多个模型智能体，规划复杂的 3D 制作。 | Demo |
+| [黏土风海岸微缩场景](#case-87) | 3D、动画与视频 | 尝试一次生成带定格动画质感的 3D 场景。 | Demo |
+| [体素宝塔花园](#case-94) | 3D、动画与视频 | 生成耗时较长时，仍要检查场景细节。 | Demo |
 | [鹈鹕骑车快速测试](#case-25) | 自行车测试 | 用一个小型视觉任务检查初次输出。 | Demo |
 | [骑车鹈鹕反向踩踏](#case-26) | 自行车测试 | 检查动画里循环动作的方向。 | Limit |
 | [四轮迭代的鹈鹕骑车动画](#case-27) | 自行车测试 | 记录多轮生成对交付耗时的影响。 | Demo |
@@ -117,6 +119,14 @@
 | [四款模型的工厂仿真评测](#case-84) | 模型对比 | 用离线 HTML 仿真评估任务调度和机器人协作。 | Benchmark |
 | [像素风山坡神社对比](#case-85) | 模型对比 | 在同一个 3D 任务中比较像素风细节和夜景照明。 | Evaluation |
 | [昇腾 910C 训练优化评测](#case-86) | 模型对比 | 衡量智能体优化训练时的加速效果和模型 FLOPs 利用率。 | Benchmark |
+| [Qoder 山路漂移对照](#case-88) | 模型对比 | 记录生成耗时，同时检查车辆细节与地形。 | Evaluation |
+| [弹珠与多米诺骨牌连锁反应](#case-89) | 模型对比 | 评估物体运动时，检查重力和碰撞表现。 | Evaluation |
+| [开放世界悬挂式滑翔游戏](#case-90) | 模型对比 | 分别测试两个版本的飞行操控与地标探索。 | Evaluation |
+| [海岛潟湖微缩场景对比](#case-91) | 模型对比 | 检查生成的地貌是否符合要求，并记录输出 token 数。 | Evaluation |
+| [两代 GLM 的滑雪游戏对比](#case-92) | 模型对比 | 检查角色是否绘制完整，以及路牌方向是否正确。 | Evaluation |
+| [一次生成 3D 猎豹对比](#case-93) | 模型对比 | 检查角色运动时各部位是否连在一起。 | Evaluation |
+| [Three.js 河中鳄鱼场景](#case-95) | 模型对比 | 比较模型版本时，记录智能体运行框架。 | Evaluation |
+| [Code Arena WebDev 得分对照](#case-96) | 模型对比 | 在同一次榜单更新中比较两代模型。 | Benchmark |
 
 | 章节 | 用途 |
 | --- | --- |
@@ -483,6 +493,32 @@ Type: Demo | Date: 2026-11-26
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="视频 1 · 借助 Blender 制作玻璃键盘"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">播放视频</a>
 
 Type: Demo | Date: 2026-11-28
+
+---
+
+<a id="case-87"></a>
+### 案例 87: [黏土风海岸微缩场景](https://x.com/ItsmeAjayKV/status/2127603348488822803) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**尝试一次生成带定格动画质感的 3D 场景。**
+
+作者未提供视觉输入、调用工具或使用智能体框架。按作者记录，GLM-5.4 这次生成用了 87,861 个 token。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.jpg" width="520" alt="视频 1 · 黏土风海岸微缩场景"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4">播放视频</a>
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-94"></a>
+### 案例 94: [体素宝塔花园](https://x.com/notjazii/status/2128071462351479277) (作者 [@notjazii](https://x.com/notjazii))
+
+**生成耗时较长时，仍要检查场景细节。**
+
+作者记录 GLM-5.4 用了约 90 分钟生成花园，并认为结果与目标设计仍有差距。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.jpg" width="520" alt="视频 1 · 体素宝塔花园"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4">播放视频</a>
+
+Type: Demo | Date: 2026-12-02
 
 ---
 
@@ -1334,6 +1370,110 @@ Type: Benchmark | Date: 2026-11-30
 
 ---
 
+<a id="case-88"></a>
+### 案例 88: [Qoder 山路漂移对照](https://x.com/sashikantsingh_/status/2127606233133883691) (作者 [@sashikantsingh_](https://x.com/sashikantsingh_))
+
+**记录生成耗时，同时检查车辆细节与地形。**
+
+作者在 Qoder 中用同一提示测试。Step 5 用时 19 分钟，GLM-5.4 用时 28 分钟。作者更喜欢 Step 5 的车辆细节，也留意到 GLM-5.4 的轮胎烟雾和山坡纹理。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.jpg" width="520" alt="视频 1 · Qoder 山路漂移对照"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-89"></a>
+### 案例 89: [弹珠与多米诺骨牌连锁反应](https://x.com/mikenevermiss/status/2127653511156342824) (作者 [@mikenevermiss](https://x.com/mikenevermiss))
+
+**评估物体运动时，检查重力和碰撞表现。**
+
+作者为 Step 5 和 GLM-5.4 布置了同一个任务。GLM-5.4 的弹珠浮离了坡道，多米诺骨牌出现滑动和穿模。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.jpg" width="520" alt="视频 1 · 弹珠与多米诺骨牌连锁反应"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-90"></a>
+### 案例 90: [开放世界悬挂式滑翔游戏](https://x.com/Mr_Buzzoni/status/2127722538943840301) (作者 [@Mr_Buzzoni](https://x.com/Mr_Buzzoni))
+
+**分别测试两个版本的飞行操控与地标探索。**
+
+作者让两款模型完成同一个单文件 Three.js 游戏。作者记录 GLM-5.4 用时 15 分钟，Step 5 用时 19 分钟，后者首次运行即成功。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.jpg" width="520" alt="视频 1 · 开放世界悬挂式滑翔游戏"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-91"></a>
+### 案例 91: [海岛潟湖微缩场景对比](https://x.com/ItsmeAjayKV/status/2127943011049095610) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**检查生成的地貌是否符合要求，并记录输出 token 数。**
+
+两次测试均为一次生成，未使用视觉输入、工具调用或智能体框架。GLM-5.4 把岛放在岸边，输出了 84,038 个 token。Step 5 输出了 35,074 个。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.jpg" width="520" alt="视频 1 · 海岛潟湖微缩场景对比"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-92"></a>
+### 案例 92: [两代 GLM 的滑雪游戏对比](https://x.com/Intelligence_ai/status/2128012416877199705) (作者 [@Intelligence_ai](https://x.com/Intelligence_ai))
+
+**检查角色是否绘制完整，以及路牌方向是否正确。**
+
+DesignArena 用同一个任务测试 GLM-5.4 和 GLM-5.3。GLM-5.4 绘制了完整的滑雪者，但把路牌方向做反了。本次用时和成本分别是 5.3 的 1.2 倍和 1.3 倍。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.jpg" width="520" alt="视频 1 · 两代 GLM 的滑雪游戏对比"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-93"></a>
+### 案例 93: [一次生成 3D 猎豹对比](https://x.com/AIMind_Ai/status/2128012653297651752) (作者 [@AIMind_Ai](https://x.com/AIMind_Ai))
+
+**检查角色运动时各部位是否连在一起。**
+
+作者给两款模型相同的任务。Step 5 约两分钟生成了奔跑的猎豹。GLM-5.4 用时 14 分钟，猎豹的头部脱离身体，腿部悬垂。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.jpg" width="520" alt="视频 1 · 一次生成 3D 猎豹对比"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-95"></a>
+### 案例 95: [Three.js 河中鳄鱼场景](https://x.com/LatentOperatorX/status/2128088963038789942) (作者 [@LatentOperatorX](https://x.com/LatentOperatorX))
+
+**比较模型版本时，记录智能体运行框架。**
+
+作者用高推理档执行同一个任务。Pi 中的 GLM-5.4 用时 28 分 17 秒，花费 1.64 美元。OpenCode 中的 GLM-5.3 用时 57 分 02 秒，花费 3.75 美元。
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.jpg" width="520" alt="视频 1 · Three.js 河中鳄鱼场景"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4">播放视频</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-96"></a>
+### 案例 96: [Code Arena WebDev 得分对照](https://x.com/arena/status/2128166903113978057) (作者 [@arena](https://x.com/arena))
+
+**在同一次榜单更新中比较两代模型。**
+
+Arena 公布 GLM-5.4（Max）的 WebDev 得分为 1,692，GLM-5.3（Max）为 1,623。榜单显示两者的任务成本中位数均为 1.41 美元。
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-96-01-8a1c8bb69441.png" width="520" alt="源图片 1 · Code Arena WebDev 得分对照">
+
+Type: Benchmark | Date: 2026-12-02
+
+---
+
 <a id="related-repositories"></a>
 ## 相关仓库
 
@@ -1344,6 +1484,6 @@ Type: Benchmark | Date: 2026-11-30
 
 感谢发布此处收集的实验的创作者和社区。
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04), [@sashikantsingh_](https://x.com/sashikantsingh_), [@mikenevermiss](https://x.com/mikenevermiss), [@Mr_Buzzoni](https://x.com/Mr_Buzzoni), [@Intelligence_ai](https://x.com/Intelligence_ai), [@AIMind_Ai](https://x.com/AIMind_Ai), [@arena](https://x.com/arena)
 
 如果案例需要信用更正或删除，请使用其源链接打开问题。

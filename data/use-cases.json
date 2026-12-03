@@ -742,6 +742,54 @@
       ]
     },
     {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2127603348488822803",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2127603348488822803",
+      "public_case_number": 87,
+      "title": "Clay-style coastal diorama",
+      "takeaway": "Try stop-motion styling in a one-shot 3D scene.",
+      "type": "Demo",
+      "date": "2026-12-01",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator reported 87,861 tokens for this one-shot GLM-5.4 result, using no vision input, tool calls, or agent harness.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2127603348488822803",
+          "source_media_url": "https://video.twimg.com/amplify_video/2127602785101459456/vid/avc1/1280x720/l3IIidmNAlCFlVEa.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/notjazii/status/2128071462351479277",
+      "author_handle": "notjazii",
+      "author_url": "https://x.com/notjazii",
+      "dedup_key": "https://x.com/notjazii/status/2128071462351479277",
+      "public_case_number": 94,
+      "title": "Voxel pagoda garden",
+      "takeaway": "Inspect fine scene details after a long generation.",
+      "type": "Demo",
+      "date": "2026-12-02",
+      "category": "three",
+      "kind": "usecase",
+      "other_sources": [],
+      "body_notes": "The creator reported about 90 minutes for the GLM-5.4 garden and felt the result still fell short of the requested design.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/notjazii/status/2128071462351479277",
+          "source_media_url": "https://video.twimg.com/amplify_video/2128069938497605632/vid/avc1/1280x720/oH65bJu2ymS6d3BB.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4"
+        }
+      ]
+    },
+    {
       "source_url": "https://x.com/kiteciyuan48037/status/2125475044331839732",
       "author_handle": "kiteciyuan48037",
       "author_url": "https://x.com/kiteciyuan48037",
@@ -2411,6 +2459,197 @@
           "source_url": "https://x.com/purshow04/status/2127461327383958006",
           "source_media_url": "https://pbs.twimg.com/media/HYZCwSKXYAA91jn.jpg",
           "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-86-06-3ab6561f52d0.jpg"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/sashikantsingh_/status/2127606233133883691",
+      "author_handle": "sashikantsingh_",
+      "author_url": "https://x.com/sashikantsingh_",
+      "dedup_key": "https://x.com/sashikantsingh_/status/2127606233133883691",
+      "public_case_number": 88,
+      "title": "Mountain drift scene in Qoder",
+      "takeaway": "Record elapsed time and inspect vehicle and terrain detail.",
+      "type": "Evaluation",
+      "date": "2026-12-01",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator used the same prompt in Qoder. Step 5 took 19 minutes and GLM-5.4 took 28. They preferred Step 5's car detail and noted GLM-5.4's tire smoke and hillside textures.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/sashikantsingh_/status/2127606233133883691",
+          "source_media_url": "https://video.twimg.com/amplify_video/2127606096416432128/vid/avc1/720x720/KOAkecliFoPeYaTK.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/mikenevermiss/status/2127653511156342824",
+      "author_handle": "mikenevermiss",
+      "author_url": "https://x.com/mikenevermiss",
+      "dedup_key": "https://x.com/mikenevermiss/status/2127653511156342824",
+      "public_case_number": 89,
+      "title": "Marble and domino chain reaction",
+      "takeaway": "Check gravity and collision when evaluating simulated motion.",
+      "type": "Evaluation",
+      "date": "2026-12-01",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator gave Step 5 and GLM-5.4 the same task. In the GLM-5.4 run the marble floated off the ramp and the dominoes slid and clipped through each other.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/mikenevermiss/status/2127653511156342824",
+          "source_media_url": "https://video.twimg.com/amplify_video/2127653194775900160/vid/avc1/720x852/huTfi4YEXkpAW2yC.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/Mr_Buzzoni/status/2127722538943840301",
+      "author_handle": "Mr_Buzzoni",
+      "author_url": "https://x.com/Mr_Buzzoni",
+      "dedup_key": "https://x.com/Mr_Buzzoni/status/2127722538943840301",
+      "public_case_number": 90,
+      "title": "Open-world hang glider game",
+      "takeaway": "Test the flight controls and landmark discovery in each build.",
+      "type": "Evaluation",
+      "date": "2026-12-01",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator asked both models for the same one-file Three.js game. The creator reported 15 minutes for GLM-5.4 and 19 for Step 5, whose build worked on the first try.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/Mr_Buzzoni/status/2127722538943840301",
+          "source_media_url": "https://video.twimg.com/amplify_video/2127722385776291840/vid/avc1/1280x720/zeEc1i8fhV3mLtm6.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/ItsmeAjayKV/status/2127943011049095610",
+      "author_handle": "ItsmeAjayKV",
+      "author_url": "https://x.com/ItsmeAjayKV",
+      "dedup_key": "https://x.com/ItsmeAjayKV/status/2127943011049095610",
+      "public_case_number": 91,
+      "title": "Island lagoon diorama comparison",
+      "takeaway": "Check the requested landform and record output token counts.",
+      "type": "Evaluation",
+      "date": "2026-12-02",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator used the same one-shot settings with no vision input, tool calls, or harness. GLM-5.4 put the island on the shore and used 84,038 output tokens. Step 5 used 35,074.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/ItsmeAjayKV/status/2127943011049095610",
+          "source_media_url": "https://video.twimg.com/amplify_video/2127942060963749889/vid/avc1/1280x720/IDnrXXLlXoWe4XGZ.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/Intelligence_ai/status/2128012416877199705",
+      "author_handle": "Intelligence_ai",
+      "author_url": "https://x.com/Intelligence_ai",
+      "dedup_key": "https://x.com/Intelligence_ai/status/2128012416877199705",
+      "public_case_number": 92,
+      "title": "Skiing game across two GLM versions",
+      "takeaway": "Check character rendering and whether signs point the right way.",
+      "type": "Evaluation",
+      "date": "2026-12-02",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "DesignArena used the same task for GLM-5.4 and GLM-5.3. GLM-5.4 drew a whole skier but reversed the signs. Its run took 1.2× as long and cost 1.3× as much.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/Intelligence_ai/status/2128012416877199705",
+          "source_media_url": "https://video.twimg.com/amplify_video/2128012348506136577/vid/avc1/1080x752/OkXlmfMCRMh4f8xz.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/AIMind_Ai/status/2128012653297651752",
+      "author_handle": "AIMind_Ai",
+      "author_url": "https://x.com/AIMind_Ai",
+      "dedup_key": "https://x.com/AIMind_Ai/status/2128012653297651752",
+      "public_case_number": 93,
+      "title": "One-shot 3D cheetah comparison",
+      "takeaway": "Check that animated body parts stay connected.",
+      "type": "Evaluation",
+      "date": "2026-12-02",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator gave both models the same task. Step 5 produced a galloping cheetah in about 2 minutes. GLM-5.4 took 14 minutes and showed a detached head and dangling legs.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/AIMind_Ai/status/2128012653297651752",
+          "source_media_url": "https://video.twimg.com/amplify_video/2128012523332878336/vid/avc1/1170x720/m1C9TbCAi1LSSiJ0.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/LatentOperatorX/status/2128088963038789942",
+      "author_handle": "LatentOperatorX",
+      "author_url": "https://x.com/LatentOperatorX",
+      "dedup_key": "https://x.com/LatentOperatorX/status/2128088963038789942",
+      "public_case_number": 95,
+      "title": "Three.js crocodile river scene",
+      "takeaway": "Record the harness when comparing model versions.",
+      "type": "Evaluation",
+      "date": "2026-12-02",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "The creator used the same task at high effort. GLM-5.4 in Pi took 28m 17s and cost $1.64. GLM-5.3 in OpenCode took 57m 02s and cost $3.75.",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://x.com/LatentOperatorX/status/2128088963038789942",
+          "source_media_url": "https://video.twimg.com/amplify_video/2128088904058458112/vid/avc1/720x812/RQ9A8c-nIAm6ZsSW.mp4",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.jpg",
+          "playback_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4"
+        }
+      ]
+    },
+    {
+      "source_url": "https://x.com/arena/status/2128166903113978057",
+      "author_handle": "arena",
+      "author_url": "https://x.com/arena",
+      "dedup_key": "https://x.com/arena/status/2128166903113978057",
+      "public_case_number": 96,
+      "title": "Code Arena WebDev scores",
+      "takeaway": "Compare versions in the same leaderboard snapshot.",
+      "type": "Benchmark",
+      "date": "2026-12-02",
+      "category": "model-comparison",
+      "kind": "comparison",
+      "other_sources": [],
+      "body_notes": "Arena reported 1,692 points for GLM-5.4 (Max) and 1,623 for GLM-5.3 (Max) on Code Arena WebDev. Both had a reported median cost of $1.41 per task.",
+      "media": [
+        {
+          "kind": "image",
+          "source_url": "https://x.com/arena/status/2128166903113978057",
+          "source_media_url": "https://pbs.twimg.com/media/HYjD6jxbwAEQaAB.png",
+          "visual_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-96-01-8a1c8bb69441.png"
         }
       ]
     }

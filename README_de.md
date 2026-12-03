@@ -16,7 +16,7 @@ Durchsuchen Sie die Projekte nach Aufgabe, folgen Sie den Originalbeiträgen fü
 
 ## 📊 Übersicht
 
-- **86 ausgewählte GLM-5.4-Anwendungsfälle** · darunter 49 Modellvergleiche und Berichterstattung über 3D-Szenen, Animationen, Spielprototypen, Fahrradherausforderungen und Forschung.
+- **96 ausgewählte GLM-5.4-Anwendungsfälle** · darunter 57 Modellvergleiche und Berichterstattung über 3D-Szenen, Animationen, Spielprototypen, Fahrradherausforderungen und Forschung.
 - Jeder Eintrag enthält einen Quellbeitrag, ein Buchungskonto, ein Datum, eine praktische Erkenntnis und einen visuellen Beweis.
 
 > [!NOTE]
@@ -57,6 +57,8 @@ Durchsuchen Sie die Projekte nach Aufgabe, folgen Sie den Originalbeiträgen fü
 | [Fehler bei der Generierung der Schneeszene](#case-24) | 3D, Animation und Video | Überprüfen Sie, ob das Senden von Folgenachrichten einen Fehler im ersten Versuch des Modells behebt. | Limit |
 | [Bergschrein mit roten Torii](#case-77) | 3D, Animation und Video | Erstellen Sie einen Prototyp eines interaktiven Aufstiegs mit einer einzigen Eingabeaufforderung. | Demo |
 | [Glastastatur-Projekt mit Blender](#case-82) | 3D, Animation und Video | Plane ein komplexes 3D-Projekt mit mehreren Modellagenten. | Demo |
+| [Küstendiorama in Knetoptik](#case-87) | 3D, Animation und Video | Erprobe Stop-Motion-Optik in einer einzigen 3D-Generierung. | Demo |
+| [Voxelgarten mit Pagode](#case-94) | 3D, Animation und Video | Prüfe nach einer langen Generierung die Details der Szene. | Demo |
 | [Ein kurzer Pelikan-Fahrradtest](#case-25) | Fahrradtests | Verwenden Sie eine kleine visuelle Aufgabe, um das erste Ergebnis zu überprüfen. | Demo |
 | [Rückwärtstreten in einer Pelikan-Animation](#case-26) | Fahrradtests | Überprüfen Sie die Richtung der zyklischen Bewegung in einer Animation. | Limit |
 | [Pelikan beim Fahrradfahren nach vier Iterationen](#case-27) | Fahrradtests | Verfolgen Sie, wie sich die wiederholte Generierung auf die Zeit bis zur Lieferung auswirkt. | Demo |
@@ -117,6 +119,14 @@ Durchsuchen Sie die Projekte nach Aufgabe, folgen Sie den Originalbeiträgen fü
 | [Benchmark zur Fabriksimulation mit vier Modellen](#case-84) | Modellvergleich | Bewerte Ablaufplanung und Roboterkoordination in einer offline laufenden HTML-Simulation. | Benchmark |
 | [Vergleich eines Schreins am Hang im Pixelart-Stil](#case-85) | Modellvergleich | Vergleiche Pixelart-Details und Nachtbeleuchtung bei derselben 3D-Aufgabe. | Evaluation |
 | [Benchmark zur Trainingsoptimierung auf Ascend 910C](#case-86) | Modellvergleich | Miss die Beschleunigung und die FLOPs-Auslastung des Modells, wenn ein Agent das Training optimiert. | Benchmark |
+| [Bergstraßen-Drift in Qoder](#case-88) | Modellvergleich | Miss die Laufzeit und prüfe Details von Auto und Gelände. | Evaluation |
+| [Kettenreaktion mit Murmel und Dominosteinen](#case-89) | Modellvergleich | Prüfe Schwerkraft und Kollisionen in der Bewegungssimulation. | Evaluation |
+| [Drachenflugspiel in einer offenen Welt](#case-90) | Modellvergleich | Teste Flugsteuerung und das Entdecken von Orten in beiden Fassungen. | Evaluation |
+| [Dioramen einer Insel mit Lagune](#case-91) | Modellvergleich | Prüfe die Geländeform und erfasse die Ausgabetokens. | Evaluation |
+| [Skispiel mit zwei GLM-Versionen](#case-92) | Modellvergleich | Prüfe Spielfigur und Ausrichtung der Schilder. | Evaluation |
+| [3D-Geparden aus jeweils einem Versuch](#case-93) | Modellvergleich | Prüfe, ob die animierten Körperteile verbunden bleiben. | Evaluation |
+| [Krokodil im Fluss in Three.js](#case-95) | Modellvergleich | Halte bei Versionsvergleichen die Agentenumgebung fest. | Evaluation |
+| [Punktzahlen in Code Arena WebDev](#case-96) | Modellvergleich | Vergleiche die Versionen im selben Stand der Rangliste. | Benchmark |
 
 | Abschnitt | Zweck |
 | --- | --- |
@@ -483,6 +493,32 @@ Laut dem Ersteller plante GLM-5.4 das Projekt, delegierte Aufgaben an weitere GL
 <a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.jpg" width="520" alt="Video 1 · Glastastatur-Projekt mit Blender"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-82-01-aca5ac2abb41.mp4">Video abspielen</a>
 
 Type: Demo | Date: 2026-11-28
+
+---
+
+<a id="case-87"></a>
+### Fall 87: [Küstendiorama in Knetoptik](https://x.com/ItsmeAjayKV/status/2127603348488822803) (von [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Erprobe Stop-Motion-Optik in einer einzigen 3D-Generierung.**
+
+Der Autor meldete 87.861 Tokens für seinen Versuch mit GLM-5.4 ohne Bildeingabe, Werkzeugaufrufe oder Agentenumgebung.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.jpg" width="520" alt="Video 1 · Küstendiorama in Knetoptik"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-87-01-413935757f34.mp4">Video abspielen</a>
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-94"></a>
+### Fall 94: [Voxelgarten mit Pagode](https://x.com/notjazii/status/2128071462351479277) (von [@notjazii](https://x.com/notjazii))
+
+**Prüfe nach einer langen Generierung die Details der Szene.**
+
+Laut Autor dauerte die Generierung des GLM-5.4-Gartens rund 90 Minuten und blieb hinter dem gewünschten Entwurf zurück.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.jpg" width="520" alt="Video 1 · Voxelgarten mit Pagode"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-94-01-1133ec01ce51.mp4">Video abspielen</a>
+
+Type: Demo | Date: 2026-12-02
 
 ---
 
@@ -1334,6 +1370,110 @@ Type: Benchmark | Date: 2026-11-30
 
 ---
 
+<a id="case-88"></a>
+### Fall 88: [Bergstraßen-Drift in Qoder](https://x.com/sashikantsingh_/status/2127606233133883691) (von [@sashikantsingh_](https://x.com/sashikantsingh_))
+
+**Miss die Laufzeit und prüfe Details von Auto und Gelände.**
+
+Der Autor nutzte dieselbe Anweisung in Qoder. Step 5 brauchte 19 Minuten, GLM-5.4 28. Ihm gefielen die Fahrzeugdetails bei Step 5 sowie Reifenrauch und Hangtextur bei GLM-5.4.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.jpg" width="520" alt="Video 1 · Bergstraßen-Drift in Qoder"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-88-01-6daf77e0ce29.mp4">Video abspielen</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-89"></a>
+### Fall 89: [Kettenreaktion mit Murmel und Dominosteinen](https://x.com/mikenevermiss/status/2127653511156342824) (von [@mikenevermiss](https://x.com/mikenevermiss))
+
+**Prüfe Schwerkraft und Kollisionen in der Bewegungssimulation.**
+
+Step 5 und GLM-5.4 erhielten dieselbe Aufgabe. Bei GLM-5.4 hob die Murmel von der Rampe ab, während die Dominosteine rutschten und sich überlappten.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.jpg" width="520" alt="Video 1 · Kettenreaktion mit Murmel und Dominosteinen"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-89-01-fe6171c86e1d.mp4">Video abspielen</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-90"></a>
+### Fall 90: [Drachenflugspiel in einer offenen Welt](https://x.com/Mr_Buzzoni/status/2127722538943840301) (von [@Mr_Buzzoni](https://x.com/Mr_Buzzoni))
+
+**Teste Flugsteuerung und das Entdecken von Orten in beiden Fassungen.**
+
+Beide Modelle sollten dasselbe Three.js-Spiel in einer Datei erstellen. Der Autor meldete 15 Minuten für GLM-5.4 und 19 für Step 5. Dessen Fassung lief beim ersten Versuch.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.jpg" width="520" alt="Video 1 · Drachenflugspiel in einer offenen Welt"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-90-01-687621f651ab.mp4">Video abspielen</a>
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-91"></a>
+### Fall 91: [Dioramen einer Insel mit Lagune](https://x.com/ItsmeAjayKV/status/2127943011049095610) (von [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**Prüfe die Geländeform und erfasse die Ausgabetokens.**
+
+Beide Modelle liefen einmal ohne Bildeingabe, Werkzeugaufrufe oder Agentenumgebung. GLM-5.4 legte die Insel ans Ufer und erzeugte 84.038 Tokens, Step 5 erzeugte 35.074.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.jpg" width="520" alt="Video 1 · Dioramen einer Insel mit Lagune"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-91-01-9d2f38b4feaf.mp4">Video abspielen</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-92"></a>
+### Fall 92: [Skispiel mit zwei GLM-Versionen](https://x.com/Intelligence_ai/status/2128012416877199705) (von [@Intelligence_ai](https://x.com/Intelligence_ai))
+
+**Prüfe Spielfigur und Ausrichtung der Schilder.**
+
+DesignArena stellte GLM-5.4 und GLM-5.3 dieselbe Aufgabe. GLM-5.4 zeichnete einen ganzen Skifahrer, kehrte aber die Schilder um. Laufzeit und Kosten betrugen das 1,2- beziehungsweise 1,3-Fache.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.jpg" width="520" alt="Video 1 · Skispiel mit zwei GLM-Versionen"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-92-01-b21bd5166058.mp4">Video abspielen</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-93"></a>
+### Fall 93: [3D-Geparden aus jeweils einem Versuch](https://x.com/AIMind_Ai/status/2128012653297651752) (von [@AIMind_Ai](https://x.com/AIMind_Ai))
+
+**Prüfe, ob die animierten Körperteile verbunden bleiben.**
+
+Bei derselben Aufgabe erzeugte Step 5 in etwa zwei Minuten einen galoppierenden Geparden. GLM-5.4 brauchte 14 Minuten, und der Kopf war vom Körper getrennt, während die Beine herabhingen.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.jpg" width="520" alt="Video 1 · 3D-Geparden aus jeweils einem Versuch"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-93-01-aebb7e8a5403.mp4">Video abspielen</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-95"></a>
+### Fall 95: [Krokodil im Fluss in Three.js](https://x.com/LatentOperatorX/status/2128088963038789942) (von [@LatentOperatorX](https://x.com/LatentOperatorX))
+
+**Halte bei Versionsvergleichen die Agentenumgebung fest.**
+
+Der Autor verwendete dieselbe Aufgabe mit hoher Rechenstufe. GLM-5.4 lief in Pi 28 Minuten 17 Sekunden für 1,64 US-Dollar, GLM-5.3 in OpenCode 57 Minuten 2 Sekunden für 3,75 US-Dollar.
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.jpg" width="520" alt="Video 1 · Krokodil im Fluss in Three.js"></a><br><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-95-01-f0e45e20c714.mp4">Video abspielen</a>
+
+Type: Evaluation | Date: 2026-12-02
+
+---
+
+<a id="case-96"></a>
+### Fall 96: [Punktzahlen in Code Arena WebDev](https://x.com/arena/status/2128166903113978057) (von [@arena](https://x.com/arena))
+
+**Vergleiche die Versionen im selben Stand der Rangliste.**
+
+Arena meldete 1.692 Punkte für GLM-5.4 (Max) und 1.623 für GLM-5.3 (Max). Die Mediankosten lagen bei beiden bei 1,41 US-Dollar pro Aufgabe.
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-glm-5-4-use-cases/assets/media/case-96-01-8a1c8bb69441.png" width="520" alt="Quellbild 1 · Punktzahlen in Code Arena WebDev">
+
+Type: Benchmark | Date: 2026-12-02
+
+---
+
 <a id="related-repositories"></a>
 ## Verwandte Repositories
 
@@ -1344,6 +1484,6 @@ Type: Benchmark | Date: 2026-11-30
 
 Vielen Dank an die Ersteller und Communities, die die hier gesammelten Experimente veröffentlicht haben.
 
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04)
+[@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@NFT_Chen](https://x.com/NFT_Chen), [@ivanfioravanti](https://x.com/ivanfioravanti), [@heRiverYY](https://x.com/heRiverYY), [@leo114119](https://x.com/leo114119), [@cfenghub](https://x.com/cfenghub), [@superalesha](https://x.com/superalesha), [@kepochnik](https://x.com/kepochnik), [@dragono64v](https://x.com/dragono64v), [@Mr_Salio](https://x.com/Mr_Salio), [@qwjcool](https://x.com/qwjcool), [@niklaslenz_ai](https://x.com/niklaslenz_ai), [@nemumusitocha](https://x.com/nemumusitocha), [@Kmno4Z62942](https://x.com/Kmno4Z62942), [@RezAIT00](https://x.com/RezAIT00), [@mikeluan123](https://x.com/mikeluan123), [@loktar00](https://x.com/loktar00), [@kiteciyuan48037](https://x.com/kiteciyuan48037), [@j4kcdq](https://x.com/j4kcdq), [@xiangning0](https://x.com/xiangning0), [@louszbd](https://x.com/louszbd), [@bijanbowen](https://x.com/bijanbowen), [@izag82161](https://x.com/izag82161), [@askalphaxiv](https://x.com/askalphaxiv), [@gmi_cloud](https://x.com/gmi_cloud), [@AlicanKiraz0](https://x.com/AlicanKiraz0), [@filicroval](https://x.com/filicroval), [@sfxnz](https://x.com/sfxnz), [@notjazii](https://x.com/notjazii), [@simonw](https://x.com/simonw), [@JustinGorya](https://x.com/JustinGorya), [@plotarmordev](https://x.com/plotarmordev), [@mhgd3250905](https://x.com/mhgd3250905), [@bebuu_ai](https://x.com/bebuu_ai), [@SahilPanhotra](https://x.com/SahilPanhotra), [@SPAC89](https://x.com/SPAC89), [@LatentOperatorX](https://x.com/LatentOperatorX), [@aiislove666](https://x.com/aiislove666), [@xiax0603](https://x.com/xiax0603), [@gosrum](https://x.com/gosrum), [@elliotarledge](https://x.com/elliotarledge), [@purshow04](https://x.com/purshow04), [@sashikantsingh_](https://x.com/sashikantsingh_), [@mikenevermiss](https://x.com/mikenevermiss), [@Mr_Buzzoni](https://x.com/Mr_Buzzoni), [@Intelligence_ai](https://x.com/Intelligence_ai), [@AIMind_Ai](https://x.com/AIMind_Ai), [@arena](https://x.com/arena)
 
 Wenn für einen Fall eine Kreditkorrektur oder Entfernung erforderlich ist, öffnen Sie bitte ein Problem mit dem entsprechenden Quelllink.
